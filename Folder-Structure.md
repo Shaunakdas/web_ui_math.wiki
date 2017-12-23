@@ -5,9 +5,9 @@
 * Math Chapters
 
 ## working_rule_design
-## Standardwise folders
+### Standardwise folders
 * Example: `standard_6/`
-### Chapterwise Files
+#### Chapterwise Files
 * Example: `chapter_1.html`
 * Contains all working rules for that chapter
 ```
@@ -34,7 +34,11 @@
   </p>
 </body>
 ```
-
+### scripts
+#### Base_WorkingRule.xlsx
+* Base file on whose script will add/modify working rules
+#### excel_export.rb
+* Script to take 
 ## exports
 ### Excel file for Rails seed
 * `WorkingRule_DDMmm_<serial>.xlsx` has game screenplays exported from `working_rule_Design` folder
