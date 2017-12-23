@@ -38,6 +38,7 @@
 #### Base_WorkingRule.xlsx
 * Base file on whose script will add/modify working rules
 #### excel_export.rb
+* TODO
 1. Script to take `./screenplays/standard_i/chapter_j.html` 
 2. Concat all the htmls of screenplays and make a list of all screenplays.Make a array of body tags with their index in list.
 3. Then match code of each body with slug of working rule in `Base_WorkingRule.xlsx` 
