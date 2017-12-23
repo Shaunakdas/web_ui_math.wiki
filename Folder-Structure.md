@@ -4,7 +4,7 @@
 ## ui_math
 * Math Chapters
 
-## working_rule_design
+## screenplays
 ### Standardwise folders
 * Example: `standard_6/`
 #### Chapterwise Files
@@ -38,9 +38,9 @@
 #### Base_WorkingRule.xlsx
 * Base file on whose script will add/modify working rules
 #### excel_export.rb
-* Script to take 
+* Script to take `./screenplays/standard_i/chapter_j.html` , concat all of them and make a list of all screenplays. Then match code of each body with slug of working rule in `Base_WorkingRule.xlsx` , minify the body block and populate question text with that body block.
 ## exports
 ### Excel file for Rails seed
-* `WorkingRule_DDMmm_<serial>.xlsx` has game screenplays exported from `working_rule_Design` folder
+* `WorkingRule_DDMmm_<serial>.xlsx` has game screenplays exported from `screenplays` folder
 * Used from Rails repo as super module
 
