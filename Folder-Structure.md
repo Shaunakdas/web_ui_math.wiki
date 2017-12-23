@@ -38,7 +38,11 @@
 #### Base_WorkingRule.xlsx
 * Base file on whose script will add/modify working rules
 #### excel_export.rb
-* Script to take `./screenplays/standard_i/chapter_j.html` , concat all of them and make a list of all screenplays. Then match code of each body with slug of working rule in `Base_WorkingRule.xlsx` , minify the body block and populate question text with that body block.
+1. Script to take `./screenplays/standard_i/chapter_j.html` 
+2. Concat all the htmls of screenplays and make a list of all screenplays.Make a array of body tags with their index in list.
+3. Then match code of each body with slug of working rule in `Base_WorkingRule.xlsx` 
+4. Minify the body block 
+5. populate question text with that body block.
 ## exports
 ### Excel file for Rails seed
 * `WorkingRule_DDMmm_<serial>.xlsx` has game screenplays exported from `screenplays` folder
