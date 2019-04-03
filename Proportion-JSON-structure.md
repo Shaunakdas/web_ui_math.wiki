@@ -2,6 +2,7 @@
 ```
 {
   "title":"Proportion",
+  "time":300,
   "blocks": [
     {
       "title":"Percent",
