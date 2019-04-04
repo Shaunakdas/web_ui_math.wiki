@@ -8,6 +8,11 @@
 ## Input
 * Block Range : 2 to 5
 * Face Range : 3 to 4
+### Fields :
+* `question`: Optional text that will appear above **Rotate the cubes!** text
+* `time` : Total time allotted for this game
+* `key` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
+* `type` : `math` for TexDraw element; 
 ### Examples
 #### **5X4 (Block X Faces)**
 ```
@@ -154,6 +159,7 @@
 {
   "title":"Proportion",
   "time":300,
+  "question":"Match decimal with fraction"
   "blocks": [
     {
       "title":"Percent",
