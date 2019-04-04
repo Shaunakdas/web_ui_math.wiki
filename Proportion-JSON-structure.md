@@ -3,7 +3,9 @@
 #### Improper and Mixed Fractions
 #### Equivalent Fractions
 #### Simplest Form of Fractions
+### Decimal (CBSE)
 #### Fractions and Decimals
+### Percentage (CBSE)
 #### Percentage
 ## Input
 * Block Range : 2 to 5
