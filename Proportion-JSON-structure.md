@@ -14,8 +14,9 @@
 ### Fields :
 * `time` : _(seconds)_ `total` -> Total time allotted for this game. `hint` -> time of no user activity after which hint will be shown
 * `block_count`: Total blocks count which will be shown in right hand top side
-* `sections[0].question`: **Optional** text that will appear above **Rotate the cubes!** text
-#### `sections[0].blocks[0].`
+#### `section object`
+* `question`: **Optional** text that will appear above **Rotate the cubes!** text
+#### `block object`
 * `title` : **Optional** Title of each block which will be visible only in the beginning of the game
 * `key` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
 * `type` : `math` for TexDraw element; `text` for Text Element; `sector` for custom circular element
