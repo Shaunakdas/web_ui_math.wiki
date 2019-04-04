@@ -3,10 +3,13 @@
 #### Improper and Mixed Fractions
 #### Equivalent Fractions
 #### Simplest Form of Fractions
+#### Fractions and Decimals
+#### Percentage
 ## Input
 * Block Range : 2 to 5
 * Face Range : 3 to 4
-
+### Examples
+* **5X4 (Block X Faces)**
 ```
 {
   "title":"Proportion",
@@ -76,6 +79,95 @@
           {
             "value":"\\sector{4}{5}",
             "key":4
+          }
+        ]
+    },
+    {
+      "title":"Weight",
+      "type":"text",
+      "faces":[
+          {
+            "value":"1gm\\nof 5gm",
+            "key":1
+          },
+          {
+            "value":"2gm\\nof 5gm",
+            "key":2
+          },
+          {
+            "value":"3gm\\nof 5gm",
+            "key":3
+          },
+          {
+            "value":"4gm\\nof 5gm",
+            "key":4
+          }
+        ]
+    },
+    {
+      "title":"Decimal",
+      "type":"text",
+      "faces":[
+          {
+            "value":"0.2",
+            "key":1
+          },
+          {
+            "value":"0.4",
+            "key":2
+          },
+          {
+            "value":"0.6",
+            "key":3
+          },
+          {
+            "value":"0.8",
+            "key":4
+          }
+        ]
+    }
+    ]
+}
+```
+** 2X3 (Block X Faces)**
+```
+{
+  "title":"Proportion",
+  "time":300,
+  "blocks": [
+    {
+      "title":"Percent",
+      "type":"math",
+      "faces":[
+          {
+            "value":"40 \\percent",
+            "key":1
+          },
+          {
+            "value":"20 \\percent",
+            "key":2
+          },
+          {
+            "value":"60 \\percent",
+            "key":3
+          }
+        ]
+    },
+    {
+      "title":"Fraction",
+      "type":"math",
+      "faces":[
+          {
+            "value":"\\frac{1}{5}",
+            "key":1
+          },
+          {
+            "value":"\\frac{2}{5}",
+            "key":2
+          },
+          {
+            "value":"\\frac{3}{5}",
+            "key":3
           }
         ]
     }
