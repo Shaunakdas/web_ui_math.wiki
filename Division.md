@@ -30,6 +30,7 @@
 * `value` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
 * `type` : `int` for integer element; `math` for math element -> `Needed for calculating user's final answer`
 ### Examples
+#### Normal addition and multiplication of integers
 ```
 {
   "title":"Division",
@@ -41,30 +42,31 @@
       "mode": "addition",
       "question":"3300\\n divided by 11",
       "answer": "33",
+      "hint":"\\frac{3300}{11}=\\frac{300*11}{11}=300",
       "options": [
           {
             "id" : 1,
             "type": "int",
             "display": "100",
-            "value":"100"
+            "value":100
           },
           {
             "id" : 2,
             "type": "int",
             "display": "10",
-            "value":"10"
+            "value":10
           },
           {
             "id" : 3,
             "type": "int",
             "display": "5",
-            "value":"5"
+            "value":5
           },
           {
             "id" : 4,
             "type": "int",
             "display": "1",
-            "value":"1"
+            "value":1
           }
         ]
     },
@@ -76,7 +78,7 @@
           {
             "id" : 1,
             "type": "int",
-            "display": "2",
+            "display": 2,
             "value":2
           },
           {
@@ -96,6 +98,9 @@
   ]
 }
 ```
+* Answer to above section#1 : `100` tapped once OR `10` tapped ten times 
+* Answer to above section#2 : `2` tapped four times and `3` tapped once 
+#### Addition of algebraic expressions
 ```
 {
   "title":"Division",
@@ -161,4 +166,60 @@
     }
   ]
 }
+```
+* Answer to above section#2 : `1` tapped twice, `x` tapped twice and `y` tapped once. 
+### FinalAnswerCalculation
+* For different modes, the UI behaviour will be exactly the same. The only part that will change is the way to calculate the final answer to be calculated as user input. So I want it to be 
+```
+enum DivisionOptionType
+{
+    int = 0,
+    math =1,
+    fraction = 2
+}
+public class DivisionOption
+{
+    public int id;
+    public string id;
+    public DivisionOptionType type;
+    public string display;
+    public string value;
+}
+public class DivisionOption
+{
+    public int id;
+    public string id;
+    public DivisionOptionType type;
+    public string display;
+    public string value;
+    public int tapped = 0;
+}
+string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sectionMode)
+ {
+     switch (sectionMode)
+      {
+          case "addition":
+            int finalAnswer = 0
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   finalAnswer = finalAnswer + Int32.Parse(option)
+              }
+            return finalAnswer.ToString();
+            break;
+          case "multiplication":
+            int finalAnswer = 0
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   finalAnswer = finalAnswer*Int32.Parse(option)
+              }
+            return finalAnswer.ToString();
+            break;
+          case "addition_algebra":
+            //I will add more switch statements and similarly their calculation logics
+            break;
+          default:
+            return ""
+            break;
+      }
+ }
 ```
