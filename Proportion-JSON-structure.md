@@ -28,7 +28,7 @@
     "total" : 120,
     "hint" : 30
   },
-  "block_count": 4,
+  "block_count": 5,
   "question":"Match decimal with fraction",
   "sections": [
     {
