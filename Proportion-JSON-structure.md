@@ -9,7 +9,7 @@
 * Block Range : 2 to 5
 * Face Range : 3 to 4
 ### Examples
-* **5X4 (Block X Faces)**
+#### **5X4 (Block X Faces)**
 ```
 {
   "title":"Proportion",
@@ -129,7 +129,7 @@
     ]
 }
 ```
-* **2X3 (Block X Faces)**
+#### **2X3 (Block X Faces)**
 ```
 {
   "title":"Proportion",
