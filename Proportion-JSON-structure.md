@@ -12,7 +12,8 @@
 * `question`: Optional text that will appear above **Rotate the cubes!** text
 * `time` : Total time allotted for this game
 * `key` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
-* `type` : `math` for TexDraw element; 
+* `type` : `math` for TexDraw element; `text` for Text Element; `sector` for custom circular element
+* `hint`: optional element
 ### Examples
 #### **5X4 (Block X Faces)**
 ```
