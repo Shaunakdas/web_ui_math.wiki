@@ -24,11 +24,11 @@
 #### `section object`
 * `question`: Question Text on top
 * `mode` : Doesn't affect UI. Will only impact on how to calculate final answer in the middle of screen.
+* `hint`: **Optional** if the user submits wrong answer 
 #### `option object`
 * `display` : Display Text of each option
 * `value` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
-* `type` : `math` for TexDraw element; `text` for Text Element; `sector` for custom circular element
-* `hint`: **Optional** if the user is not able to solve 
+* `type` : `int` for integer element; `math` for math element -> `Needed for calculating user's final answer`
 ### Examples
 ```
 {
