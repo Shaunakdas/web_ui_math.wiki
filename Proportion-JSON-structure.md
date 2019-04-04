@@ -129,7 +129,7 @@
     ]
 }
 ```
-** 2X3 (Block X Faces)**
+* **2X3 (Block X Faces)**
 ```
 {
   "title":"Proportion",
