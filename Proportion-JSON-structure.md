@@ -22,22 +22,22 @@
           {
             "value":"20 \\percent",
             "key":1,
-            "hint": "= \\frac{1}{5}"
+            "hint": "\\frac{20\\div2}{100\\div2}=\\frac{1}{5}"
           },
           {
             "value":"40 \\percent",
             "key":2,
-            "hint": "= \\frac{2}{5}"
+            "hint": "\\frac{40\\div2}{100\\div2}=\\frac{2}{5}"
           },
           {
             "value":"60 \\percent",
             "key":3,
-            "hint": "= \\frac{3}{5}"
+            "hint": "\\frac{60\\div2}{100\\div2}=\\frac{3}{5}"
           },
           {
             "value":"80 \\percent",
             "key":4,
-            "hint": "= \\frac{4}{5}"
+            "hint": "\\frac{80\\div2}{100\\div2}=\\frac{4}{5}"
           }
         ]
     },
@@ -132,17 +132,17 @@
           {
             "value":"0.4",
             "key":2,
-            "hint": "= \\frac{2}{5}"
+            "hint": "\\frac{4\\div2}{10\\div2}=\\frac{2}{5}"
           },
           {
             "value":"0.6",
             "key":3,
-            "hint": "= \\frac{3}{5}"
+            "hint": "\\frac{6\\div2}{10\\div2}=\\frac{3}{5}"
           },
           {
             "value":"0.8",
             "key":4,
-            "hint": "= \\frac{4}{5}"
+            "hint": "\\frac{8\\div2}{10\\div2}=\\frac{4}{5}"
           }
         ]
     }
