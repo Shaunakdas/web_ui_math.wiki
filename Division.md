@@ -17,8 +17,7 @@
 #### Decimal Number system
 #### Percentage
 ## Input
-* Block Range : 2 to 5
-* Face Range : 3 to 4
+* Option Range : 2 to 5
 ### Fields :
 * `time` : _(seconds)_ `total` -> Total time allotted for this game. `hint` -> time of no user activity after which hint will be shown
 * `block_count`: Total blocks count which will be shown in right hand top side
