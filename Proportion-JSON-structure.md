@@ -1,4 +1,12 @@
+## Chapters
+### Fraction (CBSE)
+#### Improper and Mixed Fractions
+#### Equivalent Fractions
+#### Simplest Form of Fractions
 ## Input
+* Block Range : 2 to 5
+* Face Range : 3 to 4
+
 ```
 {
   "title":"Proportion",
