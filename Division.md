@@ -32,12 +32,11 @@
 #### **5X4 (Block X Faces)**
 ```
 {
-  "title":"Proportion",
+  "title":"Division",
   "time":{
     "total" : 120,
     "hint" : 30
   },
-  "block_count": 5,
   "sections": [
     {
       "blocks": [
