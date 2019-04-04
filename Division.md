@@ -19,17 +19,17 @@
 ## Input
 * Option Range : 2 to 5
 ### Fields :
-* `time` : _(seconds)_ `total` -> Total time allotted for this game. `hint` -> time of no user activity after which hint will be shown
+* `time` : _(seconds)_ `total` -> Total time allotted for this game. 
 * `block_count`: Total blocks count which will be shown in right hand top side
 #### `section object`
-* `question`: **Optional** text that will appear above **Rotate the cubes!** text
-#### `block object`
-* `title` : **Optional** Title of each block which will be visible only in the beginning of the game
-* `key` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
+* `question`: Question Text on top
+* `mode` : Doesn't affect UI. Will only impact on how to calculate final answer in the middle of screen.
+#### `option object`
+* `display` : Display Text of each option
+* `value` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
 * `type` : `math` for TexDraw element; `text` for Text Element; `sector` for custom circular element
 * `hint`: **Optional** if the user is not able to solve 
 ### Examples
-#### **5X4 (Block X Faces)**
 ```
 {
   "title":"Division",
@@ -96,7 +96,6 @@
   ]
 }
 ```
-#### **2X2 and 2X2 (Block X Faces)**
 ```
 {
   "title":"Division",
