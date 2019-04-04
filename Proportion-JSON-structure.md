@@ -20,20 +20,24 @@
       "type":"math",
       "faces":[
           {
-            "value":"40 \\percent",
-            "key":1
+            "value":"20 \\percent",
+            "key":1,
+            "hint": "= \\frac{1}{5}"
           },
           {
-            "value":"20 \\percent",
-            "key":2
+            "value":"40 \\percent",
+            "key":2,
+            "hint": "= \\frac{2}{5}"
           },
           {
             "value":"60 \\percent",
-            "key":3
+            "key":3,
+            "hint": "= \\frac{3}{5}"
           },
           {
             "value":"80 \\percent",
-            "key":4
+            "key":4,
+            "hint": "= \\frac{4}{5}"
           }
         ]
     },
@@ -43,19 +47,23 @@
       "faces":[
           {
             "value":"\\frac{1}{5}",
-            "key":1
+            "key":1,
+            "hint": "= \\frac{1}{5}"
           },
           {
             "value":"\\frac{2}{5}",
-            "key":2
+            "key":2,
+            "hint": "= \\frac{2}{5}"
           },
           {
             "value":"\\frac{3}{5}",
-            "key":3
+            "key":3,
+            "hint": "= \\frac{3}{5}"
           },
           {
             "value":"\\frac{4}{5}",
-            "key":4
+            "key":4,
+            "hint": "= \\frac{4}{5}"
           }
         ]
     },
@@ -66,19 +74,23 @@
       "faces":[
           {
             "value":"\\sector{1}{5}",
-            "key":1
+            "key":1,
+            "hint": "= \\frac{1}{5}"
           },
           {
             "value":"\\sector{2}{5}",
-            "key":2
+            "key":2,
+            "hint": "= \\frac{2}{5}"
           },
           {
             "value":"\\sector{3}{5}",
-            "key":3
+            "key":3,
+            "hint": "= \\frac{3}{5}"
           },
           {
             "value":"\\sector{4}{5}",
-            "key":4
+            "key":4,
+            "hint": "= \\frac{4}{5}"
           }
         ]
     },
@@ -88,19 +100,23 @@
       "faces":[
           {
             "value":"1gm\\nof 5gm",
-            "key":1
+            "key":1,
+            "hint": "= \\frac{1}{5}"
           },
           {
             "value":"2gm\\nof 5gm",
-            "key":2
+            "key":2,
+            "hint": "= \\frac{2}{5}"
           },
           {
             "value":"3gm\\nof 5gm",
-            "key":3
+            "key":3,
+            "hint": "= \\frac{3}{5}"
           },
           {
             "value":"4gm\\nof 5gm",
-            "key":4
+            "key":4,
+            "hint": "= \\frac{4}{5}"
           }
         ]
     },
@@ -110,19 +126,23 @@
       "faces":[
           {
             "value":"0.2",
-            "key":1
+            "key":1,
+            "hint": "= \\frac{1}{5}"
           },
           {
             "value":"0.4",
-            "key":2
+            "key":2,
+            "hint": "= \\frac{2}{5}"
           },
           {
             "value":"0.6",
-            "key":3
+            "key":3,
+            "hint": "= \\frac{3}{5}"
           },
           {
             "value":"0.8",
-            "key":4
+            "key":4,
+            "hint": "= \\frac{4}{5}"
           }
         ]
     }
