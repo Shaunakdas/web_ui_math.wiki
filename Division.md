@@ -34,6 +34,7 @@
 ```
 {
   "title":"Division",
+  "lives": 3,
   "time":{
     "total" : 120
   },
