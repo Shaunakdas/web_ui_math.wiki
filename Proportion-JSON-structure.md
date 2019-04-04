@@ -11,18 +11,21 @@
 * Block Range : 2 to 5
 * Face Range : 3 to 4
 ### Fields :
-* `question`: Optional text that will appear above **Rotate the cubes!** text
-* `title` : Title of each block which will be visible only in the beginning of the game
-* `time` : Total time allotted for this game
+* `question`: **Optional** text that will appear above **Rotate the cubes!** text
+* `title` : **Optional** Title of each block which will be visible only in the beginning of the game
+* `time` : _(seconds)_ `total` -> Total time allotted for this game. `hint` -> time of no user activity after which hint will be shown
 * `key` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
 * `type` : `math` for TexDraw element; `text` for Text Element; `sector` for custom circular element
-* `hint`: optional element
+* `hint`: **Optional** if the user is not able to solve 
 ### Examples
 #### **5X4 (Block X Faces)**
 ```
 {
   "title":"Proportion",
-  "time":300,
+  "time":{
+    "total" : 120,
+    "hint" : 30
+  },
   "blocks": [
     {
       "title":"Percent",
