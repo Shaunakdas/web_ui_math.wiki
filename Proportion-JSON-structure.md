@@ -29,7 +29,6 @@
     "hint" : 30
   },
   "block_count": 5,
-  "question":"Match decimal with fraction",
   "sections": [
     {
       "blocks": [
@@ -169,49 +168,122 @@
   ]
 }
 ```
-#### **2X3 (Block X Faces)**
+#### **2X2 and 2X2 (Block X Faces)**
 ```
 {
   "title":"Proportion",
-  "time":300,
-  "question":"Match decimal with fraction"
-  "blocks": [
+  "time":{
+    "total" : 120,
+    "hint" : 30
+  },
+  "block_count": 4,
+  "question":"Match decimal with fraction",
+  "sections": [
     {
-      "title":"Percent",
-      "type":"math",
-      "faces":[
-          {
-            "value":"40 \\percent",
-            "key":1
-          },
-          {
-            "value":"20 \\percent",
-            "key":2
-          },
-          {
-            "value":"60 \\percent",
-            "key":3
-          }
-        ]
+      "blocks": [
+        {
+          "title":"Percent",
+          "type":"math",
+          "faces":[
+              {
+                "value":"20 \\percent",
+                "key":1,
+                "hint": "\\frac{20\\div2}{100\\div2}=\\frac{1}{5}"
+              },
+              {
+                "value":"40 \\percent",
+                "key":2,
+                "hint": "\\frac{40\\div2}{100\\div2}=\\frac{2}{5}"
+              },
+              {
+                "value":"60 \\percent",
+                "key":3,
+                "hint": "\\frac{60\\div2}{100\\div2}=\\frac{3}{5}"
+              },
+              {
+                "value":"80 \\percent",
+                "key":4,
+                "hint": "\\frac{80\\div2}{100\\div2}=\\frac{4}{5}"
+              }
+            ]
+        },
+        {
+          "title":"Fraction",
+          "type":"math",
+          "faces":[
+              {
+                "value":"\\frac{1}{5}",
+                "key":1,
+                "hint": "= \\frac{1}{5}"
+              },
+              {
+                "value":"\\frac{2}{5}",
+                "key":2,
+                "hint": "= \\frac{2}{5}"
+              },
+              {
+                "value":"\\frac{3}{5}",
+                "key":3,
+                "hint": "= \\frac{3}{5}"
+              },
+              {
+                "value":"\\frac{4}{5}",
+                "key":4,
+                "hint": "= \\frac{4}{5}"
+              }
+            ]
+        }
+      ]
     },
     {
-      "title":"Fraction",
-      "type":"math",
-      "faces":[
-          {
-            "value":"\\frac{1}{5}",
-            "key":1
-          },
-          {
-            "value":"\\frac{2}{5}",
-            "key":2
-          },
-          {
-            "value":"\\frac{3}{5}",
-            "key":3
-          }
-        ]
+      "blocks": [
+        {
+          "title":"Circle",
+          "type":"sector",
+          "sector_type":"shaded",
+          "faces":[
+              {
+                "value":"\\sector{1}{5}",
+                "key":1
+              },
+              {
+                "value":"\\sector{2}{5}",
+                "key":2
+              },
+              {
+                "value":"\\sector{3}{5}",
+                "key":3
+              },
+              {
+                "value":"\\sector{4}{5}",
+                "key":4
+              }
+            ]
+        },
+        {
+          "title":"Decimal",
+          "type":"text",
+          "faces":[
+              {
+                "value":"0.2",
+                "key":1
+              },
+              {
+                "value":"0.4",
+                "key":2
+              },
+              {
+                "value":"0.6",
+                "key":3
+              },
+              {
+                "value":"0.8",
+                "key":4
+              }
+            ]
+        }
+      ]
     }
-    ]
+  ]
 }
 ```
