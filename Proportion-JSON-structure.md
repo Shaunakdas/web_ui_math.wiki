@@ -29,7 +29,7 @@
     "total" : 120,
     "hint" : 30
   },
-  "block_count": 5,
+  "minimum_correct_count": 3,
   "sections": [
     {
       "blocks": [
@@ -177,7 +177,7 @@
     "total" : 120,
     "hint" : 30
   },
-  "block_count": 4,
+  "minimum_correct_count": 3,
   "sections": [
     {
       "question":"Match percentage with fraction",
