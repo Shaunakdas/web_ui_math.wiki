@@ -177,9 +177,9 @@
     "hint" : 30
   },
   "block_count": 4,
-  "question":"Match decimal with fraction",
   "sections": [
     {
+      "question":"Match percentage with fraction",
       "blocks": [
         {
           "title":"Percent",
@@ -236,6 +236,7 @@
       ]
     },
     {
+      "question":"Match sectors with decimal",
       "blocks": [
         {
           "title":"Circle",
