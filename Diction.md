@@ -29,6 +29,7 @@
 * `display` : Display Text of each option
 * `value` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
 * `type` : `int` for integer element; `math` for math element -> `Needed for calculating user's final answer`
+![Hint Sample](https://i.ibb.co/zrNHwg3/Screen-Shot-2019-04-06-at-5-29-09-PM.png)
 ### Examples
 #### Normal addition and multiplication of integers
 ```
@@ -45,132 +46,33 @@
         "question": "3300 divided by 11 = \\vborder\\bg[07c] 30",
         "solution": "\\frac{3300}{11}=\\frac{300*11}{11}=\\vborder\\bg[07c] 300"
         }
-    }
-  ]
-}
-```
-* Answer to above section#1 : `100` tapped once OR `10` tapped ten times 
-* Answer to above section#2 : `2` tapped four times and `3` tapped once 
-#### Addition of algebraic expressions
-```
-{
-  "title":"Division",
-  "time":{
-    "total" : 120
-  },
-  "sections": [
-    {
-      "mode": "addition",
-      "question":"3300\\n divided by 11",
-      "answer": "33",
-      "options": [
-          {
-            "id" : 1,
-            "type": "int",
-            "display": "100",
-            "value":"100"
-          },
-          {
-            "id" : 2,
-            "type": "int",
-            "display": "10",
-            "value":"10"
-          },
-          {
-            "id" : 3,
-            "type": "int",
-            "display": "5",
-            "value":"5"
-          },
-          {
-            "id" : 4,
-            "type": "int",
-            "display": "1",
-            "value":"1"
-          }
-        ]
     },
     {
-      "mode": "addition_algebra",
-      "question":"(2 + x) + (x + y)",
-      "answer": "2 + 2x + y",
-      "options": [
-          {
-            "id" : 1,
-            "type": "int",
-            "display": "1",
-            "value":"1"
-          },
-          {
-            "id" : 2,
-            "type": "math",
-            "display": "x",
-            "value":"x"
-          },
-          {
-            "id" : 3,
-            "type": "math",
-            "display": "y",
-            "value":"y"
-          }
-        ]
+      "question":"2200 divided by 11 = 200",
+      "answer": true,
+      "hint":{
+        "question": "2200 divided by 11 = \\vborder\\bg[07c] 200",
+        "solution": "\\frac{2200}{11}=\\frac{200*11}{11}=\\vborder\\bg[07c] 200"
+        }
+    },
+    {
+      "question":"8800 divided by 11 = 80",
+      "answer": true,
+      "hint":{
+        "solution": "\\frac{8800}{11}=\\frac{800*11}{11}=\\vborder\\bg[07c] 800"
+        }
+    },
+    {
+      "question":"495 divided by 11 = 46",
+      "answer": false
+    },
+    {
+      "question":"253 divided by 11 = 24",
+      "answer": true,
+      "hint":{
+        "question": "253 divided by 11 = \\vborder\\bg[07c] 23"
+        }
     }
   ]
 }
-```
-* Answer to above section#2 : `1` tapped twice, `x` tapped twice and `y` tapped once. 
-### FinalAnswerCalculation
-* For different modes, the UI behaviour will be exactly the same. The only part that will change is the way to calculate the final answer to be calculated as user input. So I want it to be 
-```
-enum DivisionOptionType
-{
-    int = 0,
-    math =1,
-    fraction = 2
-}
-public class DivisionOption
-{
-    public int id;
-    public string id;
-    public DivisionOptionType type;
-    public string display;
-    public string value;
-}
-public class DivisionOption
-{
-    public int id;
-    public string id;
-    public DivisionOptionType type;
-    public string display;
-    public string value;
-    public int tapped = 0;
-}
-string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sectionMode)
- {
-     switch (sectionMode)
-      {
-          case "addition":
-            int finalAnswer = 0
-            foreach (DivisionOption option in divisionOptions)
-              {
-                   finalAnswer = finalAnswer + Int32.Parse(option)
-              }
-            return finalAnswer.ToString();
-            break;
-          case "multiplication":
-            int finalAnswer = 0
-            foreach (DivisionOption option in divisionOptions)
-              {
-                   finalAnswer = finalAnswer*Int32.Parse(option)
-              }
-            return finalAnswer.ToString();
-            break;
-          case "addition_algebra":
-            //I will add more switch statements and similarly their calculation logics
-            break;
-          default:
-            return ""
-            break;
-      }
- }
 ```
