@@ -30,6 +30,7 @@
 * `value` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
 * `type` : `int` for integer element; `math` for math element -> `Needed for calculating user's final answer`
 ![Hint Sample](https://i.ibb.co/zrNHwg3/Screen-Shot-2019-04-06-at-5-29-09-PM.png)
+![Incorrect Answer](https://i.ibb.co/gdQD8cV/Screen-Shot-2019-04-06-at-5-35-21-PM.png)
 ### Examples
 #### Normal addition and multiplication of integers
 ```
