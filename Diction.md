@@ -2,7 +2,8 @@
 ## Input Fields :
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
 * `question` : Question Text that user sees before attempting.
-> Dont worry about highlighting the text. TexDraw will take care of highlighting the text. So the correct attemptanimation(of blasting around the highlighted text) will be in the centre of TexDraw irrespective of position of highlighted text. 
+> Dont worry about highlighting the text. TexDraw will take care of highlighting the text. So the correct attempt animation(of blasting around the highlighted text) will be in the centre of TexDraw irrespective of position of highlighted text. 
+![TexDraw Highlight](https://i.ibb.co/qC4sfxY/Screen-Shot-2019-04-06-at-6-05-43-PM.png)
 * `answer` : Answer whether it is `true`(Valid) or `false`(Error).
 * `correct_count` : Total number of questions that user has to answer correctly to get the boat to the other end. So ship movement on each correct question will be `ScreenWidth/correct_count`. 
 > Example : If user will clear a level when total correct attempts - total incorrect attempts = correct_count. If correct_count is 4, user can attempt 4 questions correctly to clear the level or attempt 1 incorrectly and 5 correctly to clear it(5-4=1)
