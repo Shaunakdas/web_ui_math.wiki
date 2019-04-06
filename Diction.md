@@ -19,14 +19,12 @@
 ## Input
 * Option Range : 2 to 5
 ### Fields :
-* `time` : _(seconds)_ `total` -> Total time allotted for this game. 
-* `block_count`: Total blocks count which will be shown in right hand top side
-#### `section object`
-* `question`: Question Text on top
-* `mode` : Doesn't affect UI. Will only impact on how to calculate final answer in the middle of screen.
-* `hint`: **Optional** if the user submits wrong answer 
-#### `option object`
-* `display` : Display Text of each option
+* `time` : _(seconds)_ `total` -> Total time allotted for this game.
+* `question` : Question Text that user sees before attempting.
+* `answer` : Answer whether it is `true`(Valid) or `false`(Error).
+#### `hint object`
+* `hint.question` : (Optional) Question Text that user sees after attempting 
+* `hint.solution` : (Optional) Solution Text that user sees if  
 * `value` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
 * `type` : `int` for integer element; `math` for math element -> `Needed for calculating user's final answer`
 ![Hint Sample](https://i.ibb.co/zrNHwg3/Screen-Shot-2019-04-06-at-5-29-09-PM.png)
