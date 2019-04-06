@@ -33,68 +33,18 @@
 #### Normal addition and multiplication of integers
 ```
 {
-  "title":"Division",
-  "lives": 3,
+  "title":"Diction",
   "time":{
     "total" : 120
   },
   "sections": [
     {
-      "mode": "addition",
-      "question":"3300\\n divided by 11",
-      "answer": "33",
-      "hint":"\\frac{3300}{11}=\\frac{300*11}{11}=300",
-      "options": [
-          {
-            "id" : 1,
-            "type": "int",
-            "display": "100",
-            "value":100
-          },
-          {
-            "id" : 2,
-            "type": "int",
-            "display": "10",
-            "value":10
-          },
-          {
-            "id" : 3,
-            "type": "int",
-            "display": "5",
-            "value":5
-          },
-          {
-            "id" : 4,
-            "type": "int",
-            "display": "1",
-            "value":1
-          }
-        ]
-    },
-    {
-      "mode": "multiplication",
-      "question":"48",
-      "answer": "48",
-      "options": [
-          {
-            "id" : 1,
-            "type": "int",
-            "display": 2,
-            "value":2
-          },
-          {
-            "id" : 2,
-            "type": "int",
-            "display": "3",
-            "value":3
-          },
-          {
-            "id" : 3,
-            "type": "int",
-            "display": "5",
-            "value":5
-          }
-        ]
+      "question":"3300 divided by 11 = 30",
+      "answer": false,
+      "hint":{
+        "question": "3300 divided by 11 = \\vborder\\bg[07c] 30",
+        "solution": "\\frac{3300}{11}=\\frac{300*11}{11}=\\vborder\\bg[07c] 300"
+        }
     }
   ]
 }
