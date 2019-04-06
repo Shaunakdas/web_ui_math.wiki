@@ -23,14 +23,38 @@
 * `question` : Question Text that user sees before attempting.
 * `answer` : Answer whether it is `true`(Valid) or `false`(Error).
 #### `hint object`
-* `hint.question` : (Optional) Question Text that user sees after attempting 
-* `hint.solution` : (Optional) Solution Text that user sees if  
-* `value` : blocks can be matched with matching keys. _Note: Before beginning game, you should randomize the faces of blocks so that blocks are not matched_
-* `type` : `int` for integer element; `math` for math element -> `Needed for calculating user's final answer`
+* Hint Object is only used if the user attempts incorrectly.
+* `hint.question` : (Optional) Question Text that user sees after attempting
+* `hint.solution` : (Optional) Solution Text that user sees 
+##### `hint Json object examples`
+* Both `hint.question` and `hint.solution` is present
+```
+   {
+      "question":"2200 divided by 11 = 200",
+      "answer": true,
+      "hint":{
+        "question": "2200 divided by 11 = \\vborder\\bg[07c] 200",
+        "solution": "\\frac{2200}{11}=\\frac{200*11}{11}=\\vborder\\bg[07c] 200"
+        }
+    }
+```
+* So this screen will be shown after the user attempts incorrectly. Top content is `hint.question` and below content is `hint.solution`
 ![Hint Sample](https://i.ibb.co/zrNHwg3/Screen-Shot-2019-04-06-at-5-29-09-PM.png)
+* Only `hint.solution` is present
+* So last screen will be shown after the user attempts incorrectly. Top content is `question` and below content is `hint.solution`
+* Only `hint.question` is present
+```
+   {
+      "question":"2200 divided by 11 = 200",
+      "answer": true,
+      "hint":{
+        "question": "2200 divided by 11 = \\vborder\\bg[07c] 200"
+        }
+    }
+```
+* So this screen will be shown after the user attempts incorrectly. This content is `hint.question`
 ![Incorrect Answer](https://i.ibb.co/gdQD8cV/Screen-Shot-2019-04-06-at-5-35-21-PM.png)
-### Examples
-#### Normal addition and multiplication of integers
+### Complete Question JSON object Examples
 ```
 {
   "title":"Diction",
