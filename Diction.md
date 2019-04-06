@@ -16,18 +16,16 @@
 #### Laws of Exponents
 #### Decimal Number system
 #### Percentage
-## Input
-* Option Range : 2 to 5
-### Fields :
+## Input Fields :
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
 * `question` : Question Text that user sees before attempting.
 * `answer` : Answer whether it is `true`(Valid) or `false`(Error).
-#### `hint object`
+### `hint object`
 * Hint Object is only used if the user attempts incorrectly.
 * `hint.question` : (Optional) Question Text that user sees after attempting
 * `hint.solution` : (Optional) Solution Text that user sees 
-##### `hint Json object examples`
-* Both `hint.question` and `hint.solution` is present
+### `hint Json object examples`
+#### Both `hint.question` and `hint.solution` is present
 ```
    {
       "question":"2200 divided by 11 = 200",
@@ -40,9 +38,9 @@
 ```
 * So this screen will be shown after the user attempts incorrectly. Top content is `hint.question` and below content is `hint.solution`
 ![Hint Sample](https://i.ibb.co/zrNHwg3/Screen-Shot-2019-04-06-at-5-29-09-PM.png)
-* Only `hint.solution` is present
+#### Only `hint.solution` is present
 * So last screen will be shown after the user attempts incorrectly. Top content is `question` and below content is `hint.solution`
-* Only `hint.question` is present
+#### Only `hint.question` is present
 ```
    {
       "question":"2200 divided by 11 = 200",
