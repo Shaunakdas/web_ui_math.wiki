@@ -20,6 +20,8 @@
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
 * `question` : Question Text that user sees before attempting.
 * `answer` : Answer whether it is `true`(Valid) or `false`(Error).
+* `correct_count` : Total number of questions that user has to answer correctly to get the boat to the other end. So ship movement on each correct question will be `ScreenWidth/correct_count`. 
+> Example : If user will clear a level when total correct attempts - total incorrect attempts = correct_count. If correct_count is 4, user can attempt 4 questions correctly to clear the level or attempt 1 incorrectly and 5 correctly to clear it(5-4=1)
 ### `hint object`
 * Hint Object is only used if the user attempts incorrectly.
 * `hint.question` : (Optional) Question Text that user sees after attempting
@@ -56,6 +58,7 @@
 ```
 {
   "title":"Diction",
+  "correct_count":4,
   "time":{
     "total" : 120
   },
