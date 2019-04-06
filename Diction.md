@@ -1,21 +1,4 @@
 ## Chapters
-### Knowing your numbers (CBSE)
-#### Highest and smallest numbers
-#### Roman Numerals
-### Playing with numbers
-#### HCF, LCM
-#### Prime Factorization
-#### Adding mixed fractions
-#### Place Value Table
-### Algebraic Expressions
-#### Factors of term
-#### Coefficients
-#### Addition and subtraction of algebraic expressions
-### Exponents and Powers
-#### Exponents
-#### Laws of Exponents
-#### Decimal Number system
-#### Percentage
 ## Input Fields :
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
 * `question` : Question Text that user sees before attempting.
