@@ -2,7 +2,10 @@
 ## Input Fields :
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
 * `question` : Question Text that user sees in the bottom of screen.
-* `correct_count` : Total number of questions that user has to answer correctly to get the boat to the other end. So ship movement on each correct question will be `ScreenWidth/correct_count`. 
+* `pair_count` : Total number of questions that user has to answer correctly.
+### `pair` object
+* `options` : 2 option which will be paired. All the first element in option objects will have same colour. Similarly, all the second element in option objects will have same colour.
+* `hint` : (Optional) If user taps on any element in any pair object and then taps incorrect element, then hint text is shown.
 ### Complete Question JSON object Examples
 ```
 {
