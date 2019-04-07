@@ -1,40 +1,8 @@
 ## Chapters
 ## Input Fields :
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
-* `question` : Question Text that user sees before attempting.
-* `answer` : Answer whether it is `true`(Valid) or `false`(Error).
+* `question` : Question Text that user sees in the bottom of screen.
 * `correct_count` : Total number of questions that user has to answer correctly to get the boat to the other end. So ship movement on each correct question will be `ScreenWidth/correct_count`. 
-> Example : If user will clear a level when total correct attempts - total incorrect attempts = correct_count. If correct_count is 4, user can attempt 4 questions correctly to clear the level or attempt 1 incorrectly and 5 correctly to clear it(5-4=1)
-### `hint object`
-* Hint Object is only used if the user attempts incorrectly.
-* `hint.question` : (Optional) Question Text that user sees after attempting
-* `hint.solution` : (Optional) Solution Text that user sees 
-### `hint Json object examples`
-#### Both `hint.question` and `hint.solution` is present
-```
-   {
-      "question":"2200 divided by 11 = 200",
-      "answer": true,
-      "hint":{
-        "question": "2200 divided by 11 = \\vborder\\bg[07c] 200",
-        "solution": "\\frac{2200}{11}=\\frac{200*11}{11}=\\vborder\\bg[07c] 200"
-        }
-    }
-```
-* So this screen will be shown after the user attempts incorrectly. Top content is `hint.question` and below content is `hint.solution`
-#### Only `hint.solution` is present
-* So last screen will be shown after the user attempts incorrectly. Top content is `question` and below content is `hint.solution`
-#### Only `hint.question` is present
-```
-   {
-      "question":"2200 divided by 11 = 200",
-      "answer": true,
-      "hint":{
-        "question": "2200 divided by 11 = \\vborder\\bg[07c] 200"
-        }
-    }
-```
-* So this screen will be shown after the user attempts incorrectly. This content is `hint.question`
 ### Complete Question JSON object Examples
 ```
 {
