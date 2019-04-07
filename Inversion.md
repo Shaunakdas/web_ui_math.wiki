@@ -5,6 +5,7 @@
 * `pair_count` : Total number of questions that user has to answer correctly.
 * `entry_sequence` : The sequence in which bubbles will be sent.
 > eg. [3,3,8,1,1,1,1,1,1] -> First 3 elements, then 3 elements and then 8 elements together and then 1 element will be coming periodically.
+
 > 3 and 3 will be fixed in first and second count in entry_sequence. And there should be 1 pair in first 3 and next 3 so that user can burst in first 2 rounds and then everything will be come automatically.
 ### `pair` object
 * `options` : 2 option which will be paired. All the first element in option objects will have same colour. Similarly, all the second element in option objects will have same colour.
