@@ -3,6 +3,8 @@
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
 * `question` : Question Text that user sees in the bottom of screen.
 * `pair_count` : Total number of questions that user has to answer correctly.
+* `entry_delay` :  Delay in entry of single bubbles.
+> eg. [3,3,8,1,1,1,1,1,1] -> First 3 indexes in this sequence dont need entry_delay as First element will come immediately, second count will come only when One pair is burst and third counts will come only when second count burst. Then 1 element will be coming periodically with time delay(eg. 4 second).
 * `entry_sequence` : The sequence in which bubbles will be sent.
 > eg. [3,3,8,1,1,1,1,1,1] -> First 3 elements, then 3 elements and then 8 elements together and then 1 element will be coming periodically.
 
@@ -14,12 +16,14 @@
 FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. --> then user taps on "4" which is incorrect
 --> then we have to show hint from the pair object containing "a"
 { "options":[ "a", "2"], "hint":"a should match to 2" }
+* `powerup` : boolean flag to decide whether to show powerup like snoe fall, or arrow strike, etc
 ### Complete Question JSON object Examples
 ```
 {
   "title":"Inversion",
   "pair_count":20,
   "entry_sequence":[3,3,8,1,1,1,1,1,1],
+  "entry_delay": 4,
   "time":{
     "total" : 120
   },
@@ -71,7 +75,8 @@ FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. 
     },
     {
       "options":[ "8\\frac{3}{5}", "\\frac{43}{5}"],
-      "hint":"2\\frac{1}{3}=\\frac{3*2 +1}{3}=\\frac{7}{3}"
+      "hint":"2\\frac{1}{3}=\\frac{3*2 +1}{3}=\\frac{7}{3}",
+      "powerup": true
     },
     {
       "options":[ "2\\frac{1}{7}", "\\frac{15}{7}"],
@@ -87,7 +92,8 @@ FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. 
     },
     {
       "options":[ "3\\frac{3}{7}", "\\frac{24}{7}"],
-      "hint":"3\\frac{3}{7}=\\frac{3*3 +3}{7}=\\frac{18}{7}"
+      "hint":"3\\frac{3}{7}=\\frac{3*3 +3}{7}=\\frac{18}{7}",
+      "powerup": true
     },
     {
       "options":[ "5\\frac{3}{7}", "\\frac{38}{7}"],
