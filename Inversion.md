@@ -3,12 +3,12 @@
 * `time` : _(seconds)_ `total` -> Total time allotted for this game.
 * `question` : Question Text that user sees in the bottom of screen.
 * `pair_count` : Total number of questions that user has to answer correctly.
-* `entry_delay` :  Delay in entry of single bubbles.
-> eg. [3,3,8,1,1,1,1,1,1] -> First 3 indexes in this sequence dont need entry_delay as First element will come immediately, second count will come only when One pair is burst and third counts will come only when second count burst. Then 1 element will be coming periodically with time delay(eg. 4 second).
 * `entry_sequence` : The sequence in which bubbles will be sent.
 > eg. [3,3,8,1,1,1,1,1,1] -> First 3 elements, then 3 elements and then 8 elements together and then 1 element will be coming periodically.
 
 > 3 and 3 will be fixed in first and second count in entry_sequence. And there should be 1 pair in first 3 and next 3 so that user can burst in first 2 rounds and then everything will be come automatically.
+* `entry_delay` :  Delay in entry of single bubbles.
+> eg. [3,3,8,1,1,1,1,1,1] -> First 3 indexes in this sequence dont need entry_delay as First element will come immediately, second count will come only when One pair is burst and third counts will come only when second count burst. Then 1 element will be coming periodically with time delay(eg. 4 second).
 ### `pair` object
 * `options` : 2 option which will be paired. All the first element in option objects will have same colour. Similarly, all the second element in option objects will have same colour.
 * `hint` : (Optional) If user taps on any element in any pair object and then taps incorrect element, then hint text is shown.
