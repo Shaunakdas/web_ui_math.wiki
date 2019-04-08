@@ -13,10 +13,7 @@
 > Eg. lets us assume "a" matches with 2, we have these bubles in screen:- a, b, c, 2, 3, 4,
 Lets say user taps on "a"  -> then"2", "3" and "4" will be highlighted. -> then user taps on "4" which is incorrect
 then we have to show hint from the pair object containing "a"
-{
-      "options":[ "a", "2"],
-      "hint":"2\\frac{1}{3}=\\frac{3*2 +1}{3}=\\frac{7}{3}"
-    }
+{ "options":[ "a", "2"], "hint":"a should match to 2" }
 ### Complete Question JSON object Examples
 ```
 {
