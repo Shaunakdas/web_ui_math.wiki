@@ -10,9 +10,9 @@
 ### `pair` object
 * `options` : 2 option which will be paired. All the first element in option objects will have same colour. Similarly, all the second element in option objects will have same colour.
 * `hint` : (Optional) If user taps on any element in any pair object and then taps incorrect element, then hint text is shown.
-> Eg. lets us assume "a" matches with 2, we have these bubles in screen:- a, b, c, 2, 3, 4,
-Lets say user taps on "a"  -> then"2", "3" and "4" will be highlighted. -> then user taps on "4" which is incorrect
-then we have to show hint from the pair object containing "a"
+> Eg. lets us assume "a" matches with 2, we have these bubles in screen:- a, b, c, 2, 3, 4. 
+FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. --> then user taps on "4" which is incorrect
+--> then we have to show hint from the pair object containing "a"
 { "options":[ "a", "2"], "hint":"a should match to 2" }
 ### Complete Question JSON object Examples
 ```
