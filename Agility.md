@@ -11,7 +11,9 @@
 * `question`: Question Text on top
 * `options` : (Count Range: 2-4)
 > If 2 options, show options like the options in UI in agility, one below another.
+
 > If 3 options, show options like the options in UI in agility, one below another.
+
 > If 4 options, show options like the UI in Purchasing, 2 options in a row.
 ![Purchasing Options](https://s2.gifyu.com/images/Screen-Shot-2019-04-11-at-9.33.45-AM.png)
 * `hint`: **Optional** if the user submits wrong answer 
