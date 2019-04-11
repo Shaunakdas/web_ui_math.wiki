@@ -10,6 +10,10 @@
 #### `section object`
 * `question`: Question Text on top
 * `options` : (Count Range: 2-4)
+> If 2 options, show options like the options in UI in agility, one below another.
+> If 3 options, show options like the options in UI in agility, one below another.
+> If 4 options, show options like the UI in Purchasing, 2 options in a row.
+![Purchasing Options](https://s2.gifyu.com/images/Screen-Shot-2019-04-11-at-9.33.45-AM.png)
 * `hint`: **Optional** if the user submits wrong answer 
 #### `option object`
 * `answer` : Display Text of each option
@@ -152,5 +156,5 @@
 ![Only Correct answer](https://s2.gifyu.com/images/ezgif.com-video-to-gif-17cff62704f43d4c3.gif)
 2. Show hint (if hint provided)
 
-first show correct answer like the last example without any continue button and then show hint using this animation
+first show correct answer like the last example without any continue button and then show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
