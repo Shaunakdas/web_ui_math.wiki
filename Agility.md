@@ -148,7 +148,7 @@
 ```
 ### Incorrect attempt behaviour
 1. Show correct answer(if hint not provided)
-![Only Correct answer](https://s2.gifyu.com/images/ezgif.com-video-to-gif-17cff62704f43d4c3.md.gif)
+![Only Correct answer](https://s2.gifyu.com/images/ezgif.com-video-to-gif-17cff62704f43d4c3.gif)
 2. Show hint (if hint provided)
 first show correct answer like the last example without any continue button and then show hint using this animation
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
