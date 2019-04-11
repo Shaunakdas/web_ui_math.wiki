@@ -109,7 +109,9 @@
 ```
 ### Incorrect attempt behaviour
 1. Show correct answer(if hint not provided)
+
 Show the correct answer just like the Tipping animation for incorrect attempt
+
 2. Show hint (if hint provided)
 
 Show the correct answer just like the Tipping animation for incorrect attempt and then show hint using this animation.
