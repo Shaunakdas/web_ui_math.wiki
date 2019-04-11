@@ -115,6 +115,7 @@
     },
     {
       "question":"If Sarita's present age is y years, what was be her age 3 years back?",
+      "hint":"If y is the Susan's present age in years,\\n then 3 years ago she was (y - 3) years",
       "options": [
           {
             "answer": "y - 5",
