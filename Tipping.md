@@ -1,7 +1,7 @@
 ## Chapters
 ## Input
 ### Fields :
-* `lives` : 3 
+* `lives` : Total incorrect attempts allowed 
 * `correct_count`: Total correct question attempts needed to clear this game.
 * `time` : _(seconds)_ 
 #### `time object`
