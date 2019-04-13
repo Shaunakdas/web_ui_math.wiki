@@ -5,83 +5,59 @@
 * `time` : _(seconds)_ 
 #### `time object`
 1. `total` -> It wont be shown in the UI, but if the user doesn't completes the game in this much time, then the game is shut down.
+2. `question` -> time to answer one question. In last 10 seconds of this time period, timer will be shown above the question, just like Elevate.
 #### `section object`
-* `question`: Question Text on top
-* `hint`: **Optional** if the user couldn't tap on all the options in given time per section.
-* `items`
-#### `item object`
-* `upper` : Display Text of each item in upper box
-* `lower` : **Optional** Display Text of each item in lower box
-* `attempted` : After each item is tapped in correct sequence, upper text is replaced with tick mark and this value is shown in lower section of item.
-* `sequence` : Correct order in which the items should be tapped
+* `question`: Question Text on top. In contrast to elevate, the animation will happen to whole question instead of just first part of question. So the square box animation will around the whole `10% of 200` instead of just `10%`
+![Question animation](https://s2.gifyu.com/images/ezgif.com-crop8c6a131b49b6938a.gif)
+* `tips`: **Optional** will be shown be low the question text. In contrast to elevate, in our game, there is no continuous question. So every question will have its own list of tips. Tips can be multiple (1 or 2) and will apear below question
+* `numpad` : **Optional** In elevate, the numpad has 10 numerical values, back button and submit button. In our game, there might be extra fields (min: 0, max: 3). These characters will be shown in an extra row on top of 4 rows of numpad.
+* `hint` : **Optional** Show hint if user answers the question incorrectly.
+* `answer` : When user clicks on any button in numpad, all the button texts are joined together and is compared with this key.
 ### Examples
 #### Normal addition and multiplication of integers
 ```
 {
-  "title":"Discounting",
-  "lives": 3,
+  "title":"Percentages",
+  "lives": 4,
   "time":{
     "total" : 120,
-    "section" : 15
+    "question" : 20
   },
   "sections": [
     {
-      "question":"Tap the items in increasing order",
-      "hint": "5 - 3 = 2 \\n 2 - 3 = -1 \\n Hence -1 < 1 < 2",
-      "items": [
-          {
-            "upper": "5",
-            "lower": "-3",
-            "attempted": "2",
-            "sequence" : 3
-          },
-          {
-            "upper": "2",
-            "lower": "-3",
-            "attempted": "-1",
-            "sequence" : 1
-          },
-          {
-            "upper": "1",
-            "lower": "",
-            "attempted": "1",
-            "sequence" : 2
-          }
-        ]
+      "question":"2 \\times -3",
+      "tips": [ "2 \\times 3 = 6"],
+      "hint" : "2 \\times -3 \\n = -(2 \\times 3) \\n = -6",
+      "answer" : "-6",
+      "numpad": ["-"]
     },
     {
-      "question":"Tap the items in increasing order",
-      "hint": "\\frac{1-2}{7} = \\frac{-1}{7} \\n \\frac{2+3}{7} = \\frac{5}{7} \\n Hence \\frac{-1}{7} < \\frac{1}{7} < \\frac{5}{7}",
-      "items": [
-          {
-            "upper": "\\frac{1}{7}",
-            "lower": "",
-            "attempted": "\\frac{1}{7}",
-            "sequence" : 2
-          },
-          {
-            "upper": "\\frac{2+3}{7}",
-            "lower": "",
-            "attempted": "\\frac{5}{7}",
-            "sequence" : 3
-          },
-          {
-            "upper": "\\frac{1-2}{7}",
-            "lower": "",
-            "attempted": "\\frac{-1}{7}",
-            "sequence" : 1
-          }
-        ]
+      "question":"20 \\times -3",
+      "tips": [ "20 \\times -1 = -20", "20 \\times 3 = 60"],
+      "answer" : "-60",
+      "numpad": ["-"]
+    },
+    {
+      "question":"1.2 \\times -3",
+      "tips": [ "1.2 \\times 3 = 3.6"],
+      "answer" : "-3.6",
+      "numpad": ["-","."]
+    },
+    {
+      "question":"1,200.2 \\times -3",
+      "tips": [ "1,200 \\times 3 = 3,600", "0.2 \\times 3 = 0.6"],
+      "answer" : "-3,600.6",
+      "numpad": ["-",".",","]
     }
   ]
 }
 ```
 ### Incorrect attempt behaviour
+* Kindly follow percentages exactly for both following scenarios
 1. Show correct answer(if hint not provided)
 
-Show the correct answer just like the Tipping animation for incorrect attempt
+Show the correct answer just like the Percentages animation for incorrect attempt
 
 2. Show hint (if hint provided)
 
-Show the correct answer just like the Tipping animation for incorrect attempt and then show hint using this animation.
-![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+Show the correct answer and show hint just like the Percentages animation for incorrect attempt 
