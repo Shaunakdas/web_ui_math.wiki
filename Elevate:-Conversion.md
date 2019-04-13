@@ -2,6 +2,7 @@
 ## Input
 ### Fields :
 * `lives` : Total incorrect attempts allowed
+* `correct_count` : Total number of items that user has to arrange correctly to clear the level.
 * `time` : _(seconds)_ 
 #### `time object`
 1. `total` -> It wont be shown in the UI, but if the user doesn't completes the game in this much time, then the game is shut down.
@@ -18,6 +19,7 @@
 ```
 {
   "title":"Conversion",
+  "correct_count":10,
   "lives": 3,
   "time":{
     "total" : 120,
