@@ -8,13 +8,11 @@
 2. `section` -> time to answer one section. In this duration, the shadow will go from top to bottom.
 #### `section object`
 * `question`: Question Text on top
-* `hint`: **Optional** if the user couldn't tap on all the options in given time per section.
 * `items`
 #### `item object`
 * `upper` : Display Text of each item in upper box
-* `lower` : **Optional** Display Text of each item in lower box
-* `attempted` : After each item is tapped in correct sequence, upper text is replaced with tick mark and this value is shown in lower section of item.
-* `sequence` : Correct order in which the items should be tapped
+* `lower` : **Optional** Display Text of each item in lower box. To be shown if the item is arranged incorrectly.
+* `sequence` : Correct order in which the items should be arranged
 ### Examples
 #### Normal addition and multiplication of integers
 ```
@@ -120,9 +118,4 @@
 ### Incorrect attempt behaviour
 1. Show correct answer(if hint not provided)
 
-Show the correct answer just like the Tipping animation for incorrect attempt
-
-2. Show hint (if hint provided)
-
-Show the correct answer just like the Tipping animation for incorrect attempt and then show hint using this animation.
-![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+Show the correct answer just like the Conversion animation for incorrect attempt
