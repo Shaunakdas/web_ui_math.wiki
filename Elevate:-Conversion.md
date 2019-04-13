@@ -19,7 +19,7 @@
 #### Normal addition and multiplication of integers
 ```
 {
-  "title":"Discounting",
+  "title":"Conversion",
   "lives": 3,
   "time":{
     "total" : 120,
@@ -27,50 +27,90 @@
   },
   "sections": [
     {
-      "question":"Tap the items in increasing order",
-      "hint": "5 - 3 = 2 \\n 2 - 3 = -1 \\n Hence -1 < 1 < 2",
+      "question":"Arrange items in increasing order",
       "items": [
           {
-            "upper": "5",
-            "lower": "-3",
-            "attempted": "2",
-            "sequence" : 3
+            "upper": "382",
+            "lower": "3-digit number",
+            "sequence" : 2
           },
           {
-            "upper": "2",
-            "lower": "-3",
-            "attempted": "-1",
+            "upper": "4972",
+            "lower": "4-digit number",
+            "sequence" : 4
+          },
+          {
+            "upper": "18",
+            "lower": "2-digit number",
             "sequence" : 1
           },
           {
-            "upper": "1",
-            "lower": "",
-            "attempted": "1",
-            "sequence" : 2
+            "upper": "59785",
+            "lower": "5-digit number",
+            "sequence" : 5
+          },
+          {
+            "upper": "750",
+            "lower": "3-digit number",
+            "sequence" : 3
           }
         ]
     },
     {
-      "question":"Tap the items in increasing order",
-      "hint": "\\frac{1-2}{7} = \\frac{-1}{7} \\n \\frac{2+3}{7} = \\frac{5}{7} \\n Hence \\frac{-1}{7} < \\frac{1}{7} < \\frac{5}{7}",
       "items": [
           {
-            "upper": "\\frac{1}{7}",
-            "lower": "",
-            "attempted": "\\frac{1}{7}",
+            "upper": "9867",
+            "lower": "9 is at thousandth place",
+            "sequence" : 5
+          },
+          {
+            "upper": "4972",
+            "lower": "4 is at thousandth place",
             "sequence" : 2
           },
           {
-            "upper": "\\frac{2+3}{7}",
-            "lower": "",
-            "attempted": "\\frac{5}{7}",
+            "upper": "1834",
+            "lower": "1 is at thousandth place",
+            "sequence" : 1
+          },
+          {
+            "upper": "5978",
+            "lower": "5 is at thousandth place",
             "sequence" : 3
           },
           {
-            "upper": "\\frac{1-2}{7}",
-            "lower": "",
-            "attempted": "\\frac{-1}{7}",
+            "upper": "7508",
+            "lower": "7 is at thousandth place",
+            "sequence" : 4
+          }
+        ]
+    },
+    {
+      "items": [
+          {
+            "upper": "5986",
+            "lower": "Thousand place is same. 9 is at hundredth place",
+            "sequence" : 5
+          },
+          {
+            "upper": "5497",
+            "lower": "Thousand place is same. 4 is at hundredth place",
+            "sequence" : 2
+          },
+          {
+            "upper": "5183",
+            "lower": "Thousand place is same. 1 is at hundredth place",
             "sequence" : 1
+          },
+          {
+            "upper": "5597",
+            "lower": "Thousand place is same. 5 is at hundredth place",
+            "sequence" : 3
+          },
+          {
+            "upper": "5750",
+            "lower": "Thousand place is same. 7 is at hundredth place",
+            "sequence" : 4
           }
         ]
     }
