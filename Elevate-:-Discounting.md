@@ -14,88 +14,63 @@
 * `upper` : Display Text of each item in upper box
 * `lower` : **Optional** Display Text of each item in lower box
 * `attempted` : After each item is tapped in correct sequence, upper text is replaced with tick mark and this value is shown in lower section of item.
-* `order` : Correct order in which the items should be tapped
+* `sequence` : Correct order in which the items should be tapped
 ### Examples
 #### Normal addition and multiplication of integers
 ```
 {
-  "title":"Tipping",
+  "title":"Discounting",
   "lives": 3,
-  "correct_count": 4,
   "time":{
     "total" : 120,
-    "option" : 6
+    "section" : 15
   },
   "sections": [
     {
-      "bubble":"Like Fractions",
-      "question":"Pop like fraction of \\frac{1}{13}",
-      "tip":"Like fractions have same denominator",
-      "hint": "Like fractions have same denominator",
-      "correct_option_count": 4,
-      "options": [
+      "question":"Tap the items in increasing order",
+      "hint": "5 - 3 = 2 \\n 2 - 3 = -1 \\n Hence -1 < 1 < 2",
+      "items": [
           {
-            "answer": "\\frac{1}{13}",
-            "correct":true
+            "upper": "5",
+            "lower": "-3",
+            "attempted": "2",
+            "sequence" : 3
           },
           {
-            "answer": "\\frac{3}{13}",
-            "correct":true
+            "upper": "2",
+            "lower": "-3",
+            "attempted": "-1",
+            "sequence" : 1
           },
           {
-            "answer": "\\frac{13}{3}",
-            "correct":false
-          },
-          {
-            "answer": "\\frac{4}{13}",
-            "correct":true
-          },
-          {
-            "answer": "\\frac{5}{31}",
-            "correct":false
-          },
-          {
-            "answer": "\\frac{10}{13}",
-            "correct":true
-          },
-          {
-            "answer": "\\frac{13}{13}",
-            "correct":true
+            "upper": "1",
+            "lower": "",
+            "attempted": "1",
+            "sequence" : 2
           }
         ]
     },
     {
-      "bubble":"Multiples",
-      "question":"Pop multiples of 6",
-      "tip":"If number is divisble by 6, then it is a multiple of 6",
-      "options": [
+      "question":"Tap the items in increasing order",
+      "hint": "\\frac{1-2}{7} = \\frac{-1}{7} \\n \\frac{2+3}{7} = \\frac{5}{7} \\n Hence \\frac{-1}{7} < \\frac{1}{7} < \\frac{5}{7}",
+      "items": [
           {
-            "answer": "12",
-            "correct":true
+            "upper": "\\frac{1}{7}",
+            "lower": "",
+            "attempted": "\\frac{1}{7}",
+            "sequence" : 2
           },
           {
-            "answer": "31",
-            "correct":false
+            "upper": "\\frac{2+3}{7}",
+            "lower": "",
+            "attempted": "\\frac{5}{7}",
+            "sequence" : 3
           },
           {
-            "answer": "\\frac{1}{6}",
-            "correct":false
-          },
-          {
-            "answer": "60",
-            "correct":true
-          },
-          {
-            "answer": "36",
-            "correct":true
-          },
-          {
-            "answer": "61",
-            "correct":false
-          },
-          {
-            "answer": "3",
-            "correct":false
+            "upper": "\\frac{1-2}{7}",
+            "lower": "",
+            "attempted": "\\frac{-1}{7}",
+            "sequence" : 1
           }
         ]
     }
