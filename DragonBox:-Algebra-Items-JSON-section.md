@@ -232,34 +232,42 @@
 
 ![Zero](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.40.47-AM.png)
 
-1. Fish Positive `"id": 215`
+2. Fish Positive `"id": 215`
 
 ![Fish Positive](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.39.18-AM.png)
 
-1. Fish Negative `"id": 215`
+3. Fish Negative `"id": 215`
 
 ![Fish Negative](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.39.25-AM.png)
 
-1. Fruit Positive `"id": 215`
+4. Fruit Positive `"id": 215`
 
 ![Fruit Positive](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.40.36-AM.png)
 
-1. Fruit Negative `"id": 215`
+5. Fruit Negative `"id": 215`
 
 ![Fruit Negative](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.40.41-AM.png)
 
-1. Block Positive `"id": 215`
+6. Block Positive `"id": 215`
 
 ![Block Positive](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.40.52-AM.png)
 
-1. 4 Dot Dice Positive `"id": 215`
+7. 4 Dot Dice Positive `"id": 215`
 
 ![4 Dot Dice Positive](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.39.30-AM.png)
-1. 4 dot Dice Negative `"id": 215`
+
+8. 4 dot Dice Negative `"id": 215`
+
 ![4 dot Dice Negative](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-7.39.33-AM.png)
-1. **a** positive `"id": 215`
+
+9. **a** positive `"id": 215`
+
 ![a positive](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-12.30.34-PM.png)
-1. **a** negative`"id": 215`
+
+10. **a** negative`"id": 215`
+
 ![a negative](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-12.30.28-PM.png)
-1. **x** positive `"id": 215`
+
+11. **x** positive `"id": 215`
+
 ![x positive](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-12.30.38-PM.png)
