@@ -51,3 +51,30 @@
   }
 }
 ```
+```
+{
+  "question" : {
+    "mode": "fraction",
+    "steps": 4,
+    "sections":{
+      "left":{
+        "items": [1,2,3],
+        "fractions": [
+            {
+              "upper" : [1,2],
+              "lower" : [3]
+            }
+          ]
+      },
+      "right":{
+        "items": [3,5,11]
+      },
+      "bottom":{
+        "tap": true,
+        "hint": true,
+        "items" : [4,6]
+      }
+    }
+  }
+}
+```
