@@ -193,3 +193,13 @@
   }
 }
 ```
+
+# Interaction
+## Addition
+1. Tap Zero : User can tap on `zero` item and it will vanish
+2. Drop on negative : User can drag positive item on top of its negative counterpart. Positive fish can be dropped on negative fish
+3. Add card from Deck : Cards can be added from bottom deck to any side, after that it has to be added to other side also.
+4. Tap Deck Card : Cards in bottom deck can be tapped to become its negative counterpart
+## Fraction
+5. Division : Cards from deck can be dragged to get into denominator of a fraction or dragged into being multiplied with a numerator
+6. Multiply with 1 : Card of value 1 dot of dice can be dragged into another item
