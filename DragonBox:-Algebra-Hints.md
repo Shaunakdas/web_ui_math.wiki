@@ -37,6 +37,7 @@
 ```
 8. Drop Deck Card in lower of fraction 
 ![Drop Deck Card in lower of fraction](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.10.24-AM.png)
+![Drop both places](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.10.35-AM.png)
 ```
 
 ```
