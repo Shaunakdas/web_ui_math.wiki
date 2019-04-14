@@ -10,7 +10,7 @@
 ## Question Section
 * Goal of each level is to clear the section where there is a variable to clear all the items on that section except that variable.
 * JSON examples :
-1.  
+1. Null Samples 
 ![Null Samples](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.17.50-AM.png)
 ```
 {
@@ -32,7 +32,8 @@
   }
 }
 ```
-2. ![Negative Samples](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.18.13-AM.png)
+2. Negative Samples
+![Negative Samples](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.18.13-AM.png)
 ```
 
 {
@@ -55,7 +56,8 @@
 }
 ```
 
-3. ![Bottom First Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.21.02-AM.png)
+3. Bottom First Example
+![Bottom First Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.21.02-AM.png)
 ```
 
 {
@@ -77,7 +79,8 @@
   }
 }
 ```
-4. ![Text constants](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.22.02-AM.png)
+4. Text constants
+![Text constants](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.22.02-AM.png)
 ```
 {
   "question" : {
