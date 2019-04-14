@@ -20,18 +20,15 @@
     "steps": 4,
     "sections":{
       "left":{
-        "items": [1,2,3]
+        "items": [1,1,100]
       },
       "right":{
-        "items": [3,5,11]
-      },
-      "bottom":{
-        "tap": true,
-        "items" : [4,6]
+        "items": [10]
       }
     }
   }
 }
+
 ```
 2. Negative Samples
 ![Negative Samples](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.18.13-AM.png)
@@ -39,18 +36,14 @@
 
 {
   "question" : {
-    "mode": "addition",
+    "mode": "fraction",
     "steps": 4,
     "sections":{
       "left":{
-        "items": [1,2,3]
+        "items": [4]
       },
       "right":{
-        "items": [3,5,11]
-      },
-      "bottom":{
-        "tap": true,
-        "items" : [4,6]
+        "items": [100,8,9,208,209]
       }
     }
   }
@@ -60,21 +53,19 @@
 3. Bottom First Example
 ![Bottom First Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.21.02-AM.png)
 ```
-
 {
   "question" : {
     "mode": "addition",
     "steps": 4,
     "sections":{
       "left":{
-        "items": [1,2,3]
+        "items": [2,100]
       },
       "right":{
-        "items": [3,5,11]
+        "items": [12]
       },
       "bottom":{
-        "tap": true,
-        "items" : [4,6]
+        "items" : [3]
       }
     }
   }
@@ -89,14 +80,13 @@
     "steps": 4,
     "sections":{
       "left":{
-        "items": [1,2,3]
+        "items": [100,200]
       },
       "right":{
-        "items": [3,5,11]
+        "items": [12]
       },
       "bottom":{
-        "tap": true,
-        "items" : [4,6]
+        "items" : [201]
       }
     }
   }
@@ -111,14 +101,14 @@
     "steps": 4,
     "sections":{
       "left":{
-        "items": [1,2,3]
+        "items": [8,200,201]
       },
       "right":{
-        "items": [3,5,11]
+        "items": [102,12]
       },
       "bottom":{
         "tap": true,
-        "items" : [4,6]
+        "items" : [12]
       }
     }
   }
