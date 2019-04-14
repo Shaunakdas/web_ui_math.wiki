@@ -199,7 +199,7 @@
         "positive" : true
       },
       {
-        "id": 31,
+        "id": 32,
         "display" : "dice",
         "value" : 6,
         "type" : "constant",
