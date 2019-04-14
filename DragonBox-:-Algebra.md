@@ -7,6 +7,9 @@
 ## Items Section
 * Every Question JSON will have items section which will act as directory of items and the actual question object will refer to `id`s of each item in this items directory
 * [Items section JSON](https://github.com/Shaunakdas/web_ui_math/wiki/DragonBox:-Algebra-Items-JSON-section)
+## Hints Section
+* some of the questions might have hint. All possible combinations are provided in following link
+* [Hint section JSON examples](https://github.com/Shaunakdas/web_ui_math/wiki/DragonBox:-Algebra-Hints)
 ## Question Section
 * Goal of each level is to clear the section where there is a variable to clear all the items on that section except that variable.
 * JSON examples :
