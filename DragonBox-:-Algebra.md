@@ -208,3 +208,6 @@
 ### Fraction
 5. Division : Cards from deck can be dragged to get into denominator of a fraction or dragged into being multiplied with a numerator
 6. Multiply with 1 : Card of value 1 dot of dice can be dragged into another item
+## Buttons
+1. Single Step back
+2. Reset to beginning
