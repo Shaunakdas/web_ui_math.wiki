@@ -32,8 +32,52 @@
   }
 }
 ```
+2. ![Negative Samples](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.18.13-AM.png)
 ```
 
+{
+  "question" : {
+    "mode": "addition",
+    "steps": 4,
+    "sections":{
+      "left":{
+        "items": [1,2,3]
+      },
+      "right":{
+        "items": [3,5,11]
+      },
+      "bottom":{
+        "tap": true,
+        "items" : [4,6]
+      }
+    }
+  }
+}
+```
+
+3. ![Bottom First Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.21.02-AM.png)
+```
+
+{
+  "question" : {
+    "mode": "addition",
+    "steps": 4,
+    "sections":{
+      "left":{
+        "items": [1,2,3]
+      },
+      "right":{
+        "items": [3,5,11]
+      },
+      "bottom":{
+        "tap": true,
+        "items" : [4,6]
+      }
+    }
+  }
+}
+```
+4. ![Text constants](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.22.02-AM.png)
 {
   "question" : {
     "mode": "addition",
