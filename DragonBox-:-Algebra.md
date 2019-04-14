@@ -10,6 +10,7 @@
 ## Question Section
 * Goal of each level is to clear the section where there is a variable to clear all the items on that section except that variable.
 * JSON examples :
+### Addition Examples
 1. Null Samples 
 ![Null Samples](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.17.50-AM.png)
 ```
@@ -101,6 +102,30 @@
   }
 }
 ```
+5. x variable
+![x variable](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.34.25-AM.png)
+```
+{
+  "question" : {
+    "mode": "addition",
+    "steps": 4,
+    "sections":{
+      "left":{
+        "items": [1,2,3]
+      },
+      "right":{
+        "items": [3,5,11]
+      },
+      "bottom":{
+        "tap": true,
+        "items" : [4,6]
+      }
+    }
+  }
+}
+```
+### Multiplication Examples
+1. Product
 ```
 {
   "question" : {
