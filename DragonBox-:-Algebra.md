@@ -17,7 +17,7 @@
 {
   "question" : {
     "mode": "fraction",
-    "steps": 4,
+    "steps": 3,
     "sections":{
       "left":{
         "items": [1,1,100]
@@ -56,7 +56,7 @@
 {
   "question" : {
     "mode": "addition",
-    "steps": 4,
+    "steps": 3,
     "sections":{
       "left":{
         "items": [2,100]
@@ -77,7 +77,7 @@
 {
   "question" : {
     "mode": "addition",
-    "steps": 4,
+    "steps": 3,
     "sections":{
       "left":{
         "items": [100,200]
@@ -98,7 +98,7 @@
 {
   "question" : {
     "mode": "addition",
-    "steps": 4,
+    "steps": 5,
     "sections":{
       "left":{
         "items": [8,200,201]
@@ -118,40 +118,73 @@
 1. Division
 ![Division Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.01.40-AM.png)
 ```
-
-```
-2. Product
-![Product Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.02.58-AM.png)
-```
-
-```
-3. Complex Fraction
-![Complex Fractions Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.04.45-AM.png)
-```
-
-```
-```
 {
   "question" : {
     "mode": "fraction",
-    "steps": 4,
+    "steps": 3,
     "sections":{
       "left":{
-        "items": [1,2,3],
+        "items": [207,100],
         "fractions": [
             {
-              "upper" : [1,2],
-              "lower" : [3]
+              "upper" : [10],
+              "lower" : [11]
             }
           ]
       },
       "right":{
-        "items": [3,5,11]
+        "items": [3]
+      }
+    }
+  }
+}
+```
+2. Product
+![Product Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.02.58-AM.png)
+```
+{
+  "question" : {
+    "mode": "fraction",
+    "steps": 1,
+    "sections":{
+      "left":{
+        "fractions": [
+            {
+              "upper" : [100,206],
+              "lower" : []
+            }
+          ]
       },
-      "bottom":{
-        "tap": true,
-        "hint": true,
-        "items" : [4,6]
+      "right":{
+        "items": [4]
+      }
+    }
+  }
+}
+```
+3. Complex Fraction
+![Complex Fractions Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.04.45-AM.png)
+```
+{
+  "question" : {
+    "mode": "fraction",
+    "steps": 8,
+    "sections":{
+      "left":{
+        "items": [100],
+        "fractions": [
+            {
+              "upper" : [205,213],
+              "lower" : [213]
+            },
+            {
+              "upper" : [210,212,204],
+              "lower" : [212,210]
+            }
+          ]
+      },
+      "right":{
+        "items": [6]
       }
     }
   }
