@@ -9,7 +9,7 @@
 ```
 
 ```
-3. 
+3. Remove useless
 ![Remove useless](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.21.35-AM.png)
 ```
 
