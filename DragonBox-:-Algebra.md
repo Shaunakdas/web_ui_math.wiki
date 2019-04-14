@@ -115,7 +115,21 @@
 }
 ```
 ### Multiplication Examples
-1. Product
+1. Division
+![Division Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.01.40-AM.png)
+```
+
+```
+2. Product
+![Product Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.02.58-AM.png)
+```
+
+```
+3. Complex Fraction
+![Complex Fractions Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-11.04.45-AM.png)
+```
+
+```
 ```
 {
   "question" : {
