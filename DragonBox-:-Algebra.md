@@ -9,7 +9,9 @@
 * [Items section JSON](https://github.com/Shaunakdas/web_ui_math/wiki/DragonBox:-Algebra-Items-JSON-section)
 ## Question Section
 * Goal of each level is to clear the section where there is a variable to clear all the items on that section except that variable.
-* JSON examples : 
+* JSON examples :
+1.  
+![Null Samples](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.17.50-AM.png)
 ```
 {
   "question" : {
