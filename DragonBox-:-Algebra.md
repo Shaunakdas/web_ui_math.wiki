@@ -23,7 +23,7 @@
     "steps": 3,
     "sections":{
       "left":{
-        "items": [1,1,100]
+        "items": [1,1,1,100]
       },
       "right":{
         "items": [10]
