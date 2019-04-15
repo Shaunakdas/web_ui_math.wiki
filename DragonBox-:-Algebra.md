@@ -218,7 +218,7 @@
 4. Tap Deck Card : Cards in bottom deck can be tapped to become its negative counterpart
 ### Fraction
 5. Divide by itself : Denominator can divide numerator if it is of same value. [Video Link](https://photos.app.goo.gl/q8VKhEnhmUFbc7oYA)
-6. Multiple/Divide from deck : Cards from deck can be dragged to get into denominator of a fraction or dragged into being multiplied with a numerator [Addition Link](https://photos.app.goo.gl/aXHVPr5cy6yQeddn9) & [Multiplication Link](https://photos.app.goo.gl/qoKuVTL7sWYMiTte8)
+6. Multiple/Divide from deck : Cards from deck can be dragged to get into denominator of a fraction or dragged into being multiplied with a numerator [Division Link](https://photos.app.goo.gl/aXHVPr5cy6yQeddn9) & [Multiplication Link](https://photos.app.goo.gl/qoKuVTL7sWYMiTte8)
 7. Multiply with 1 : Card of value 1 dot of dice can be dragged into another item
 
 
