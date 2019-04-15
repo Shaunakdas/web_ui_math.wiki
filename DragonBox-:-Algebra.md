@@ -7,11 +7,11 @@
 ## Linear
 > Will same as free mode but all the items in left and right will stay in 1 single row and separated by **+** to give an equation look.
 * Addition and Subtraction: [Video Link](https://photos.app.goo.gl/kknakFUVaZkyPWL16) 
-* Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
+* Multiplication and Division: [2nd part of Video Link](https://photos.app.goo.gl/dQXBz1x1Yk4owF2k6)
 ## Equation
 > Will same as linear mode but all the items will have same colour as the background to give an equation look. Thats it.
 * Addition and Subtraction: [Video Link](https://photos.app.goo.gl/CumNhuTwPnhzmNw78) 
-* Multiplication and Division: [2nd part of Video Link](https://photos.app.goo.gl/dQXBz1x1Yk4owF2k6)
+* Multiplication and Division: [Video Link](https://photos.app.goo.gl/FGh58PVQhS4WWXFXA)
 # JSON Structure
 ## Items Section
 * Every Question JSON will have items section which will act as directory of items and the actual question object will refer to `id`s of each item in this items directory
