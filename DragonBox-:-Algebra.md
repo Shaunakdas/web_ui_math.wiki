@@ -1,8 +1,13 @@
 # Play Store Link
 [DragonBox Play Store Link](https://play.google.com/store/apps/details?id=com.wewanttoknow.DragonBoxPlus&hl=en_IN)
 # Modes:
+## Free(Default)
 * Addition and Subtraction: [Video Link](https://photos.app.goo.gl/JGLQWvctu8GomqDQ7) 
 * Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
+## Equation
+> Will same as free mode but but all the items in left and right will be in 1 single row and separated by **+** to give an equation look.
+
+* Addition, Subtraction, Multiplication and Division:[Video Link](https://photos.app.goo.gl/Ni5uxzhHqhzfSqX98)
 # JSON Structure
 ## Items Section
 * Every Question JSON will have items section which will act as directory of items and the actual question object will refer to `id`s of each item in this items directory
@@ -195,19 +200,28 @@
 ```
 # Tasks
 ## Animation
-1. Draw Initial UI with the help of Input JSON
-2. Draw Hint
-3. After all other items are removed from section containing `variable`(block item), clearing animation will be drawn.
-4. useless tags will be provided to useless item 
-## Interaction
+1. Draw UI Background
+2. Add items to left, right and lower with the help of Input JSON
+3. Draw Hint
+4. After all other items are removed from section containing `variable`(block item), clearing animation will be drawn.
+5. useless tags will be provided to useless item
+## Setup
+### Free mode(Default)
+* All the items will be freely scattered around the box.
+### Equation Mode
+1. Equation Mode will have everything same as fraction mode in free mode.
+## Interaction(Drag Drops)
 ### Addition
 1. Tap Zero : User can tap on `zero` item and it will vanish
 2. Drop on negative : User can drag positive item on top of its negative counterpart. Positive fish can be dropped on negative fish
 3. Add card from Deck : Cards can be added from bottom deck to any side, after that it has to be added to other side also.
 4. Tap Deck Card : Cards in bottom deck can be tapped to become its negative counterpart
 ### Fraction
-5. Division : Cards from deck can be dragged to get into denominator of a fraction or dragged into being multiplied with a numerator
-6. Multiply with 1 : Card of value 1 dot of dice can be dragged into another item
+5. Divide by itself : Denominator can divide numerator if it is of same value.
+6. Multiple/Divide from deck : Cards from deck can be dragged to get into denominator of a fraction or dragged into being multiplied with a numerator
+7. Multiply with 1 : Card of value 1 dot of dice can be dragged into another item
+
+
 ## Buttons
 1. Single Step back
 2. Reset to beginning
