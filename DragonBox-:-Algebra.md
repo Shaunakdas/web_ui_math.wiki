@@ -9,7 +9,7 @@
 * Addition and Subtraction: [Video Link](https://photos.app.goo.gl/kknakFUVaZkyPWL16) 
 * Multiplication and Division: [2nd part of Video Link](https://photos.app.goo.gl/dQXBz1x1Yk4owF2k6)
 ## Equation
-> Will same as linear mode but all the items will have same colour as the background to give an equation look. Thats it.
+> Will same as linear mode but all the items will have transparent background to give an equation look. Thats it.
 * Addition and Subtraction: [Video Link](https://photos.app.goo.gl/CumNhuTwPnhzmNw78) 
 * Multiplication and Division: [Video Link](https://photos.app.goo.gl/FGh58PVQhS4WWXFXA)
 # JSON Structure
@@ -209,12 +209,8 @@
 3. Draw Hint
 4. After all other items are removed from section containing `variable`(block item), clearing animation will be drawn.
 5. useless tags will be provided to useless item
-## Setup
-### Free mode(Default)
-* All the items will be freely scattered around the box.
-### Equation Mode
-1. Equation Mode will have everything same as fraction mode in free mode.
-## Interaction(Drag Drops)
+6. Setting every item in one row for linear mode
+7. Transparent items for equation mode.
 ### Addition
 1. Tap Zero : User can tap on `zero` item and it will vanish
 2. Drop on negative : User can drag positive item on top of its negative counterpart. Positive fish can be dropped on negative fish
