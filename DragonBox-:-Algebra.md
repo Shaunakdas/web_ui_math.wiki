@@ -1,6 +1,6 @@
 # Play Store Link
 [DragonBox Play Store Link](https://play.google.com/store/apps/details?id=com.wewanttoknow.DragonBoxPlus&hl=en_IN)
-# Modes:
+# Setup:
 ## Free(Default)
 * Addition and Subtraction: [Video Link](https://photos.app.goo.gl/JGLQWvctu8GomqDQ7) 
 * Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
