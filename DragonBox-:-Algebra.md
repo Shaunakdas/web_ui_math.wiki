@@ -10,13 +10,8 @@
 * Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
 ## Equation
 > Will same as linear mode but all the items will have same colour as the background to give an equation look. Thats it.
-* Addition and Subtraction: [Video Link](https://photos.app.goo.gl/JGLQWvctu8GomqDQ7) 
-* Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
-
-
-
-
-* Addition, Subtraction, Multiplication and Division:[Video Link](https://photos.app.goo.gl/Ni5uxzhHqhzfSqX98)
+* Addition and Subtraction: [Video Link](https://photos.app.goo.gl/CumNhuTwPnhzmNw78) 
+* Multiplication and Division: [2nd part of Video Link](https://photos.app.goo.gl/dQXBz1x1Yk4owF2k6)
 # JSON Structure
 ## Items Section
 * Every Question JSON will have items section which will act as directory of items and the actual question object will refer to `id`s of each item in this items directory
