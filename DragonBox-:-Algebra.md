@@ -4,8 +4,17 @@
 ## Free(Default)
 * Addition and Subtraction: [Video Link](https://photos.app.goo.gl/JGLQWvctu8GomqDQ7) 
 * Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
+## Linear
+> Will same as free mode but all the items in left and right will stay in 1 single row and separated by **+** to give an equation look.
+* Addition and Subtraction: [Video Link](https://photos.app.goo.gl/kknakFUVaZkyPWL16) 
+* Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
 ## Equation
-> Will same as free mode but but all the items in left and right will be in 1 single row and separated by **+** to give an equation look.
+> Will same as linear mode but all the items will have same colour as the background to give an equation look. Thats it.
+* Addition and Subtraction: [Video Link](https://photos.app.goo.gl/JGLQWvctu8GomqDQ7) 
+* Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
+
+
+
 
 * Addition, Subtraction, Multiplication and Division:[Video Link](https://photos.app.goo.gl/Ni5uxzhHqhzfSqX98)
 # JSON Structure
