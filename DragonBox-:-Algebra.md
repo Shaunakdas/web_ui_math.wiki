@@ -208,12 +208,35 @@
 ```
 {
   "question" : {
-    "mode": "fraction",
+    "mode": "addition",
     "setup": "linear",
     "steps": 8,
     "sections":{
       "left":{
-        "items": [10,5]
+        "items": [10,102,218]
+      },
+      "right":{
+        "items": [202]
+      }
+      "bottom":{
+        "items": [204,218]
+      }
+    }
+  }
+}
+```
+
+3. Equation Setup
+![Equation setup Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-16-at-6.46.35-AM.png)
+```
+{
+  "question" : {
+    "mode": "addition",
+    "setup": "equation",
+    "steps": 8,
+    "sections":{
+      "left":{
+        "items": [205]
       },
       "right":{
         "items": [211,100,10]
