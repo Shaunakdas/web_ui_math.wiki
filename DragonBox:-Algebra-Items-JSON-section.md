@@ -223,7 +223,43 @@
         "value" : 6,
         "type" : "constant",
         "positive" : false
-      }
+      },
+      {
+        "id": 218,
+        "display" : "d",
+        "type" : "constant",
+        "positive" : true
+      },
+      {
+        "id": 219,
+        "display" : "d",
+        "type" : "constant",
+        "positive" : false
+      },
+      {
+        "id": 220,
+        "display" : "e",
+        "type" : "constant",
+        "positive" : true
+      },
+      {
+        "id": 221,
+        "display" : "e",
+        "type" : "constant",
+        "positive" : false
+      },
+      {
+        "id": 222,
+        "display" : "f",
+        "type" : "constant",
+        "positive" : true
+      },
+      {
+        "id": 223,
+        "display" : "f",
+        "type" : "constant",
+        "positive" : false
+      },
     ]
 }
 ```
