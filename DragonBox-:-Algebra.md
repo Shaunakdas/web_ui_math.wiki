@@ -202,6 +202,29 @@
   }
 }
 ```
+## Setup Examples
+3. Linear Setup
+![Linear setup Example](https://s2.gifyu.com/images/Screen-Shot-2019-04-16-at-6.33.30-AM.png)
+```
+{
+  "question" : {
+    "mode": "fraction",
+    "setup": "linear",
+    "steps": 8,
+    "sections":{
+      "left":{
+        "items": [10,5]
+      },
+      "right":{
+        "items": [211,100,10]
+      }
+      "bottom":{
+        "items": [11,210]
+      }
+    }
+  }
+}
+```
 # Tasks
 ## Animation
 1. Draw UI Background
