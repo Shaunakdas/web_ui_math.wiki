@@ -28,7 +28,7 @@
 ```
 {
   "question" : {
-    "mode": "fraction",
+    "mode": "addition",
     "steps": 3,
     "sections":{
       "left":{
@@ -48,7 +48,7 @@
 
 {
   "question" : {
-    "mode": "fraction",
+    "mode": "addition",
     "steps": 4,
     "sections":{
       "left":{
