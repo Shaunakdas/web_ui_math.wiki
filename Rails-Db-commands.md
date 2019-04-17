@@ -13,7 +13,7 @@ rails generate model Question display:string hint:string tip:string solution:str
 // * Adding self references
 rails generate model GameQuestion difficulty:integer time_alloted:integer question:references game:references parent_question:references
 
-rails generate model Option upper:string lower:string hint:string display:string value:string type:string after_attempt:string sequence:integer key:integer correct:bool
+rails generate model Option upper:string lower:string hint:string display:string value:string type:string after_attempt:string sequence:integer correct:bool
 rails generate model GameOption option:references question:references
 
 rails generate model User first_name:string last_name:string email:string encrypted_password:string reset_password_token:string reset_password_sent_at:date sign_in_count:integer current_sign_in_at:date last_sign_in_at:date current_sign_in_ip:string last_sign_in_ip:string remember_created_at:date confirmation_token:string confirmed_at:date confirmation_sent_at:date
