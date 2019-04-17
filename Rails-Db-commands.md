@@ -8,7 +8,9 @@ rails generate model SubTopic name:string slug:string sequence:integer topic:ref
 rails generate model GameType name:string slug:string image_url:string
 rails generate model Game name:string slug:string sequence:integer image_url:string topic:references game_type:references
 
+// * Adding self references
 rails generate model Question display:string hint:string tip:string solution:string mode:string parent_question:references
+// * Adding self references
 rails generate model GameQuestion difficulty:integer time_alloted:integer question:references game:references parent_question:references
 
 rails generate model Option upper:string lower:string hint:string display:string value:string type:string after_attempt:string sequence:integer key:integer correct:bool
@@ -47,4 +49,10 @@ t.references :acad_entity, polymorphic: true, index: {:name => "index_region_per
 
 
 ```
-
+* Adding self references
+```
+//Remove "foreign_key true"from migration file, t.references :parent_region
+//Add to region.rb 
+has_many :sub_regions, class_name: “Region”, foreign_key: “parent_region_id”
+belongs_to :parent_region, class_name: “Region”
+```
