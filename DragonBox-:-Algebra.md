@@ -271,3 +271,31 @@
 ## Buttons
 1. Single Step back
 2. Reset to beginning
+
+## Milestones
+### Milestone #1 Design Phase
+1. Draw UI: Background, All items based on JSON List
+### Milestone #2 Item JSON Parsing and screen setup
+#### UI Tasks:-
+1. Add items to left, right and lower with the help of Input JSON
+2. Tap Zero : User can tap on `zero` item and it will vanish
+3. After all other items are removed from section containing `variable`(block item), clearing animation will be drawn.
+4. useless tags will be provided to useless item
+### Milestone #3 Free setup, Addition & Subtraction Mode
+* [Video Link](https://photos.app.goo.gl/JGLQWvctu8GomqDQ7) 
+1. Hint for Addition and subtraction mode
+2. Drop on negative : User can drag positive item on top of its negative counterpart. Positive fish can be dropped on negative fish
+3. Add card from Deck : Cards can be added from bottom deck to any side, after that it has to be added to other side also.
+4. Tap Deck Card : Cards in bottom deck can be tapped to become its negative counterpart
+### Milestone #4 Free setup, Multiplication and Division mode
+* Multiplication and Division: [Video Link](https://photos.app.goo.gl/nryJokMJyzjWBCAAA)
+1. Hint for Multiplication and Division
+2. Divide by itself : Denominator can divide numerator if it is of same value. [Video Link](https://photos.app.goo.gl/q8VKhEnhmUFbc7oYA)
+3. Multiple/Divide from deck : Cards from deck can be dragged to get into denominator of a fraction or dragged into being multiplied with a numerator [Division Link](https://photos.app.goo.gl/aXHVPr5cy6yQeddn9) & [Multiplication Link](https://photos.app.goo.gl/qoKuVTL7sWYMiTte8)
+4. Multiply with 1 : Card of value 1 dot of dice can be dragged into another item
+### Milestone #5 Complete product
+1. All 3 Setups : Free,Linear and Equation
+2. All 4 modes : Addition, Subtraction, Multiplication and Division
+#### Buttons
+3. Single Step back
+4. Reset to beginning
