@@ -274,7 +274,7 @@
 
 ## Milestones
 ### Milestone #1 Design Phase
-1. Draw UI: Background, All items based on JSON List
+1. Draw UI: Background, All item designs based on JSON List
 ### Milestone #2 Item JSON Parsing and screen setup
 #### UI Tasks:-
 1. Add items to left, right and lower with the help of Input JSON
