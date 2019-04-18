@@ -69,7 +69,7 @@ rails generate model Question display:string hint:string tip:string solution:str
 rails generate model GameQuestion difficulty:integer time_alloted:integer question:references game_holder:references parent_question:references
 
 rails generate model Option upper:string lower:string hint:string display:string value:string type:string after_attempt:string sequence:integer correct:bool
-rails generate model GameOption option:references question:references
+rails generate model GameOption option:references game_question:references
 
 rails generate model GameQuestionAttempt time:integer passed:bool attempted:bool game_question:references game_session:references
 rails generate model GameOptionAttempt is_attempted:bool is_attempted_correctly:bool user_input:string time_spent:integer game_option:references game_question_attempt:references
