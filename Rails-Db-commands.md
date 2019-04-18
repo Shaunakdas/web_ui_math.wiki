@@ -58,7 +58,7 @@ belongs_to :parent_region, class_name: “Region”
 ```
 
 ## DB Changes to existing database
-``
+```
 rails generate model PracticeType name:string slug:string image_url:string
 
 rails g migration AddAcadEntityToGameHolder acad_entity:references{polymorphic}:index
