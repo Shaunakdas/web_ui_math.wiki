@@ -267,6 +267,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
   ]
 }
 ```
+#### Code Snippet
 ```
           case "multiplication_factor":
             string finalAnswer = 1
@@ -325,6 +326,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
   ]
 }
 ```
+#### Code Snippet
 ```
           case "multiplication_factor":
             string finalAnswer = ""
@@ -342,6 +344,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
 ```
 
 ### Multiplication Factor Exponent
+```
 {
   "title":"Division",
   "time":{
@@ -382,6 +385,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
   ]
 }
 ```
+#### Code Snippet
 ```
           case "multiplication_factor_exponent":
             string finalAnswer = ""
