@@ -225,7 +225,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
  }
 ```
 ## Mode Examples
-### Multiplication
+### 1. Multiplication
 ```
 {
   "title":"Division",
@@ -284,7 +284,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
             break;
 ```
 
-### Multiplication Factor
+### 2. Multiplication Factor
 ![Multiplication Factor](https://i.ibb.co/rcfyqfM/Screen-Shot-2019-04-19-at-12-23-06-PM.png)
 ```
 {
@@ -344,7 +344,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
             break;
 ```
 
-### Multiplication Factor Exponent
+### 3. Multiplication Factor Exponent
 ![Multiplication Factor Exponent](https://i.ibb.co/6vdRXdW/Screen-Shot-2019-04-19-at-12-23-10-PM.png)
 ```
 {
