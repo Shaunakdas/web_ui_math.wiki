@@ -64,16 +64,22 @@ rails generate model PracticeType name:string slug:string image_url:string
 rails g migration AddAcadEntityToGameHolder acad_entity:references{polymorphic}:index
 
 // * Adding self references
-rails generate model Question display:string hint:string tip:string solution:string mode:string parent_question:references
+rails generate model Question display:string hint:string tip:string solution:string mode:string parent_question:references title:string
 // * Adding self references
 rails generate model GameQuestion difficulty:integer time_alloted:integer question:references game_holder:references parent_question:references
 
-rails generate model Option upper:string lower:string hint:string display:string value:string type:string after_attempt:string sequence:integer correct:bool
+rails generate model Option upper:string lower:string hint:string display:string value:string type:string after_attempt:string sequence:integer correct:boolean title:string
 rails generate model GameOption option:references game_question:references
 
 rails generate model GameQuestionAttempt time_attempt:integer passed:boolean attempted:boolean game_question:references game_session:references
 rails generate model GameOptionAttempt is_attempted:boolean is_attempted_correctly:boolean user_input:string time_attempt:integer game_option:references game_question_attempt:references
 
 rails generate model AcadStanding acad_entity:references{polymorphic}:index user:references
+
+```
+
+```
+rails g migration AddTitleToOption title:string
+rails g migration AddTitleToQuestion title:string
 
 ```
