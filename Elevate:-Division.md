@@ -393,7 +393,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
             string finalAnswer = ""
             foreach (DivisionOption option in divisionOptions)
               {
-                   finalAnswer = finalAnswer + "{"+ option.value + "}^" + option.tapped + " \\vartimes "; 
+                   finalAnswer = finalAnswer + "{"+ option.value.toString() + "}^{" + option.tapped.toString() + "} \\vartimes "; 
               }
             // Maybe remove the trailing \\vartimes :-P
             return finalAnswer;
