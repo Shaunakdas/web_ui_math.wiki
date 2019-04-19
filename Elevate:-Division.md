@@ -226,6 +226,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
 ```
 ## Mode Examples
 ### Multiplication
+```
 {
   "title":"Division",
   "time":{
@@ -283,6 +284,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
 ```
 
 ### Multiplication Factor
+```
 {
   "title":"Division",
   "time":{
