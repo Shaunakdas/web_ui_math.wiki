@@ -224,3 +224,170 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
       }
  }
 ```
+## Mode Examples
+### Multiplication
+{
+  "title":"Division",
+  "time":{
+    "total" : 120
+  },
+  "sections": [
+    {
+      "mode": "multiplication",
+      "question":"What is the square of 10?",
+      "answer": "100",
+      "options": [
+          {
+            "id" : 1,
+            "type": "int",
+            "display": "2",
+            "value":"2"
+          },
+          {
+            "id" : 2,
+            "type": "int",
+            "display": "3",
+            "value":"3"
+          },
+          {
+            "id" : 3,
+            "type": "int",
+            "display": "5",
+            "value":"5"
+          },
+          {
+            "id" : 4,
+            "type": "int",
+            "display": "7",
+            "value":"7"
+          }
+        ]
+    }
+  ]
+}
+```
+```
+          case "multiplication_factor":
+            string finalAnswer = 1
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   for (int i = 1; i < option.tapped; i++)
+                   {
+                        finalAnswer = finalAnswer*Int32.Parse(option.value); 
+                   }
+     
+              }
+            // Maybe remove the trailing \\vartimes :-P
+            return finalAnswer.ToString();
+            break;
+```
+
+### Multiplication Factor
+{
+  "title":"Division",
+  "time":{
+    "total" : 120
+  },
+  "sections": [
+    {
+      "mode": "multiplication_factor",
+      "question":"Express 100 in terms of factor",
+      "answer": "2 \\vartimes 2 \\vartimes 5 \\vartimes 5",
+      "options": [
+          {
+            "id" : 1,
+            "type": "int",
+            "display": "2",
+            "value":"2"
+          },
+          {
+            "id" : 2,
+            "type": "int",
+            "display": "3",
+            "value":"3"
+          },
+          {
+            "id" : 3,
+            "type": "int",
+            "display": "5",
+            "value":"5"
+          },
+          {
+            "id" : 4,
+            "type": "int",
+            "display": "7",
+            "value":"7"
+          }
+        ]
+    }
+  ]
+}
+```
+```
+          case "multiplication_factor":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   for (int i = 1; i < option.tapped; i++)
+                   {
+                        finalAnswer = finalAnswer + option.value + " \\vartimes "; 
+                   }
+     
+              }
+            // Maybe remove the trailing \\vartimes :-P
+            return finalAnswer;
+            break;
+```
+
+### Multiplication Factor Exponent
+{
+  "title":"Division",
+  "time":{
+    "total" : 120
+  },
+  "sections": [
+    {
+      "mode": "multiplication_factor_exponent",
+      "question":"Express 100 in terms of exponents of prime factor",
+      "answer": "{2}^{2} \\vartimes {5}^{2}",
+      "options": [
+          {
+            "id" : 1,
+            "type": "int",
+            "display": "2",
+            "value":"2"
+          },
+          {
+            "id" : 2,
+            "type": "int",
+            "display": "3",
+            "value":"3"
+          },
+          {
+            "id" : 3,
+            "type": "int",
+            "display": "5",
+            "value":"5"
+          },
+          {
+            "id" : 4,
+            "type": "int",
+            "display": "7",
+            "value":"7"
+          }
+        ]
+    }
+  ]
+}
+```
+```
+          case "multiplication_factor_exponent":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   finalAnswer = finalAnswer + "{"+ option.value + "}^" + option.tapped + " \\vartimes "; 
+              }
+            // Maybe remove the trailing \\vartimes :-P
+            return finalAnswer;
+            break;
+```
