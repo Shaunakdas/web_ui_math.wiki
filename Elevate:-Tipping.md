@@ -108,11 +108,11 @@
 }
 ```
 ### Incorrect attempt behaviour
-1. Show correct answer(if hint not provided)
+1. Tapping incorrect bubble Or not tapping correct bubble(if hint not provided)
 
-Show the correct answer just like the Tipping animation for incorrect attempt
+Show the animation just like the Tipping animation for both these scenarios
 
 2. Show hint (if hint provided)
 
-Show the correct answer just like the Tipping animation for incorrect attempt and then show hint using this animation.
+If user does 2 mistakes in same section, then after the second incorrect attempt animation(just like Tipping animation) show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
