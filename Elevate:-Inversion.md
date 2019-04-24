@@ -113,3 +113,11 @@ FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. 
   ]
 }
 ```
+### Incorrect attempt behaviour
+1. Expand flag(if hint not provided)
+
+If incorrect bubbles are tapped consecutively, expand the bubble just like Inversion animation.
+2. Show hint (if hint provided)
+
+If incorrect bubbles are tapped consecutively, expand the bubble just like Inversion animation, and then stop timer and then show hint using this animation.
+![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
