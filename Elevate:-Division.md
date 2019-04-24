@@ -399,3 +399,12 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
             return finalAnswer;
             break;
 ```
+### Incorrect attempt behaviour
+1. Show correct answer(if hint not provided)
+
+If an wrong answer is submitted, Show the correct answer just like the Division animation.
+
+2. Show hint (if hint provided)
+
+If an wrong answer is submitted, Show the correct answer just like the Division animation, then show hint using this animation.
+![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
