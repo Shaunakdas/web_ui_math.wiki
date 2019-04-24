@@ -80,9 +80,9 @@
 ### Incorrect attempt behaviour
 1. Show correct answer(if hint not provided)
 
-Show the correct answer just like the Tipping animation for incorrect attempt
+If an option is tapped in incorrect order, Show the correct answer just like the Discounting animation.
 
 2. Show hint (if hint provided)
 
-Show the correct answer just like the Tipping animation for incorrect attempt and then show hint using this animation.
+If an option is tapped in incorrect order, Show the correct answer just like the Discounting animation. then let user finish tapping all the options. Once he is able to tap all the options, then show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
