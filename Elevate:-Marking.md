@@ -1,9 +1,11 @@
-## Marks
-### Agility
+# Agility
 ### Correct answer:
 * 450
 ### Incorrect answer:
 * Lives lost: 3
+### Time Limit:
+* 10 sec initially
+* in second half: 5 seconds
 ### Speedy answer
 * Time limit: 5 sec
 * Maximum Marks : 40 
