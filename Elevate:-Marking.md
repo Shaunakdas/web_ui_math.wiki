@@ -9,6 +9,7 @@
 ### Speedy answer
 * Time limit: 5 sec
 * Maximum Marks : 40 
+### Game End Page
 #### Stars needed for Next difficulty 
 1. (below 6500) -> 1 star -> same difficulty
 2. (6500 - 8000) > 2 star -> difficulty increase by 1 
