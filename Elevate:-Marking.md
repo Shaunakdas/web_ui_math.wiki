@@ -20,7 +20,7 @@
 1. Option selected
 2. option meaning
 3. `1 of 1 correct`
-### Conversion
+# Conversion
 #### Hint structure
 * If user draghs and it comes back to original position: "Drag and Place the block"
 ### Correct answer:
@@ -49,11 +49,11 @@
 3. 3 star -> same difficulty
 #### Accuracy report
 * correct answer series
-### Diction
-### Discounting
-### Division
-### Inversion
-### Percentages
-### Proportion
-### Purchasing
-### Tipping
+# Diction
+# Discounting
+# Division
+# Inversion
+# Percentages
+# Proportion
+# Purchasing
+# Tipping
