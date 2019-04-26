@@ -21,6 +21,34 @@
 2. option meaning
 3. `1 of 1 correct`
 ### Conversion
+#### Hint structure
+* If user draghs and it comes back to original position: "Drag and Place the block"
+### Correct answer:
+* 450
+### Incorrect answer:
+* No penalty
+### Time Limit:
+* 10 sec initially
+### Speedy answer
+* Time limit: 5 sec
+* Maximum Marks : 40 
+### Extra marks:
+* Perfect Set: 1100
+### Options needed
+* 15 items to placed correctly to clear a level
+### Timeout:
+* Time: 80 sec
+* Animation: all blocks fall down
+* In last 5 second: timeout sound, and blocks start animating
+### Game End Page
+#### Intermediary Page:
+* Perfect Sets
+#### Stars needed for Next difficulty 
+1. (below 6500) -> 1 star -> same difficulty
+2. (11,450) > 2 star  -> same difficulty
+3. 3 star -> same difficulty
+#### Accuracy report
+* correct answer series
 ### Diction
 ### Discounting
 ### Division
