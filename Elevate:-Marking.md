@@ -79,7 +79,35 @@
 * 80% of answers are correct
 * correct answer series
 # Discounting
+#### Hint structure
+* In first section, if user gives wrong answer or time is out, lives is not subtracted and hint is given. In case of timeout in first section, both the options are hitted automatically. 
+### Correct answer:
+* 480
+### Incorrect answer:
+* Lives : 4
+### Time Limit:
+* 14 sec
+### Extra marks:
+* Speedy answer: within 7 sec, 0sec -> 118 marks
+* lives remaining: 15 sec pending -> 1800
+### Options needed
+* 7 questions correctly to clear a level
+### Timeout:
+* Time: 60 sec
+* Animation: all blocks fall down
+* In last 5 second: timeout sound, and blocks start animating
+### Game End Page
+#### Intermediary Page:
+* Perfect Sets
+#### Stars needed for Next difficulty 
+1. (?) -> 1 star -> same difficulty
+2. (9912) > 2 star  -> difficulty up by 2
+3. 13370 -> 3 star ->  difficulty up by 4
+#### Accuracy report
+* 80% of answers are correct
+* correct answer series
 # Division
+
 # Inversion
 # Percentages
 # Proportion
