@@ -32,87 +32,57 @@
   "time":{
     "total" : 120
   },
+  "lives": 3,
   "sections": [
     {
-      "question":"Cadets are marching in a parade. There are 5 cadets in a row. What is the rule which gives the number of cadets? (Use n for the number of rows.)",
-      "title":"Count the cadets!",
-      "mode": "army",
-      "options": [
-          {
-            "answer": "n"
-          },
-          {
-            "answer": "n+5",
-            "correct":true
-          },
-          {
-            "answer": "5n"
-          },
-          {
-            "answer": "n-5"
-          }
-        ]
-    },
-    {
-      "question":"If there are 50 mangoes in a box, how will you write the total number of mangoes? Use b for the number of boxes.",
-      "title":"Count the mangoes!",
-      "mode": "fruit",
-      "options": [
-          {
-            "answer": "b"
-          },
-          {
-            "answer": "b+50"
-          },
-          {
-            "answer": "b-50"
-          },
-          {
-            "answer": "50b",
-            "correct":true
-          }
-        ]
-    },
-    {
-      "question":"The teacher distributes 5 pencils per student. Can you tell how many pencils are needed, given the number of students? (Use s for the number of students.)",
-      "hint": "The number of pencils will depend on the number of students. \\n If there is 1 student, there will be 5 pencils. \\n  If there are 2 students,there will be 2 × 5 or 10 pencils and so on. \\n If there are r students, there will be 5r pencils needed;\\n  here, r is a variable which stands for the number of students and so takes on values 1, 2, 3, 4, ... .",
-      "title":"Count the pencils!",
-      "mode": "education",
-      "options": [
-          {
-            "answer": "s"
-          },
-          {
-            "answer": "s+50"
-          },
-          {
-            "answer": "50-s"
-          },
-          {
-            "answer": "50s",
-            "correct":true
-          }
-        ]
-    },
-    {
-      "question":"A bird flies 1 kilometer in one minute. Can you express the distance covered by the bird in terms of its flying time in minutes? (Use t for flying time in minutes.)",
-      "title":"Find the distance!",
-      "mode": "distance",
-      "options": [
-          {
-            "answer": "t"
-          },
-          {
-            "answer": "\\frac{t}{60}",
-            "correct":true
-          },
-          {
-            "answer": "t-60"
-          },
-          {
-            "answer": "t+60"
-          }
-        ]
+      "question": "Suman bought 6 notebooks from the market and the cost was Rs 10 per notebook. Her sister Sama also bought 7 notebooks of the same type. Find the total money they paid.",
+      "blocks": [
+        {
+          "question":"Find the total notebooks bought",
+          "section_question":"Suman bought \\vborder\\bg[07c]{6 notebooks} from the market and the cost was Rs 10 per notebook. Her sister Sama also bought \\vborder\\bg[07c]{7 notebooks} of the same type. Find the total money they paid.",
+          "time": 20,
+          "options":[
+              {
+                "answer":"13",
+                "correct": true
+              },
+              {
+                "answer":"6"
+              }
+            ]
+        },
+        {
+          "question":"Total notebooks bought = 13. \\n Find the total money",
+          "section_question":"Suman bought 6 notebooks from the market and the \\vborder\\bg[07c]{cost was Rs 10 per notebook}. Her sister Sama also bought 7 notebooks of the same type. Find the total money they paid.",
+          "time": 20,
+          "hint": "Total notebooks bought = 13. \\n cost per notebook = Rs 10 \\n Total money = 13 \\times 10 = 130",
+          "options":[
+              {
+                "answer":"23"
+              },
+              {
+                "answer":"130",
+                "correct": true
+              }
+            ]
+        },
+        {
+          "question":" Find the total money using brackets. \\n (6 + 7) \\times 10",
+          "section_question":"Suman bought \\vborder\\bg[07c]{6 notebooks} from the market and the \\vborder\\bg[07c]{cost was Rs 10 per notebook}. Her sister Sama also bought \\vborder\\bg[07c]{7 notebooks} of the same type. Find the total money they paid.",
+          "time": 20,
+          "hint": "(6 + 7) \\times 10 \\n = 13 \\times 10 = 130",
+          "options":[
+              {
+                "answer":"23"
+              },
+              {
+                "answer":"130",
+                "correct": true
+              }
+            ]
+        }
+        
+      ]
     }
   ]
 }
