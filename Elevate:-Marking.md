@@ -154,6 +154,27 @@
 3. `1 of 1 correct`
 * correct answer series
 # Percentages
+### Hint structure
+### Correct answer:
+* 550
+### Incorrect answer:
+### Time Limit:
+### Extra marks:
+* Speedy answer: within 5 sec, 0sec -> 100 marks
+* lives remaining: 5304
+### Options needed
+* 30 questions correctly to clear a level
+### Game End Page
+#### Intermediary Page:
+* Lives remaining
+* speedy answers
+#### Stars needed for Next difficulty 
+1. (7413) -> 1 star -> same difficulty
+2. (9912) > 2 star  -> difficulty up by 2
+3. 12099 -> 3 star ->  difficulty up by 1
+#### Accuracy report
+* `80% of answers are correct`
+* correct answer series
 # Proportion
 # Purchasing
 # Tipping
