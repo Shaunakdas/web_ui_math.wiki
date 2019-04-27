@@ -193,7 +193,7 @@
 #### Intermediary Page:
 * Seconds remaining
 #### Stars needed for Next difficulty 
-1. (?) -> 1 star -> same difficulty
+1. (9766) -> 1 star -> difficulty up by 1
 2. (9912) > 2 star  -> difficulty up by 2
 3. 13370 -> 3 star ->  difficulty up by 4
 #### Accuracy report
