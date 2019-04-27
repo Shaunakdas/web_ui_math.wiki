@@ -27,7 +27,7 @@
 
 > Means -> Small: starting from 0th index, big markers will be situated in the gaps of `5` indexes upto 50. So `[0,5,10,15,20,25,30,35,40,45,50]`
 
-> Means -> Tiny: starting from 0th index, big markers will be situated in the gaps of `10` indexes upto 50. So `[0,1,2,3,4,...,50]`
+> Means -> Tiny: starting from 0th index, big markers will be situated in the gaps of `1` index upto 50. So `[0,1,2,3,4,...,50]`
 
 > Obviously priority order is `Big > Small > Tiny`. That means in case same index comes in multiple types. Example: 10 will come in big, small and tiny index, Big has higher priority, hence will show Big marker there.
 ```
