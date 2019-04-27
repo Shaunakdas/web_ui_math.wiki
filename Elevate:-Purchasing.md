@@ -17,6 +17,7 @@
 ### Examples
 #### Normal addition and multiplication of integers
 ```
+```
 {
   "title":"Purchasing",
   "time":{
@@ -26,6 +27,7 @@
     {
       "question":"Cadets are marching in a parade. There are 5 cadets in a row. What is the rule which gives the number of cadets? (Use n for the number of rows.)",
       "title":"Count the cadets!",
+      "mode": "army",
       "options": [
           {
             "answer": "n"
@@ -39,113 +41,67 @@
           },
           {
             "answer": "n-5"
-          },
-
+          }
         ]
     },
     {
       "question":"If there are 50 mangoes in a box, how will you write the total number of mangoes? Use b for the number of boxes.",
+      "title":"Count the mangoes!",
+      "mode": "fruit",
       "options": [
           {
-            "answer": "7p",
-            "correct":true
+            "answer": "b"
           },
           {
-            "answer": "7 + p"
+            "answer": "b+50"
+          },
+          {
+            "answer": "b-50"
+          },
+          {
+            "answer": "50b",
+            "correct":true
           }
         ]
     },
     {
-      "question":"Give expression for \\n -p divided by 5",
+      "question":"The teacher distributes 5 pencils per student. Can you tell how many pencils are needed, given the number of students? (Use s for the number of students.)",
+      "hint": "The number of pencils will depend on the number of students. \\n If there is 1 student, there will be 5 pencils. \\n  If there are 2 students,there will be 2 × 5 or 10 pencils and so on. \\n If there are r students, there will be 5r pencils needed;\\n  here, r is a variable which stands for the number of students and so takes on values 1, 2, 3, 4, ... .",
+      "title":"Count the pencils!",
+      "mode": "education",
       "options": [
           {
-            "answer": "-5p"
+            "answer": "s"
           },
           {
-            "answer": "\\frac{-p}{5}",
+            "answer": "s+50"
+          },
+          {
+            "answer": "50-s"
+          },
+          {
+            "answer": "50s",
             "correct":true
-          },
-          {
-            "answer": "5 - p"
           }
         ]
     },
     {
-      "question":"Identify operation in forming expression: 17y",
+      "question":"A bird flies 1 kilometer in one minute. Can you express the distance covered by the bird in terms of its flying time in minutes? (Use t for flying time in minutes.)",
+      "title":"Find the distance!",
+      "mode": "distance",
       "options": [
           {
-            "answer": "Addition"
+            "answer": "t"
           },
           {
-            "answer": "Multiplication",
+            "answer": "\\frac{t}{60}",
             "correct":true
           },
           {
-            "answer": "Division"
+            "answer": "t-60"
           },
           {
-            "answer": "Subtraction"
-          }
-        ]
-    },
-    {
-      "question":"Give expression for \\n 5 times y from which 3 is subtracted",
-      "options": [
-          {
-            "answer": "5y"
-          },
-          {
-            "answer": "5y - 3",
-            "correct":true
-          },
-          {
-            "answer": "\\frac{5y}{3}"
-          }
-        ]
-    },
-    {
-      "question":"If Sarita's present age is y years, what will be her age 5 years from now?",
-      "options": [
-          {
-            "answer": "y - 5"
-          },
-          {
-            "answer": "y + 5",
-            "correct":true
-          },
-          {
-            "answer": "5y"
-          }
-        ]
-    },
-    {
-      "question":"If Sarita's present age is y years, what was be her age 3 years back?",
-      "hint":"If y is the Susan's present age in years,\\n then 3 years ago she was (y - 3) years",
-      "options": [
-          {
-            "answer": "y - 5",
-            "correct":true
-          },
-          {
-            "answer": "y + 5"
-          },
-          {
-            "answer": "5y"
-          }
-        ]
-    },
-    {
-      "question":"Which of the following are expressions with numbers only?",
-      "options": [
-          {
-            "answer": "5 (21 - 7) + 14",
-            "correct":true
-          },
-          {
-            "answer": "5 - 5n"
-          },
-          {
-            "answer": "3x"
+            "answer": "t+60"
           }
         ]
     }
@@ -154,8 +110,8 @@
 ```
 ### Incorrect attempt behaviour
 1. Show correct answer(if hint not provided)
-![Only Correct answer](https://s2.gifyu.com/images/ezgif.com-video-to-gif-17cff62704f43d4c3.gif)
+- Title background and option selected background turns red just as animation of purchasing. Then slowly vanish all incorrect option and show correct option as green
 2. Show hint (if hint provided)
 
-first show correct answer like the last example without any continue button and then show hint using this animation.
+- Title background and option selected background turns red just as animation of purchasing and then show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
