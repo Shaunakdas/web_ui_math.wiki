@@ -422,7 +422,7 @@ Show the correct answer just like the Estimation animation and show hint just li
 
 ```
 
-* `Integers`
+* `Fractions`
 ```
 ...
 {
