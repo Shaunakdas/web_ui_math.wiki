@@ -1,17 +1,32 @@
-## Chapters
-## Input
-### Fields :
-* `lives` : Total incorrect attempts allowed
+# Chapters
+# Input
+## Fields :
 * `time` : _(seconds)_ 
-#### `time object`
+### `time object`
 1. `total` -> If the user doesn't completes the game in this much time, then the game is shut down.
-#### `section object`
-* `question`: Question Text on top. In contrast to elevate, the animation will happen to whole question instead of just first part of question. So the square box animation will around the whole `10% of 200` instead of just `10%`
-![Question animation](https://s2.gifyu.com/images/ezgif.com-crop8c6a131b49b6938a.gif)
-* `tips`: **Optional** will be shown be low the question text. In contrast to elevate, in our game, there is no continuous question. So every question will have its own list of tips. Tips can be multiple (1 or 2) and will apear below question
-* `numpad` : **Optional** In elevate, the numpad has 10 numerical values, back button and submit button. In our game, there might be extra fields (min: 0, max: 3). These characters will be shown in an extra row on top of 4 rows of numpad.
-* `hint` : **Optional** Show hint if user answers the question incorrectly.
-* `answer` : When user clicks on any button in numpad, all the button texts are joined together and is compared with this key.
+### `section object`
+* `question`: Question Text on top. 
+* `tips`: **Optional** will be shown in the drag suggestion . box which starts showing when you open the game at the bottom just like in elevate.
+![Tip Box](https://i.ibb.co/TLXYtJp/Screen-Shot-2019-04-27-at-8-44-21-PM.png)
+* `hint` : **Optional** Text to show if the user attempts the question incorrectly (using this animation).
+![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+#### `number_line` object
+* As a general rule of thumb, we can break the number line into **51** blocks. In elevate, you can see in the left side, the number line is divided into 40 blocks. But in our game, it will be 51 blocks. Starting from 0th index, upto 50th index.  Also you can extend our number line to more closer to topmost edge so that we can get a longer number line. 
+![Number Line blocks](https://i.ibb.co/phQKD1b/Screen-Shot-2019-04-27-at-8-44-13-PM.png)
+* `mode`: `number|integer|decimal|fractions`
+* `marker_gaps` : So in elevate as you can see in above image, there are three kind of markers based on size. `tiny`(signifying 1,2,3, etc),`small`(signifying 5,15,25, etc) and `big`(signifying 10,20,30, etc) . But in our game, it will be fixed like that. From API side, you will get marker gaps.
+##### Marker Gap Examples
+```
+ "marker_gaps": {
+          "big": 10,
+          "small": 5,
+          "tiny": 1
+        }
+```
+> Means -> Big: starting from 0th index, big markers will be situated in the gaps of 10 indexes upto 50. So [0,10,20,30,40,50]
+> Means -> Small: starting from 0th index, big markers will be situated in the gaps of 5 indexes upto 50. So [0,5,10,15,20,25,30,35,40,45,50]
+> Means -> Tiny: starting from 0th index, big markers will be situated in the gaps of 10 indexes upto 50. So [0,1,2,3,4,...,50]
+> Obviously if priority order is Big > Small > Tiny in case same index comes in multiple types. Example: 10 will come in big, small and tiny index, Big has higher priority, hence will show Big marker there.
 ### Examples
 #### Normal addition and multiplication of integers
 ```
