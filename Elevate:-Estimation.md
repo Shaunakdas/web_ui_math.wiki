@@ -36,11 +36,11 @@
           "small": 2
         }
 ```
-> Means -> Big: starting from 0th index, big markers will be situated in the gaps of `10` indexes upto 50. So `[0,4,8,12,16,20,....,48]`
+> Means -> Big: starting from 0th index, big markers will be situated in the gaps of `4` indexes upto 50. So `[0,4,8,12,16,20,....,48]`
 
-> Means -> Small: starting from 0th index, big markers will be situated in the gaps of `5` indexes upto 50. So `[0,2,4,6,8,10,..,50]`
+> Means -> Small: starting from 0th index, big markers will be situated in the gaps of `2` indexes upto 50. So `[0,2,4,6,8,10,..,50]`
 
-> Means -> Tiny: we dont need to show tiny marker.
+> Means -> Tiny: we dont need to show any tiny markers.
 * `display` object: Will contain array of indexes and corresponding text to display at that index.
 #### `display` object examples
 ```
