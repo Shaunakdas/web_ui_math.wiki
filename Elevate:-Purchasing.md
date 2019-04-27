@@ -8,8 +8,7 @@
 * `question`: Question Text 
 * `title`: Text just below the icon on top
 * `mode`: Select icon based on this mode, you can find any good icon for each mode from internet and use it. 
-> Mode options 
- - fruit|food|clothing|movie|education|animals|distance|age|relatives|scale|money|sports|counting|geometry|time|weight|petrol|temperature|climate|army
+> Mode options - fruit|food|clothing|movie|education|animals|distance|age|relatives|scale|money|sports|counting|geometry|time|weight|petrol|temperature|climate|army
 * `options` : 
 * `hint`: **Optional** if the user submits wrong answer 
 #### `option object`
