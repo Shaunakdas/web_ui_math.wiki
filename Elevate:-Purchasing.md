@@ -1,21 +1,16 @@
 ## Chapters
 ## Input
 ### Fields :
-* `lives` : 3 
-* `correct_count`: Total correct question attempts needed to clear this game.
 * `time` : _(seconds)_ 
 #### `time object`
-1. `total` -> It wont be shown in the UI, but if the user doesn't completes the game in this much time, then the game is shut down.
-2. `hint` -> time of no user activity after which rocket will go down and out of the screen. hint will be shown 
+1. `total` -> Timer will be shown 
 #### `section object`
-* `question`: Question Text on top
-* `options` : (Count Range: 2-4)
-> If 2 options, show options like the options in UI in agility, one below another.
-
-> If 3 options, show options like the options in UI in agility, one below another.
-
-> If 4 options, show options like the UI in Purchasing, 2 options in a row.
-![Purchasing Options](https://s2.gifyu.com/images/Screen-Shot-2019-04-11-at-9.33.45-AM.png)
+* `question`: Question Text 
+* `title`: Text just below the icon on top
+* `mode`: Select icon based on this mode, you can find any good icon for each mode from internet and use it. 
+> Mode options 
+ - fruit|food|clothing|movie|education|animals|distance|age|relatives|scale|money|sports|counting|geometry|time|weight|petrol|temperature|climate|army
+* `options` : 
 * `hint`: **Optional** if the user submits wrong answer 
 #### `option object`
 * `answer` : Display Text of each option
@@ -24,28 +19,33 @@
 #### Normal addition and multiplication of integers
 ```
 {
-  "title":"Agility",
-  "lives": 3,
-  "correct_count": 4,
+  "title":"Purchasing",
   "time":{
-    "total" : 120,
-    "hint" : 20
+    "total" : 120
   },
   "sections": [
     {
-      "question":"Give expression for \\n 7 added to p",
+      "question":"Cadets are marching in a parade. There are 5 cadets in a row. What is the rule which gives the number of cadets? (Use n for the number of rows.)",
+      "title":"Count the cadets!",
       "options": [
           {
-            "answer": "7 + p",
+            "answer": "n"
+          },
+          {
+            "answer": "n+5",
             "correct":true
           },
           {
-            "answer": "7p"
-          }
+            "answer": "5n"
+          },
+          {
+            "answer": "n-5"
+          },
+
         ]
     },
     {
-      "question":"Give expression for \\n p multiplied by 7",
+      "question":"If there are 50 mangoes in a box, how will you write the total number of mangoes? Use b for the number of boxes.",
       "options": [
           {
             "answer": "7p",
