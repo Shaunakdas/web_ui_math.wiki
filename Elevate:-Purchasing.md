@@ -16,7 +16,7 @@
 * `correct` : whether this option is correct or not
 ### Examples
 #### Normal addition and multiplication of integers
-```
+
 ```
 {
   "title":"Purchasing",
