@@ -1,16 +1,24 @@
 ## Chapters
 ## Input
 ### Fields :
+* `lives` : 3 
 * `time` : _(seconds)_ 
 #### `time object`
 1. `total` -> If the user doesn't completes the game in this much time, then the game is shut down.
 #### `section object`
-* `question`: Question Text 
-* `title`: Text just below the icon on top
-* `mode`: Select icon based on this mode, you can find any good icon for each mode from internet and use it. 
-> Mode options - fruit|food|clothing|movie|education|animals|distance|age|relatives|scale|money|sports|counting|geometry|time|weight|petrol|temperature|climate|army
-* `options` : 
-* `hint`: **Optional** if the user submits wrong answer 
+* `question`: Text that will appear in the background on top.
+* `blocks` : (Count Range: 2-4)
+#### `block object`
+* `question` : Question that will appear on top of the options
+* `section_question`: As you can see in refinement, the background question(section_question) changes when any of the block is opened in the bottom. So highlighting some section of section_question will be handled by using TexDraw only. this key will contain the updated section_question text that will appear in section question place when this block is opened.
+* `time` : Time allotted to finish each question block
+* `options`: The option height in each block in refinement is very high. you can fix the size of option height same as agility or purchasing depending one the number of options
+> If 2 options, show options like the options in UI in agility, one below another. Option height will same as agility options but they will be stuck to the bottom.
+
+> If 3 options, show options like the options in UI in agility, one below another. Option height will same as agility options but they will be stuck to the bottom.
+
+> If 4 options, show options like the UI in Purchasing, 2 options in a row. Option height will same as Purchasing options and they will be stuck to the bottom.
+![Purchasing Options](https://s2.gifyu.com/images/Screen-Shot-2019-04-11-at-9.33.45-AM.png)
 #### `option object`
 * `answer` : Display Text of each option
 * `correct` : whether this option is correct or not
@@ -19,7 +27,7 @@
 
 ```
 {
-  "title":"Purchasing",
+  "title":"Refinement",
   "time":{
     "total" : 120
   },
