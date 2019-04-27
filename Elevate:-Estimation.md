@@ -23,28 +23,71 @@
           "tiny": 1
         }
 ```
-> Means -> Big: starting from 0th index, big markers will be situated in the gaps of 10 indexes upto 50. So [0,10,20,30,40,50]
+> Means -> Big: starting from 0th index, big markers will be situated in the gaps of `10` indexes upto 50. So `[0,10,20,30,40,50]`
 
-> Means -> Small: starting from 0th index, big markers will be situated in the gaps of 5 indexes upto 50. So [0,5,10,15,20,25,30,35,40,45,50]
+> Means -> Small: starting from 0th index, big markers will be situated in the gaps of `5` indexes upto 50. So `[0,5,10,15,20,25,30,35,40,45,50]`
 
-> Means -> Tiny: starting from 0th index, big markers will be situated in the gaps of 10 indexes upto 50. So [0,1,2,3,4,...,50]
+> Means -> Tiny: starting from 0th index, big markers will be situated in the gaps of `10` indexes upto 50. So `[0,1,2,3,4,...,50]`
 
-> Obviously if priority order is Big > Small > Tiny in case same index comes in multiple types. Example: 10 will come in big, small and tiny index, Big has higher priority, hence will show Big marker there.
+> Obviously priority order is `Big > Small > Tiny`. That means in case same index comes in multiple types. Example: 10 will come in big, small and tiny index, Big has higher priority, hence will show Big marker there.
+```
+ "marker_gaps": {
+          "big": 4,
+          "small": 2
+        }
+```
+> Means -> Big: starting from 0th index, big markers will be situated in the gaps of `10` indexes upto 50. So `[0,4,8,12,16,20,....,48]`
+
+> Means -> Small: starting from 0th index, big markers will be situated in the gaps of `5` indexes upto 50. So `[0,2,4,6,8,10,..,50]`
+
+> Means -> Tiny: we dont need to show tiny marker.
+* `display` object: Will contain array of indexes and corresponding text to display at that index.
+#### `display` object examples
+```
+"display": [
+          {
+            "index": 0,
+            "display": "0"
+          },
+          {
+            "index": 4,
+            "display": "1"
+          },
+          {
+            "index": 8,
+            "display": "2"
+          },
+          .
+          .
+          .
+          ]
+```
+> Means we have to show `0` at the 0th index. `1` at the 4th index, `2` at the 8th index.
+* `answer` object: Will contain information regarding correct answer. `index` will give the marker index where user has to drag to to achieve connect answer. `title` to show the heading in final answer box and `sub_title` to show sub heading in final answer box.
+
+![answer box](https://i.ibb.co/7yL1YfH/Screen-Shot-2019-04-27-at-9-08-38-PM.png)
+#### `answer` object examples
+```
+"answer": {
+          "index": 32,
+          "title": "Actual Product",
+          "sub_title": "8"
+        }
+```
+> Means we have to drag to 32nd index to correctly answer the question. In answer box we have to show `Actual Product` on top and `8` as sub heading.
 ### Examples
-#### Normal addition and multiplication of integers
+#### Normal addition and multiplication of numbers
 ```
 {
-  "title":"Percentages",
-  "lives": 4,
+  "title":"Estimation",
   "time":{
-    "total" : 120,
-    "question" : 20
+    "total" : 120
   },
   "sections": [
     {
       "question":"Round these numbers to nearest ten \\n 28",
       "tips" : "Drag finger to get to nearest ten",
-      "hint" : "28 lies between 20 and 30. 28 is closer to 30 compred to 20.",
+      "hint" : "28 lies between 20 and 30. 28 is closer to 30 compared to 20.",
       "number_line": {
         "mode": "number",
         "marker_gaps": {
