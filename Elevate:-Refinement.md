@@ -9,9 +9,10 @@
 * `question`: Text that will appear in the background on top.
 * `blocks` : (Count Range: 2-4)
 #### `block object`
-* `question` : Question that will appear on top of the options
+* `question` : Question that will appear on top of the options. Make the height of this question much higher, there will be at max 3 lines of text in here.
 * `section_question`: As you can see in refinement, the background question(section_question) changes when any of the block is opened in the bottom. So highlighting some section of section_question will be handled by using TexDraw only. this key will contain the updated section_question text that will appear in section question place when this block is opened.
 * `time` : Time allotted to finish each question block
+* `hint` : Optional if the user is not able to solve
 * `options`: The option height in each block in refinement is very high. you can fix the size of option height same as agility or purchasing depending one the number of options
 > If 2 options, show options like the options in UI in agility, one below another. Option height will same as agility options but they will be stuck to the bottom.
 
