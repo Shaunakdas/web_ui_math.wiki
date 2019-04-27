@@ -89,7 +89,7 @@
 * 14 sec
 ### Extra marks:
 * Speedy answer: within 7 sec, 0sec -> 118 marks
-* lives remaining: 15 sec pending -> 1800
+* lives remaining: 3 lives -> 2400
 ### Options needed
 * 7 questions correctly to clear a level
 ### Game End Page
@@ -104,6 +104,7 @@
 * correct answer series
 # Division
 #### Hint structure
+* After a user taps on any 1 option, "Tap a stack to reduece your answer"
 ### Correct answer:
 * 960
 ### Incorrect answer:
@@ -111,21 +112,43 @@
 ### Time Limit:
 
 ### Extra marks:
-* Speedy answer: within 7 sec, 0sec -> 118 marks
+* Speedy answer: within 5 sec, 0sec -> 118 marks
 * lives remaining: 
 ### Options needed
 * 7 questions correctly to clear a level
 ### Game End Page
 #### Intermediary Page:
-* Perfect Sets
+* Lives Remaining
+* Speedy answers
 #### Stars needed for Next difficulty 
 1. (?) -> 1 star -> same difficulty
 2. (9912) > 2 star  -> difficulty up by 2
-3. 13370 -> 3 star ->  difficulty up by 4
+3. 11444 -> 3 star ->  difficulty up by 4
 #### Accuracy report
-* 80% of answers are correct
+* `80% of answers are correct`
 * correct answer series
 # Inversion
+### Hint structure
+* After a user taps on any 1 option, "Tap a stack to reduece your answer"
+### Correct answer:
+* 450
+### Incorrect answer:
+### Time Limit:
+### Extra marks:
+* Consistency Bonus: 3500
+*  
+### Options needed
+* 30 questions correctly to clear a level
+### Game End Page
+#### Intermediary Page:
+* Errors
+#### Stars needed for Next difficulty 
+1. (7413) -> 1 star -> same difficulty
+2. (9912) > 2 star  -> difficulty up by 2
+3. 11444 -> 3 star ->  difficulty up by 4
+#### Accuracy report
+* `80% of answers are correct`
+* correct answer series
 # Percentages
 # Proportion
 # Purchasing
