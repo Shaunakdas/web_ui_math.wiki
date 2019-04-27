@@ -171,10 +171,33 @@
 #### Stars needed for Next difficulty 
 1. (7413) -> 1 star -> same difficulty
 2. (9912) > 2 star  -> difficulty up by 2
-3. 12099 -> 3 star ->  difficulty up by 1
+3. 12099 -> 3 star ->  difficulty up by 3
 #### Accuracy report
 * `80% of answers are correct`
 * correct answer series
+
+
 # Proportion
+#### Hint structure
+* In first section, if user gives wrong answer or time is out, lives is not subtracted and hint is given. In case of timeout in first section, both the options are hitted automatically. 
+### Correct answer:
+* 1327
+### Incorrect answer:
+### Time Limit:
+* 110
+### Extra marks:
+* Time bonus (16 sec -> 1100)
+### Options needed
+* 6 sets correctly to clear a level
+### Game End Page
+#### Intermediary Page:
+* Seconds remaining
+#### Stars needed for Next difficulty 
+1. (?) -> 1 star -> same difficulty
+2. (9912) > 2 star  -> difficulty up by 2
+3. 13370 -> 3 star ->  difficulty up by 4
+#### Accuracy report
+* 80% of answers are correct
+* correct answer series
 # Purchasing
 # Tipping
