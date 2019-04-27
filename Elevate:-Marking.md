@@ -145,9 +145,13 @@
 #### Stars needed for Next difficulty 
 1. (7413) -> 1 star -> same difficulty
 2. (9912) > 2 star  -> difficulty up by 2
-3. 11444 -> 3 star ->  difficulty up by 4
+3. 10121 -> 3 star ->  difficulty up by 5
 #### Accuracy report
 * `80% of answers are correct`
+#### Content Report
+1. Option selected
+2. option meaning
+3. `1 of 1 correct`
 * correct answer series
 # Percentages
 # Proportion
