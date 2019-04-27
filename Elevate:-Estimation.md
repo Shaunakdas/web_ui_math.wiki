@@ -14,7 +14,7 @@
 * As a general rule of thumb, we can break the number line into **51** blocks. In elevate, you can see in the left side, the number line is divided into 40 blocks. But in our game, it will be 51 blocks. Starting from 0th index, upto 50th index.  Also you can extend our number line to more closer to topmost edge so that we can get a longer number line. 
 ![Number Line blocks](https://i.ibb.co/phQKD1b/Screen-Shot-2019-04-27-at-8-44-13-PM.png)
 * `mode`: `number|integer|decimal|fractions`
-* `marker_gaps` : So in elevate as you can see in above image, there are three kind of markers based on size. `tiny`(signifying 1,2,3, etc),`small`(signifying 5,15,25, etc) and `big`(signifying 10,20,30, etc) . But in our game, it will be fixed like that. From API side, you will get marker gaps.
+* `marker_gaps` : So in elevate as you can see in above image, there are three kind of markers based on size. `tiny`(signifying 1,2,3, etc),`small`(signifying 5,15,25, etc) and `big`(signifying 10,20,30, etc) . But in our game, its indexes wont be be fixed like that. From API side, you will get marker gaps.
 ##### Marker Gap Examples
 ```
  "marker_gaps": {
