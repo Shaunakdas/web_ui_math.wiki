@@ -324,3 +324,141 @@ Show the correct answer just like the Estimation animation
 2. Show hint (if hint provided)
 
 Show the correct answer just like the Estimation animation and show hint just like the Agility animation for incorrect attempt 
+
+
+## Question Examples
+* `Integers`
+```
+...
+
+{
+      "question":"Find on the number line. \\n -3",
+      "tips" : "Drag finger to get to the integer",
+      "hint" : "Start from 0, move 3 units down. Where do you reach? You will reach -3.",
+      "number_line": {
+        "mode": "integer",
+        "marker_gaps": {
+          "big": 4,
+          "small": 2
+        },
+        "display": [
+          {
+            "index": 4,
+            "display": "-4"
+          },
+          {
+            "index": 12,
+            "display": "-2"
+          },
+          {
+            "index": 20,
+            "display": "0"
+          },
+          {
+            "index": 28,
+            "display": "2"
+          },
+          {
+            "index": 36,
+            "display": "4"
+          },
+          {
+            "index": 44,
+            "display": "6"
+          }
+          ],
+        "answer": {
+          "index": 8,
+          "title": "Actual Position",
+          "sub_title": "Between -2 and -4"
+        }
+      }
+    },
+    {
+      "question":"Find the temperatur of Siachin on the number line. \\n 12\\circC below 0\\circC",
+      "tips" : "Drag finger to get to the integer",
+      "hint" : "12\\circC below 0\\circC in the form of integer is -12. To show -12 on number line, start from 0, move 12 units down. Where do you reach? You will reach -12.",
+      "number_line": {
+        "mode": "integer",
+         "marker_gaps": {
+          "big": 10,
+          "small": 5,
+          "tiny": 1
+        },
+        "display": [
+          {
+            "index": 0,
+            "display": "-30"
+          },
+          {
+            "index": 10,
+            "display": "-20"
+          },
+          {
+            "index": 20,
+            "display": "-10"
+          },
+          {
+            "index": 30,
+            "display": "0"
+          },
+          {
+            "index": 40,
+            "display": "10"
+          },
+          {
+            "index": 50,
+            "display": "20"
+          }
+          ],
+        "answer": {
+          "index": 18,
+          "title": "Correct position",
+          "sub_title": "-12"
+        }
+      }
+    }
+...
+
+```
+
+* `Integers`
+```
+...
+{
+      "question":"Find the on the number line. \\n \\frac{3}{5}",
+      "tips" : "Drag finger to get to the fraction",
+      "hint" : "Suppose we want to show \\frac{3}{5} on a number line. Into how many equal parts should the length between 0 and 1 be divided? We divide the length between 0 and 1 into 5 equal parts and show one part as \\frac{1}{5}",
+      "number_line": {
+        "mode": "fraction",
+         "marker_gaps": {
+          "big": 10
+        },
+        "display": [
+          {
+            "index": 0,
+            "display": "0"
+          },
+          {
+            "index": 10,
+            "display": "\\frac{1}{5}"
+          },
+          {
+            "index": 40,
+            "display": "\\frac{4}{5}"
+          },
+          {
+            "index": 50,
+            "display": "\\frac{5}{5}=1"
+          }
+          ],
+        "answer": {
+          "index": 30,
+          "title": "Correct position",
+          "sub_title": "\\frac{3}{5}"
+        }
+      }
+    }
+...
+
+```
