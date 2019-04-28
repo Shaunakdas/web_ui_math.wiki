@@ -29,7 +29,6 @@
 ### Incorrect answer:
 * No penalty
 ### Time Limit:
-* 10 sec initially
 ### Speedy answer
 * Time limit: 5 sec
 * Maximum Marks : 40 
