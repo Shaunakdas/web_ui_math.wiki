@@ -49,6 +49,7 @@
 3. 3 star -> same difficulty
 #### Accuracy report
 * correct answer series
+
 # Diction
 #### Hint structure
 * If user draghs and it comes back to original position: "Drag and Place the block"
@@ -78,6 +79,7 @@
 #### Accuracy report
 * 80% of answers are correct
 * correct answer series
+
 # Discounting
 #### Hint structure
 * In first section, if user gives wrong answer or time is out, lives is not subtracted and hint is given. In case of timeout in first section, both the options are hitted automatically. 
@@ -102,6 +104,7 @@
 #### Accuracy report
 * 80% of answers are correct
 * correct answer series
+
 # Division
 #### Hint structure
 * After a user taps on any 1 option, "Tap a stack to reduece your answer"
@@ -110,7 +113,6 @@
 ### Incorrect answer:
 * Lives : 4
 ### Time Limit:
-
 ### Extra marks:
 * Speedy answer: within 5 sec, 0sec -> 118 marks
 * lives remaining: 
@@ -127,6 +129,7 @@
 #### Accuracy report
 * `80% of answers are correct`
 * correct answer series
+
 # Inversion
 ### Hint structure
 * After a user taps on any 1 option, "Tap a stack to reduece your answer"
@@ -153,6 +156,7 @@
 2. option meaning
 3. `1 of 1 correct`
 * correct answer series
+
 # Percentages
 ### Hint structure
 ### Correct answer:
@@ -224,3 +228,24 @@
 * correct answer series
 
 # Tipping
+#### Hint structure
+* In first section, if user gives wrong answer or time is out, lives is not subtracted and hint is given. In case of timeout in first section, both the options are hitted automatically. 
+### Correct answer:
+* 993
+### Incorrect answer:
+### Time Limit:
+* 110
+### Extra marks:
+* Time bonus (16 sec -> 1100)
+### Options needed
+* 6 sets correctly to clear a level
+### Game End Page
+#### Intermediary Page:
+* Seconds remaining
+#### Stars needed for Next difficulty 
+1. (9766) -> 1 star -> difficulty up by 1
+2. (?) > 2 star  -> difficulty up by 2
+3. ? -> 3 star ->  difficulty up by 4
+#### Accuracy report
+* 80% of answers are correct
+* correct answer series
