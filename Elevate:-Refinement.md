@@ -52,8 +52,8 @@
             ]
         },
         {
-          "question":"Total notebooks bought = 13. \\n Find the total money",
-          "section_question":"Suman bought 6 notebooks from the market and the \\vborder\\bg[07c]{cost was Rs 10 per notebook}. Her sister Sama also bought 7 notebooks of the same type. Find the total money they paid.",
+          "question":"\\n Find the total money",
+          "section_question":"Suman bought 6 notebooks from the market and the \\vborder\\bg[07c]{cost was Rs 10 per notebook}. Her sister Sama also bought 7 notebooks of the same type. Find the total money they paid. \\n \\vborder\\bg[07c]{Total notebooks bought = 13}",
           "time": 20,
           "hint": "Total notebooks bought = 13. \\n cost per notebook = Rs 10 \\n Total money = 13 \\times 10 = 130",
           "options":[
@@ -78,6 +78,54 @@
               {
                 "answer":"130",
                 "correct": true
+              }
+            ]
+        }
+        
+      ]
+    },
+    {
+      "question": " If the cost of 6 cans of juice is Rs 210, then what will be the cost of 4 cans of juice?",
+      "blocks": [
+        {
+          "question":"Find the cost of one can of juice",
+          "section_question":"If the \\vborder\\bg[07c]{cost of 6 cans of juice is Rs 210}, then what will be the cost of 4 cans of juice?",
+          "time": 20,
+          "hint": "The cost of one can of juice = \\frac{210}{6} = Rs 35",
+          "options":[
+              {
+                "answer":"Rs 35",
+                "correct": true
+              },
+              {
+                "answer":"Rs 30"
+              },
+              {
+                "answer":"Rs 210"
+              },
+              {
+                "answer":"Rs 40"
+              }
+            ]
+        },
+        {
+          "question":"Find the cost of 4 cans of juice",
+          "section_question":"If the cost of 6 cans of juice is Rs 210, then what will be the cost of 4 cans of juice? \\n \\vborder\\bg[07c]{Cost of one can of juice is Rs 35}",
+          "time": 20,
+          "hint": "The cost of 4 cans of juice = Rs 35 × 4 = Rs 140.",
+          "options":[
+              {
+                "answer":"Rs 35"
+              },
+              {
+                "answer":"Rs 140",
+                "correct": true
+              },
+              {
+                "answer":"Rs 210"
+              },
+              {
+                "answer":"Rs 60"
               }
             ]
         }
