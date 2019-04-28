@@ -1,3 +1,5 @@
+## Difference from Elevate
+* As a general rule of thumb, for each game, we have kept the same scoring structure as in Elevate. For example, Diction game has a complete game level timer, then Diction in Drona also has a game level timer, but the value of maximum allotted time will come from API side. So structure is same, the values will come from the API.
 ## Scoring Algo Summary
 ![All Game Scoring Analysis](https://i.ibb.co/dD7D21r/Screen-Shot-2019-04-28-at-8-11-10-PM.png)
 ## JSON Structure
@@ -49,5 +51,11 @@
 }
 ```
 ### Meaning of Fields
-1. `limiter.time.per_question`
-> 
+1. `limiter`
+> How do we want to limit the user? By using a timer or having a minimum correct attempt threshold(minimum amount of questions that user has to attempt correctly to clear the level).
+2. `limiter.time`
+> If you want to limit the user by time
+3. `limiter.time.per_question`
+> If this field is given some value, then you will set a time limit on each question by this much amount(in seconds). For example, in Discounting every question has 14 seconds time limit i.e. `"per_question":14` 
+4. `limiter.time.per_game`
+> If this field is given some value, then you will set a time limit on complete game by this much amount(in seconds). For example, in Conversion you have to finish the game in 80 seconds i.e. `"per_game":80` 
