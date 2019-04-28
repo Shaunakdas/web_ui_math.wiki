@@ -83,3 +83,8 @@ rails g migration AddTitleToOption title:string
 rails g migration AddTitleToQuestion title:string
 
 ```
+
+```
+rails g model ScoreStructure game_holder:references limiter_time_question:integer limiter_time_game:integer limiter_option:integer limiter_question:integer limiter_lives:integer marks_normal_attempt:integer marks_normal_time:integer marks_speedy_time_limit:integer marks_speedy_max:integer marks_complete_set:integer marks_remaining_lives:integer marks_actual_answer:integer marks_consistency_bonus:integer marks_remaining_time:integer star_threshold_2:integer star_threshold_3:integer display_report_accuracy:boolean display_report_content:boolean display_remaining_lives:boolean display_speedy_answer:boolean display_perfect_set:boolean display_longest_streak:boolean display_accurate_answer:boolean display_errors:boolean display_remaining_time:boolean
+
+```
