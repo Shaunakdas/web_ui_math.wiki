@@ -251,6 +251,30 @@
 * 80% of answers are correct
 * correct answer series
 
+# Refinement
+#### Hint structure
+### Correct answer:
+* 2750 per block 
+### Incorrect answer:
+* Lives : 2
+### Time Limit:
+* Per block: 23 sec
+### Extra marks:
+* Lives Remaining (2 lives -> 1115, 1 live -> 0)
+* Speedy answers - within 4 seconds -  (0 sec -> 90, 4 sec -> 0) 
+### Options needed
+* Total 3 blocks will be sent.
+### Game End Page
+#### Intermediary Page:
+* Speedy answers
+#### Stars needed for Next difficulty 
+1. (?) -> 1 star -> difficulty up by 1
+2. (8397) > 2 star  -> difficulty up by 2
+3. ? -> 3 star ->  difficulty up by 4
+#### Accuracy report
+* 80% of answers are correct
+* correct answer series
+
 # Tipping
 #### Hint structure
 * If user gives wrong answer, lives is subtracted and answer is shown on top.
