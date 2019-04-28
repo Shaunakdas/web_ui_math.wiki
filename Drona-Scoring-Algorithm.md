@@ -59,3 +59,9 @@
 > If this field is given some value, then you will set a time limit on each question by this much amount(in seconds). For example, in Discounting every question has 14 seconds time limit i.e. `"per_question":14` 
 4. `limiter.time.per_game`
 > If this field is given some value, then you will set a time limit on complete game by this much amount(in seconds). For example, in Conversion you have to finish the game in 80 seconds i.e. `"per_game":80` 
+5. `limiter.options`
+> If this field is given some value, then user has to correctly attempt this many options to clear the game. For example, in Conversion, user has to correctly arrange 15 options to clear the game. `"options":15`
+6. `limiter.questions`
+> If this field is given some value, then user has to correctly attempt this many questions to clear the game. For example, in Purchasing, user has to correctly arrange 9 questions to clear the game. `"questions":9`
+7. `limiter.lives`
+>
