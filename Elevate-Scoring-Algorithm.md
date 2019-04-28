@@ -131,6 +131,28 @@
 * `80% of answers are correct`
 * correct answer series
 
+# Estimation
+#### Hint structure
+* Before first correct answer attempt, "drag finger to estimate sum"
+### Correct answer:
+* 1200
+### Incorrect answer:
+* Lives : 4
+### Time Limit:
+* 65 sec
+### Extra marks:
+* Actual answer: 31 marks
+* time remaining: (2660 marks for 20 sec)
+### Options needed
+* 6 questions correctly to clear a level
+### Game End Page
+#### Intermediary Page:
+* Accurate answers
+#### Stars needed for Next difficulty 
+1. (7483) -> 1 star -> difficulty up by 1
+2. (?) > 2 star  -> difficulty up by 2
+3. 10090 -> 3 star ->  difficulty up by 4
+
 # Inversion
 ### Hint structure
 * After a user taps on any 1 option, "Tap a stack to reduece your answer"
