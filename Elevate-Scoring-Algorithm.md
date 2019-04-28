@@ -20,6 +20,7 @@
 1. Option selected
 2. option meaning
 3. `1 of 1 correct`
+
 # Conversion
 #### Hint structure
 * If user draghs and it comes back to original position: "Drag and Place the block"
@@ -216,6 +217,7 @@
 * Time bonus (16 sec -> 1100)
 ### Options needed
 * 6 sets correctly to clear a level
+* Total questions: 9
 ### Game End Page
 #### Intermediary Page:
 * Seconds remaining
