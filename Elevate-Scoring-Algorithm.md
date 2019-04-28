@@ -229,22 +229,23 @@
 
 # Tipping
 #### Hint structure
-* In first section, if user gives wrong answer or time is out, lives is not subtracted and hint is given. In case of timeout in first section, both the options are hitted automatically. 
+* If user gives wrong answer, lives is subtracted and answer is shown on top.
 ### Correct answer:
-* 993
+* 111 per second
 ### Incorrect answer:
 ### Time Limit:
-* 110
+* 45
 ### Extra marks:
-* Time bonus (16 sec -> 1100)
+* Lives Remaining (3 lives -> 2225, 2 lives -> 1115, 1 live -> 0)
+* Speedy answers - within 4 seconds -  (0 sec -> 120, 4 sec -> 0) 
 ### Options needed
-* 6 sets correctly to clear a level
+* Total 18 bubbles will be sent. You have to just survive the 45 seconds.
 ### Game End Page
 #### Intermediary Page:
 * Seconds remaining
 #### Stars needed for Next difficulty 
-1. (9766) -> 1 star -> difficulty up by 1
-2. (?) > 2 star  -> difficulty up by 2
+1. (?) -> 1 star -> difficulty up by 1
+2. (6105) > 2 star  -> difficulty up by 2
 3. ? -> 3 star ->  difficulty up by 4
 #### Accuracy report
 * 80% of answers are correct
