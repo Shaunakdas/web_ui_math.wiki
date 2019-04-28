@@ -64,4 +64,13 @@
 6. `limiter.questions`
 > If this field is given some value, then user has to correctly attempt this many questions to clear the game. For example, in Purchasing, user has to correctly arrange 9 questions to clear the game. `"questions":9`
 7. `limiter.lives`
->
+> If this field is given some value, then user is given this many lives to clear the game. For example, in Division, user is allotted 3 lives. `"lives":3`
+8. `marks`
+> This object will contain all the information regarding how a user can achieve marks in a game.
+9. `marks.normal`
+> This object will contain information about how a user can achieve marks attempting any question normally.
+10. `marks.normal.attempt`
+> If this field is given some value, then user will get this much score for each correct attempt 
+11. `marks.normal.time`
+> This object will contain information about how a user can achieve marks attempting any question normally.
+10.
