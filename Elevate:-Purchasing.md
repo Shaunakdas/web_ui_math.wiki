@@ -115,3 +115,52 @@
 
 - Title background and option selected background turns red just as animation of purchasing and then show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+
+## Scoring Algo
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": null,
+                    "per_game": 68
+                },
+                "options": null,
+                "questions": 9,
+                "lives": null
+            },
+            "marks": {
+                "normal": {
+                    "attempt": 1000,
+                    "time": null
+                },
+                "speedy": {
+                    "time_limit": null,
+                    "max_marks": null
+                },
+                "complete_set": null,
+                "remaining_lives": null,
+                "actual_answer": null,
+                "consistency_bonus": 500,
+                "remaining_time": 130
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 11000,
+                    "three_star": 12500
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": true,
+                        "content": true
+                    },
+                    "remaining_lives": false,
+                    "speedy_answers": false,
+                    "perfect_sets": false,
+                    "longest_streaks": true,
+                    "accurate_answer": false,
+                    "errors": false,
+                    "remaining_time": true
+                }
+            }
+        }
+```
