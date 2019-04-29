@@ -408,3 +408,52 @@ If an wrong answer is submitted, Show the correct answer just like the Division 
 
 If an wrong answer is submitted, Show the correct answer just like the Division animation, then show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+
+## Scoring Algo
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": null,
+                    "per_game": null
+                },
+                "options": null,
+                "questions": 7,
+                "lives": 3
+            },
+            "marks": {
+                "normal": {
+                    "attempt": 960,
+                    "time": null
+                },
+                "speedy": {
+                    "time_limit": 5,
+                    "max_marks": 120
+                },
+                "complete_set": null,
+                "remaining_lives": 1250,
+                "actual_answer": null,
+                "consistency_bonus": null,
+                "remaining_time": null
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 9000,
+                    "three_star": 11000
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": true,
+                        "content": true
+                    },
+                    "remaining_lives": true,
+                    "speedy_answers": true,
+                    "perfect_sets": false,
+                    "longest_streaks": false,
+                    "accurate_answer": false,
+                    "errors": false,
+                    "remaining_time": false
+                }
+            }
+        }
+```
