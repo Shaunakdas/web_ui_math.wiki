@@ -121,3 +121,52 @@ If incorrect bubbles are tapped consecutively, expand the bubble just like Inver
 
 If incorrect bubbles are tapped consecutively, expand the bubble just like Inversion animation, and then stop timer and then show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+
+## Scoring Algo
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": null,
+                    "per_game": null
+                },
+                "options": null,
+                "questions": 30,
+                "lives": null
+            },
+            "marks": {
+                "normal": {
+                    "attempt": 450,
+                    "time": null
+                },
+                "speedy": {
+                    "time_limit": null,
+                    "max_marks": null
+                },
+                "complete_set": null,
+                "remaining_lives": null,
+                "actual_answer": null,
+                "consistency_bonus": 120,
+                "remaining_time": null
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 8000,
+                    "three_star": 10000
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": true,
+                        "content": true
+                    },
+                    "remaining_lives": false,
+                    "speedy_answers": false,
+                    "perfect_sets": false,
+                    "longest_streaks": false,
+                    "accurate_answer": false,
+                    "errors": true,
+                    "remaining_time": false
+                }
+            }
+        }
+```
