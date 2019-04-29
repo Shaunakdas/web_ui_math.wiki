@@ -116,3 +116,52 @@ Show the animation just like the Tipping animation for both these scenarios
 
 If user does 2 mistakes in same section, then after the second incorrect attempt animation(just like Tipping animation) show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+
+## Scoring Algo
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": null,
+                    "per_game": 45
+                },
+                "options": null,
+                "questions": null,
+                "lives": 3
+            },
+            "marks": {
+                "normal": {
+                    "attempt": null,
+                    "time": 111
+                },
+                "speedy": {
+                    "time_limit": 3,
+                    "max_marks": 120
+                },
+                "complete_set": null,
+                "remaining_lives": 1111,
+                "actual_answer": null,
+                "consistency_bonus": null,
+                "remaining_time": null
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 6000,
+                    "three_star": 7500
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": true,
+                        "content": true
+                    },
+                    "remaining_lives": true,
+                    "speedy_answers": true,
+                    "perfect_sets": false,
+                    "longest_streaks": false,
+                    "accurate_answer": false,
+                    "errors": false,
+                    "remaining_time": false
+                }
+            }
+        }
+```
