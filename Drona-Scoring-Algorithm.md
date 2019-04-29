@@ -117,7 +117,7 @@
 > If this field is true, then you have to show the **Longest Steaks** count on _Star page_ just after game end. (Example: Conversion)
 32. `end_screen.display.accurate_answer`
 > If this field is true, then you have to show the **Accurate Answers** on _Star page_ just after game end. (Example: Conversion)
-32. `end_screen.display.errors`
+33. `end_screen.display.errors`
 > If this field is true, then you have to show the **Errors** count on _Star page_ just after game end. (Example: Conversion)
-32. `end_screen.display.remaining_time`
+34. `end_screen.display.remaining_time`
 > If this field is true, then you have to show the **Remaining Time** count (in seconds) on _Star page_ just after game end. (Example: Conversion)
