@@ -25,14 +25,14 @@
     },
     "complete_set": 1100,
     "remaining_lives": 1111,
-    "actual_answer": 50,
-    "consistency_bonus": 400,
+    "actual_answer": 30,
+    "consistency_bonus": 500,
     "remaining_time": 130
   },
   "end_screen": {
     "star_thresholds":{
-      "2": 7500,
-      "3": 8500
+      "two_star": 7500,
+      "three_star": 8500
     },
     "display":{
       "reports":{
@@ -90,4 +90,34 @@
 18. `marks.consistency_bonus`
 > If this field is given some value, then you will get this much marks for each question that you have answered correctly in a long streak of correct attempts. If a user has multiple streaks of correct attempts, then user will ghet this marks for the longest streak of correct attempts. For example, in Purchasing, if you have answered 2 questions correctly and then 1 question incorrectly and then you answered 7 questions correctly, then your longest streak is 7 questions. You will get `7*500 = 3500` extra scores. `consistency_bonus: 500`
 19. `marks.remaining_time`
-> If this field is given some value, then you will get this much marks for each lives(>1) that you have saved in finishing a game. You wont get score if you are just left with 1 life. Also it should be displayed on the screen also when user saves lives(>1) just like Elevate. For example, in Tipping, if you have saved 2 lives and you have survived the game, then you get `2*1111 = 2222` extra scores. `remaining_time: 1111`
+> If this field is given some value, then you will get this much marks for each seconds(>5) that you have saved in finishing a game. You wont get score if you are just left with less than 5 seconds. Also it should be displayed on the screen also when user saves seconds(>5) just like Elevate. For example, in Proportion, if you have saved 10 seconds, then you get `10*130 = 1300` extra scores. `remaining_time: 130`
+20. `end_screen`
+> This object contains information on how to display items after the game is finished.
+21. `end_screen.star_thresholds`
+> This object contains information on thresholds for calculating the star count based on final score. there is no threshold for 1 star. If a user has passed the game, he gets 1 star by default.
+22. `end_screen.star_thresholds.two_star`
+> *Compulsory*: This field gives the threshold for 2 stars. For example in Agility, you score 8000, then you have cleared the 2-star threshold which is 7500. Hence you will get 2 stars. `two_star: 7500`
+23. `end_screen.star_thresholds.three_star`
+> *Compulsory*: This field gives the threshold for 3 stars. For example in discounting, you score 13500, then you have cleared the 3-star threshold which is 13000. Hence you will get 3 stars. `three_star: 13000`
+24. `end_screen.display`
+> This object contains information on flags regarding whether you have to show any specific type of information on Star Page and Score Graph page after game end.
+25. `end_screen.display.reports`
+> This object contains information on flags regarding whether you have to show any specific type of reports on Score Graph page after game end.
+26. `end_screen.display.reports.accuracy`
+> If this field is true, then you have to show the **Accuracy report** on _Score Graph page_ after game end.
+27. `end_screen.display.reports.content` 
+> If this field is true, then you have to show the **Content report** on _Score Graph page_ after game end. For example, in inversion, you have to show each item and whether user has attempted correctly or not. (Example: Conversion)
+28. `end_screen.display.remaining_lives` 
+> If this field is true, then you have to show the **Remaining Lives** count on _Star page_ just after game end. (Example: Agility)
+29. `end_screen.display.speedy_answers` 
+> If this field is true, then you have to show the **Speedy Answers** count on _Star page_ just after game end. (Example: Conversion)
+30. `end_screen.display.perfect_sets`
+> If this field is true, then you have to show the **Perfect Sets** count on _Star page_ just after game end. (Example: Conversion)
+31. `end_screen.display.longest_streaks`
+> If this field is true, then you have to show the **Longest Steaks** count on _Star page_ just after game end. (Example: Conversion)
+32. `end_screen.display.accurate_answer`
+> If this field is true, then you have to show the **Accurate Answers** on _Star page_ just after game end. (Example: Conversion)
+32. `end_screen.display.errors`
+> If this field is true, then you have to show the **Errors** count on _Star page_ just after game end. (Example: Conversion)
+32. `end_screen.display.remaining_time`
+> If this field is true, then you have to show the **Remaining Time** count (in seconds) on _Star page_ just after game end. (Example: Conversion)
