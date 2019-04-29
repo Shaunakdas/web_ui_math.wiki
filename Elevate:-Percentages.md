@@ -61,3 +61,52 @@ Show the correct answer just like the Percentages animation for incorrect attemp
 2. Show hint (if hint provided)
 
 Show the correct answer and show hint just like the Percentages animation for incorrect attempt 
+
+## Scoring Algo
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": 25,
+                    "per_game": null
+                },
+                "options": null,
+                "questions": 12,
+                "lives": 3
+            },
+            "marks": {
+                "normal": {
+                    "attempt": 550,
+                    "time": null
+                },
+                "speedy": {
+                    "time_limit": 5,
+                    "max_marks": 100
+                },
+                "complete_set": null,
+                "remaining_lives": 1300,
+                "actual_answer": null,
+                "consistency_bonus": null,
+                "remaining_time": null
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 9000,
+                    "three_star": 11000
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": true,
+                        "content": true
+                    },
+                    "remaining_lives": true,
+                    "speedy_answers": true,
+                    "perfect_sets": false,
+                    "longest_streaks": false,
+                    "accurate_answer": false,
+                    "errors": false,
+                    "remaining_time": false
+                }
+            }
+        }
+```
