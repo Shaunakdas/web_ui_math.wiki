@@ -85,3 +85,52 @@
   ]
 }
 ```
+
+## Scoring Algo
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": null,
+                    "per_game": 60
+                },
+                "options": null,
+                "questions": 7,
+                "lives": null
+            },
+            "marks": {
+                "normal": {
+                    "attempt": 1200,
+                    "time": null
+                },
+                "speedy": {
+                    "time_limit": null,
+                    "max_marks": null
+                },
+                "complete_set": null,
+                "remaining_lives": null,
+                "actual_answer": null,
+                "consistency_bonus": 60,
+                "remaining_time": 120
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 9000,
+                    "three_star": 13000
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": true,
+                        "content": true
+                    },
+                    "remaining_lives": false,
+                    "speedy_answers": false,
+                    "perfect_sets": false,
+                    "longest_streaks": true,
+                    "accurate_answer": false,
+                    "errors": false,
+                    "remaining_time": true
+                }
+            }
+        }
+```
