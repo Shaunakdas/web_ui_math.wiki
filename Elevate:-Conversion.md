@@ -121,3 +121,52 @@
 1. Show correct answer(if hint not provided)
 
 Show the correct answer just like the Conversion animation for incorrect attempt
+
+## Scoring Algorithm
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": null,
+                    "per_game": 80
+                },
+                "options": 15,
+                "questions": null,
+                "lives": null
+            },
+            "marks": {
+                "normal": {
+                    "attempt": 450,
+                    "time": null
+                },
+                "speedy": {
+                    "time_limit": 5,
+                    "max_marks": 40
+                },
+                "complete_set": 1100,
+                "remaining_lives": null,
+                "actual_answer": null,
+                "consistency_bonus": null,
+                "remaining_time": 120
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 11000,
+                    "three_star": 13000
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": true,
+                        "content": false
+                    },
+                    "remaining_lives": false,
+                    "speedy_answers": false,
+                    "perfect_sets": true,
+                    "longest_streaks": false,
+                    "accurate_answer": false,
+                    "errors": false,
+                    "remaining_time": true
+                }
+            }
+        }
+```
