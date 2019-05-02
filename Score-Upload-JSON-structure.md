@@ -1,5 +1,5 @@
 
-## Game Level `attempt_data` object
+## 1. Game Level `attempt_data` object
 ```
 {
   "attempt_data":{
@@ -41,7 +41,7 @@
 12. `marks.remaining_time`:  Total extra marks if a lot of time is remaining.
 13. `marks.remaining_lives`:  Total extra marks if multiple lives are remaining.
 
-## Section/Question Level `attempt_data` object
+## 2. Section/Question Level `attempt_data` object
 ```
 {
   "attempt_data":{
@@ -77,7 +77,7 @@
 12. `marks.remaining_time`: N.A.
 13. `marks.remaining_lives`: N.A.
 
-## Option/Pair Level `attempt_data` object
+## 3. Option/Pair Level `attempt_data` object
 ```
 {
   "attempt_data":{
