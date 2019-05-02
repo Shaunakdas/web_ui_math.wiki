@@ -162,6 +162,7 @@ first show correct answer like the last example without any continue button and 
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
 
 ## Scoring Algorithm
+* This JSON will come in API from backend
 ```
 {
             "limiter": {
@@ -209,3 +210,6 @@ first show correct answer like the last example without any continue button and 
             }
         }
 ```
+
+## Scoring JSON Upload Structure
+* User will take `question_input` object in 
