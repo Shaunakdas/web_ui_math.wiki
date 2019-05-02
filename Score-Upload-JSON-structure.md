@@ -10,8 +10,8 @@
     "user_input": null,
     "correct_count": 4,
     "marks":{
-      "normal": 1000,
-      "speedy": 200,
+      "normal": 13000,
+      "speedy": 2000,
       "complete_set": 300,
       "actual_answer": 250,
       "consistency": 350,
@@ -46,7 +46,7 @@
 {
   "attempt_data":{
     "displayed": true,
-    "time_spent": 46,
+    "time_spent": 15,
     "passed": true,
     "tap_count": null,
     "user_input": null,
