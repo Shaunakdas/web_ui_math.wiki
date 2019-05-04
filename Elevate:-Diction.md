@@ -42,6 +42,7 @@
 ### Complete Question JSON object Examples
 ```
 {
+  "id":258,
   "title":"Diction",
   "correct_count":4,
   "time":{
@@ -49,6 +50,7 @@
   },
   "sections": [
     {
+      "id": 401,
       "question":"3300 divided by 11 = 30",
       "answer": false,
       "hint":{
@@ -57,6 +59,7 @@
         }
     },
     {
+      "id": 402,
       "question":"2200 divided by 11 = 200",
       "answer": true,
       "hint":{
@@ -65,6 +68,7 @@
         }
     },
     {
+      "id": 403,
       "question":"8800 divided by 11 = 80",
       "answer": true,
       "hint":{
@@ -72,10 +76,12 @@
         }
     },
     {
+      "id": 404,
       "question":"495 divided by 11 = 46",
       "answer": false
     },
     {
+      "id": 405,
       "question":"253 divided by 11 = 24",
       "answer": true,
       "hint":{
@@ -133,4 +139,60 @@
                 }
             }
         }
+```
+## Scoring JSON Upload Structure
+* User will take `question_input` object in Game Start Page API response.
+1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`.
+```
+{
+  "game_id": 258,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 46,
+    "passed": true,
+    "correct_count": 4,
+    "star_count": 1,
+    "marks":{
+      "normal": 13000,
+      "consistency": 350,
+      "remaining_time": 450
+    }
+  },
+  "sections": [
+    {
+      "id": 401,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 15,
+        "passed": true,
+        "marks":{
+          "normal": 1200
+        }
+      }
+    },
+    {
+      "id": 402,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 11,
+        "passed": true,
+        "marks":{
+          "normal": 1200
+        }
+      }
+    },
+    {
+      "id": 403,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 11,
+        "passed": false,
+        "marks":{
+          "normal": 0
+        }
+      }
+    },
+    ...
+  ]
+}
 ```
