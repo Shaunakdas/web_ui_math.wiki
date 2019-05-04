@@ -20,6 +20,7 @@ FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. 
 ### Complete Question JSON object Examples
 ```
 {
+  "id": 213,
   "title":"Inversion",
   "pair_count":20,
   "entry_sequence":[3,3,8,1,1,1,1,1,1],
@@ -30,38 +31,47 @@ FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. 
   "question": "Match the mixed fraction with simple fraction",
   "pairs": [
     {
+      "id": 801,
       "options":[ "2\\frac{1}{3}", "\\frac{7}{3}"],
       "hint":"2\\frac{1}{3}=\\frac{3*2 +1}{3}=\\frac{7}{3}"
     },
     {
+      "id": 802,
       "options":[ "2\\frac{2}{3}", "\\frac{8}{3}"],
       "hint":"2\\frac{2}{3}=\\frac{3*2 +2}{3}=\\frac{8}{3}"
     },
     {
+      "id": 803,
       "options":[ "3\\frac{1}{3}", "\\frac{10}{3}"],
       "hint":"3\\frac{1}{3}=\\frac{3*3 +1}{3}=\\frac{10}{3}"
     },
     {
+      "id": 804,
       "options":[ "2\\frac{1}{4}", "\\frac{9}{4}"],
       "hint":"2\\frac{1}{4}=\\frac{4*2 +1}{3}=\\frac{9}{4}"
     },
     {
+      "id": 805,
       "options":[ "2\\frac{3}{4}", "\\frac{11}{4}"],
       "hint":"2\\frac{3}{4}=\\frac{4*2 +3}{4}=\\frac{11}{4}"
     },
     {
+      "id": 806,
       "options":[ "3\\frac{1}{4}", "\\frac{13}{4}"],
       "hint":"3\\frac{1}{4}=\\frac{4*3 +1}{4}=\\frac{13}{4}"
     },
     {
+      "id": 801,
       "options":[ "2\\frac{1}{5}", "\\frac{7}{5}"],
       "hint":"2\\frac{1}{5}=\\frac{5*2 +1}{5}=\\frac{7}{5}"
     },
     {
+      "id": 807,
       "options":[ "3\\frac{1}{5}", "\\frac{16}{5}"],
       "hint":"3\\frac{1}{5}=\\frac{3*5 +1}{5}=\\frac{16}{5}"
     },
     {
+      "id": 808,
       "options":[ "2\\frac{3}{5}", "\\frac{13}{5}"],
       "hint":"2\\frac{3}{5}=\\frac{5*2 +3}{5}=\\frac{13}{5}"
     },
@@ -70,44 +80,54 @@ FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. 
       "hint":"3\\frac{3}{5}=\\frac{3*3 +3}{5}=\\frac{18}{5}"
     },
     {
+      "id": 810,
       "options":[ "5\\frac{3}{5}", "\\frac{28}{5}"],
       "hint":"5\\frac{3}{5}=\\frac{5*5 +3}{5}=\\frac{28}{5}"
     },
     {
+      "id": 811,
       "options":[ "8\\frac{3}{5}", "\\frac{43}{5}"],
       "hint":"2\\frac{1}{3}=\\frac{3*2 +1}{3}=\\frac{7}{3}",
       "powerup": true
     },
     {
+      "id": 812,
       "options":[ "2\\frac{1}{7}", "\\frac{15}{7}"],
       "hint":"2\\frac{1}{7}=\\frac{7*2 +1}{7}=\\frac{15}{7}"
     },
     {
+      "id": 813,
       "options":[ "3\\frac{1}{7}", "\\frac{22}{7}"],
       "hint":"3\\frac{1}{7}=\\frac{3*7 +1}{7}=\\frac{22}{7}"
     },
     {
+      "id": 814,
       "options":[ "2\\frac{3}{7}", "\\frac{17}{7}"],
       "hint":"2\\frac{3}{7}=\\frac{7*2 +3}{7}=\\frac{17}{7}"
     },
     {
+      "id": 815,
       "options":[ "3\\frac{3}{7}", "\\frac{24}{7}"],
       "hint":"3\\frac{3}{7}=\\frac{3*3 +3}{7}=\\frac{18}{7}",
       "powerup": true
     },
     {
+      "id": 816,
       "options":[ "5\\frac{3}{7}", "\\frac{38}{7}"],
       "hint":"5\\frac{3}{7}=\\frac{5*7 +3}{7}=\\frac{38}{7}"
     },
     {
+      "id": 817,
       "options":[ "8\\frac{3}{7}", "\\frac{58}{7}"],
       "hint":"2\\frac{1}{7}=\\frac{7*2 +1}{7}=\\frac{58}{7}"
     },
     {
+      "id": 818,
       "options":[ "20\\frac{1}{3}", "\\frac{61}{3}"],
       "hint":"20\\frac{1}{3}=\\frac{3*20 +1}{3}=\\frac{61}{3}"
     },
     {
+      "id": 819,
       "options":[ "20\\frac{1}{4}", "\\frac{81}{4}"]
     }
   ]
@@ -169,4 +189,51 @@ If incorrect bubbles are tapped consecutively, expand the bubble just like Inver
                 }
             }
         }
+```
+
+## Scoring JSON Upload Structure
+* User will take `question_input` object in Game Start Page API response.
+1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`.
+```
+{
+  "id": 213,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 130,
+    "passed": true,
+    "correct_count": 4,
+    "star_count": 1,
+    "marks":{
+      "normal": 9000,
+      "consistency": 350
+    }
+  },
+  "pairs": [
+    {
+      "id": 801,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 5,
+        "passed": true,
+        "marks":{
+          "normal": 450
+        }
+      }
+    },
+    {
+      "id": 802,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 13,
+        "user_input": "600",
+        "passed": false,
+        "marks":{
+          "normal": 0
+        }
+      }
+    },
+    
+    ....
+  ]
+}
 ```
