@@ -17,6 +17,7 @@
 #### Normal addition and multiplication of integers
 ```
 {
+  "id": 261,
   "title":"Percentages",
   "lives": 4,
   "time":{
@@ -25,6 +26,7 @@
   },
   "sections": [
     {
+      "id": 901,
       "question":"2 \\times -3",
       "tips": [ "2 \\times 3 = 6"],
       "hint" : "2 \\times -3 \\n = -(2 \\times 3) \\n = -6",
@@ -32,18 +34,21 @@
       "numpad": ["-"]
     },
     {
+      "id": 902,
       "question":"20 \\times -3",
       "tips": [ "20 \\times -1 = -20", "20 \\times 3 = 60"],
       "answer" : "-60",
       "numpad": ["-"]
     },
     {
+      "id": 903,
       "question":"1.2 \\times -3",
       "tips": [ "1.2 \\times 3 = 3.6"],
       "answer" : "-3.6",
       "numpad": ["-","."]
     },
     {
+      "id": 904,
       "question":"1,200.2 \\times -3",
       "tips": [ "1,200 \\times 3 = 3,600", "0.2 \\times 3 = 0.6"],
       "answer" : "-3,600.6",
