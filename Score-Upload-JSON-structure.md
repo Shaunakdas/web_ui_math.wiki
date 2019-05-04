@@ -2,7 +2,7 @@
 ## 1. Game Level `attempt_data` object
 ```
 {
-  "attempt_data":{
+  "game_attempt_data":{
     "displayed": true,
     "time_spent": 46,
     "passed": true,
@@ -46,7 +46,7 @@
 ## 2. Section/Question Level `attempt_data` object
 ```
 {
-  "attempt_data":{
+  "section_attempt_data":{
     "displayed": true,
     "time_spent": 15,
     "passed": true,
@@ -83,7 +83,7 @@
 ## 3. Option/Pair Level `attempt_data` object
 ```
 {
-  "attempt_data":{
+  "option_attempt_data":{
     "displayed": null,
     "time_spent": 5,
     "passed": true,
