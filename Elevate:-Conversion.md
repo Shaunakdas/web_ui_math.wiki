@@ -170,3 +170,10 @@ Show the correct answer just like the Conversion animation for incorrect attempt
             }
         }
 ```
+## Scoring JSON Upload Structure
+* User will take `question_input` object in Game Start Page API response.
+1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`. On each option level, send `option_attempt_data`
+```
+
+```
+ 
