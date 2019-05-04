@@ -118,7 +118,7 @@ Show the correct answer and show hint just like the Percentages animation for in
 
 ## Scoring JSON Upload Structure
 * User will take `question_input` object in Game Start Page API response.
-1. At game level, send `game_attempt_data` object.
+1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`.
 
 ```
 {
