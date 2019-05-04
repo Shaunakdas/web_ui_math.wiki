@@ -115,3 +115,55 @@ Show the correct answer and show hint just like the Percentages animation for in
             }
         }
 ```
+
+## Scoring JSON Upload Structure
+* User will take `question_input` object in Game Start Page API response.
+1. At game level, send `game_attempt_data` object.
+
+```
+{
+  "id": 261,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 130,
+    "passed": true,
+    "correct_count": 4,
+    "star_count": 1,
+    "marks":{
+      "normal": 9000,
+      "speedy": 50,
+      "remaining_lives": 1300
+    }
+  },
+  "pairs": [
+    {
+      "id": 901,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 5,
+        "user_input": "-6",
+        "passed": true,
+        "marks":{
+          "normal": 450,
+          "speedy": 50
+        }
+      }
+    },
+    {
+      "id": 902,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 13,
+        "user_input": "600",
+        "passed": false,
+        "marks":{
+          "normal": 0,
+          "speedy": 0
+        }
+      }
+    },
+    
+    ....
+  ]
+}
+```
