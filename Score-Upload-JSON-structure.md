@@ -19,6 +19,7 @@
       "remaining_time": 450,
       "remaining_lives": 320
     }
+    "attempted_option": null,
   }
 }
 ```
@@ -60,6 +61,7 @@
       "remaining_time": null,
       "remaining_lives": null
     }
+    "attempted_option": null,
   }
 }
 ```
@@ -97,6 +99,7 @@
       "remaining_time": null,
       "remaining_lives": null
     }
+    "attempted_option": 126,
   }
 }
 ```
@@ -114,3 +117,4 @@
 11. `marks.consistency`: N.A.
 12. `marks.remaining_time`: N.A.
 13. `marks.remaining_lives`: N.A.
+14. `attempted_option`: id of option which was attempted by user.(Only in Agility & Purchasing)
