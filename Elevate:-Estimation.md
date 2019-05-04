@@ -467,3 +467,57 @@ Show the correct answer just like the Estimation animation and show hint just li
 ...
 
 ```
+
+## Scoring JSON Upload Structure
+* User will take `question_input` object in Game Start Page API response.
+1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`.
+```
+{
+  "id": 235,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 130,
+    "passed": true,
+    "correct_count": 4,
+    "star_count": 1,
+    "marks":{
+      "normal": 9000,
+      "remaining_lives": 1250,
+      "actual_answer": 250,
+      "remaining_time": 450
+    }
+  },
+  "sections": [
+    {
+      "id": 701,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 22,
+        "user_input": "30",
+        "passed": true,
+        "marks":{
+          "normal": 900,
+          "actual_answer": 250,
+          "remaining_time": 450
+        }
+      }
+    },
+    {
+      "id": 702,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 13,
+        "user_input": "600",
+        "passed": false,
+        "marks":{
+          "normal": 0,
+          "actual_answer": 0,
+          "remaining_time": 0
+        }
+      }
+    },
+    
+    ....
+  ]
+}
+```
