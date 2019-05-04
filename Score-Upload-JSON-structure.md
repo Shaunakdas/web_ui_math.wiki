@@ -9,6 +9,7 @@
     "tap_count": null,
     "user_input": null,
     "correct_count": 4,
+    "star_count": 1,
     "marks":{
       "normal": 13000,
       "speedy": 2000,
