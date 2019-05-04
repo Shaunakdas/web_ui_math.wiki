@@ -148,3 +148,116 @@ If an option is tapped in incorrect order, Show the correct answer just like the
 * User will take `question_input` object in Game Start Page API response.
 1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`.
 ```
+{
+  "id": 215,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 130,
+    "passed": true,
+    "correct_count": 4,
+    "star_count": 1,
+    "marks":{
+      "normal": 9000,
+      "speedy": 2000,
+      "remaining_lives": 320
+    }
+  },
+  "sections": [
+    {
+      "id": 501,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 45,
+        "correct_count": 2,
+        "marks":{
+          "normal": 900,
+          "speedy": 72
+        }
+      },
+      "items": [
+        {
+            "id": 50101,
+            "option_attempt_data":{
+              "time_spent": 5,
+              "passed": true,
+              "marks":{
+                "normal": 450,
+                "speedy": 32
+              }
+            }
+          },
+          {
+            "id": 50102,
+            "option_attempt_data":{
+              "time_spent": 10,
+              "passed": false,
+              "marks":{
+                "normal": 0,
+                "speedy": 0
+              }
+            }
+          },
+          {
+            "id": 50103,
+            "option_attempt_data":{
+              "time_spent": 10,
+              "passed": true,
+              "marks":{
+                "normal": 450,
+                "speedy": 40
+              }
+            }
+          }
+        ]
+    },
+    {
+      "id": 502,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 45,
+        "correct_count": 4,
+        "marks":{
+          "normal": 1800,
+          "speedy": 32
+        }
+      },
+      "items": [
+        {
+            "id": 50104,
+            "option_attempt_data":{
+              "time_spent": 5,
+              "passed": true,
+              "marks":{
+                "normal": 450,
+                "speedy": 32
+              }
+            }
+          },
+          {
+            "id": 50105,
+            "option_attempt_data":{
+              "time_spent": 10,
+              "passed": true,
+              "marks":{
+                "normal": 450,
+                "speedy": 0
+              }
+            }
+          },
+          {
+            "id": 50106,
+            "option_attempt_data":{
+              "time_spent": 10,
+              "passed": false,
+              "marks":{
+                "normal": 0,
+                "speedy": 0
+              }
+            }
+          }
+        ]
+    }
+    ....
+  ]
+}
+```
