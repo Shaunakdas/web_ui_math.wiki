@@ -33,6 +33,7 @@
 #### Normal addition and multiplication of integers
 ```
 {
+  "id": 224,
   "title":"Division",
   "lives": 3,
   "time":{
@@ -40,31 +41,32 @@
   },
   "sections": [
     {
+      "id": 601,
       "mode": "addition",
       "question":"3300\\n divided by 11",
       "answer": "33",
       "hint":"\\frac{3300}{11}=\\frac{300*11}{11}=300",
       "options": [
           {
-            "id" : 1,
+            "id" : 60101,
             "type": "int",
             "display": "100",
             "value":100
           },
           {
-            "id" : 2,
+            "id" : 60102,
             "type": "int",
             "display": "10",
             "value":10
           },
           {
-            "id" : 3,
+            "id" : 60103,
             "type": "int",
             "display": "5",
             "value":5
           },
           {
-            "id" : 4,
+            "id" : 60104,
             "type": "int",
             "display": "1",
             "value":1
@@ -72,24 +74,25 @@
         ]
     },
     {
+      "id": 602,
       "mode": "multiplication",
       "question":"48",
       "answer": "48",
       "options": [
           {
-            "id" : 1,
+            "id" : 60105,
             "type": "int",
             "display": 2,
             "value":2
           },
           {
-            "id" : 2,
+            "id" : 60106,
             "type": "int",
             "display": "3",
             "value":3
           },
           {
-            "id" : 3,
+            "id" : 60107,
             "type": "int",
             "display": "5",
             "value":5
@@ -456,4 +459,98 @@ If an wrong answer is submitted, Show the correct answer just like the Division 
                 }
             }
         }
+```
+## Scoring JSON Upload Structure
+* User will take `question_input` object in Game Start Page API response.
+1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`.
+```
+
+{
+  "id": 224,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 130,
+    "passed": true,
+    "correct_count": 4,
+    "star_count": 1,
+    "marks":{
+      "normal": 9000,
+      "remaining_lives": 1250
+    }
+  },
+  "sections": [
+    {
+      "id": 601,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 22,
+        "user_input": "30",
+        "passed": true,
+        "marks":{
+          "normal": 900
+        }
+      },
+      "items": [
+          {
+            "id": 60101,
+            "option_attempt_data":{
+              "tap_count": 0
+            }
+          },
+          {
+            "id": 60102,
+            "option_attempt_data":{
+              "tap_count": 3
+            }
+          },
+          {
+            "id": 60103,
+            "option_attempt_data":{
+              "tap_count": 0
+            }
+          },
+          {
+            "id": 60104,
+            "option_attempt_data":{
+              "tap_count": 0
+            }
+          }
+        ]
+    },
+    {
+      "id": 602,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 13,
+        "user_input": "24",
+        "passed": false,
+        "marks":{
+          "normal": 0
+        }
+      },
+      "items": [
+          {
+            "id": 60105,
+            "option_attempt_data":{
+              "tap_count": 3
+            }
+          },
+          {
+            "id": 60106,
+            "option_attempt_data":{
+              "tap_count": 1
+            }
+          },
+          {
+            "id": 60107,
+            "option_attempt_data":{
+              "tap_count": 0
+            }
+          }
+        ]
+    },
+    
+    ....
+  ]
+}
 ```
