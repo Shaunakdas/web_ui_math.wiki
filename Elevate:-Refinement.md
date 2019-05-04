@@ -164,3 +164,94 @@
 
 - Title background and option selected background turns red just as animation of purchasing and then show hint using this animation.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
+
+## Scoring JSON Upload Structure
+* User will take `question_input` object in Game Start Page API response.
+1. At game level, send `game_attempt_data` object. On each section level, send `section_attempt_data`. On each block level,  send `section_attempt_data`
+```
+{
+  "game_id": 214,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 46,
+    "passed": true,
+    "correct_count": 4,
+    "star_count": 1,
+    "marks":{
+      "normal": 13000,
+      "speedy": 2000,
+      "remaining_lives": 320
+    }
+  },
+  "sections": [
+    {
+      "id": 151,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 15,
+        "passed": true,
+        "marks":{
+          "normal": 5500,
+          "speedy": 100
+        }
+      },
+      "blocks": [
+        {
+          "id": "251",
+          "section_attempt_data":{
+            "displayed": true,
+            "time_spent": 5,
+            "passed": true,
+            "marks":{
+              "normal": 2750,
+              "speedy": 100
+            },
+            "attempted_option": 25101
+          }
+        },
+        {
+          "id": "252",
+          "section_attempt_data":{
+            "displayed": true,
+            "time_spent": 15,
+            "passed": true,
+            "marks":{
+              "normal": 2750,
+              "speedy": 0
+            },
+            "attempted_option": 25104
+          }
+        },
+        {
+          "id": "253",
+          "section_attempt_data":{
+            "displayed": true,
+            "time_spent": 15,
+            "passed": false,
+            "marks":{
+              "normal": 0,
+              "speedy": 0
+            },
+            "attempted_option": 25108
+          }
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 15,
+        "passed": true,
+        "marks":{
+          "normal": 5500,
+          "speedy": 100
+        }
+      },
+      "blocks": [
+        {
+    
+    ...
+  ]
+}
+```
