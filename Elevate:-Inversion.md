@@ -139,7 +139,7 @@ FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. 
 If incorrect bubbles are tapped consecutively, expand the bubble just like Inversion animation.
 2. Show hint (if hint provided)
 
-If incorrect bubbles are tapped consecutively, expand the bubble just like Inversion animation, and then stop timer and then show hint using this animation.
+If incorrect bubbles are tapped, expand the bubble just like Inversion animation, and then stop timer and then show hint using this animation. Eg. In above question, if any bubble in pair (id: `801`) i.e. `2\\frac{1}{3}` is tapped incorrectly. Then show `hint` text of that corresponding `pairs` object.
 ![Hint animation](https://s2.gifyu.com/images/ezgif.com-video-to-gifce10aef2d8bbcc2c.gif)
 
 ## Scoring Algo
