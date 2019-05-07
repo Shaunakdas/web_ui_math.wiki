@@ -9,7 +9,7 @@
 #### `section object`
 * `question`: Question Text on top. In contrast to elevate, the animation will happen to whole question instead of just first part of question. So the square box animation will around the whole `10% of 200` instead of just `10%`
 ![Question animation](https://s2.gifyu.com/images/ezgif.com-crop8c6a131b49b6938a.gif)
-* `tips`: **Optional** will be shown below the question text. In contrast to elevate, in our game, there is no continuous question. So every question will have its own list of tips. Tips can be multiple (1 or 2) and will apear below question
+* `tips`: **Optional** will be shown below the question text.(In above video **1 PERCENT IS 2**) In contrast to elevate, in our game, there is no continuous question. So every question will have its own list of tips. Tips can be multiple (1 or 2) and will apear below question
 * `numpad` : **Optional** In elevate, the numpad has 10 numerical values, back button and submit button. In our game, there might be extra fields (min: 0, max: 3). These characters will be shown in an extra row on top of 4 rows of numpad.
 * `hint` : **Optional** Show hint if user answers the question incorrectly.
 * `answer` : When user clicks on any button in numpad, all the button texts are joined together and is compared with this key.
