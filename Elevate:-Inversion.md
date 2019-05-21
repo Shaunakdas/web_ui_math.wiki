@@ -16,7 +16,7 @@
 FLOW: Lets say user taps on "a"  --> then "2", "3" and "4" will be highlighted. --> then user taps on "4" which is incorrect
 --> then we have to show hint from the pair object containing "a"
 { "options":[ "a", "2"], "hint":"a should match to 2" }
-* `powerup` : boolean flag to decide whether to show powerup like snoe fall, or arrow strike, etc
+* `powerup` : `shrink|arrow|blast|snow` to decide whether to show powerup like snoe fall, or arrow strike, etc
 ### Complete Question JSON object Examples
 ```
 {
