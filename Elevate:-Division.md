@@ -188,14 +188,6 @@ public class DivisionOption
     public DivisionOptionType type;
     public string display;
     public string value;
-}
-public class DivisionOption
-{
-    public int id;
-    public string id;
-    public DivisionOptionType type;
-    public string display;
-    public string value;
     public int tapped = 0;
 }
 string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sectionMode)
@@ -206,7 +198,7 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
             int finalAnswer = 0
             foreach (DivisionOption option in divisionOptions)
               {
-                   finalAnswer = finalAnswer + Int32.Parse(option)
+                   finalAnswer = finalAnswer + Int32.Parse(option.value)
               }
             return finalAnswer.ToString();
             break;
@@ -214,9 +206,89 @@ string calculateUserAnswer(ArrayList<DivisionOption> divisionOptions, string sec
             int finalAnswer = 0
             foreach (DivisionOption option in divisionOptions)
               {
-                   finalAnswer = finalAnswer*Int32.Parse(option)
+                   finalAnswer = finalAnswer*Int32.Parse(option.value)*option.tapped
               }
             return finalAnswer.ToString();
+            break;
+          case "multiple_addition":
+            int finalAnswer = 0
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   finalAnswer = finalAnswer + Int32.Parse(option.value)*option.tapped
+              }
+            return finalAnswer.ToString();
+            break;
+          case "multiplication_factor":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   for (int i = 1; i < option.tapped; i++)
+                   {
+                        finalAnswer = finalAnswer + option.value + " \\times "; 
+                   }
+     
+              }
+            // Maybe remove the trailing \\times :-P
+            return finalAnswer;
+            break;
+          case "multiplication_long":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   for (int i = 1; i < option.tapped; i++)
+                   {
+                        finalAnswer = finalAnswer + option.value + " \\times "; 
+                   }
+     
+              }
+            // Maybe remove the trailing \\times :-P
+            return finalAnswer;
+            break;
+          case "addition_roman_left":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   for (int i = 1; i < option.tapped; i++)
+                   {
+                        finalAnswer = finalAnswer + option.value; 
+                   }
+     
+              }
+            return finalAnswer;
+            break;
+          case "addition_roman_right":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   for (int i = 1; i < option.tapped; i++)
+                   {
+                        finalAnswer = option.value + finalAnswer; 
+                   }
+     
+              }
+            return finalAnswer;
+            break;
+          case "multiplication_expansion":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                if (option.tapped > 0){
+                  finalAnswer = finalAnswer + option.tapped + " \\times " + option.value + " + ";
+                }
+                  
+     
+              }
+            // Maybe remove the trailing + :-P
+            return finalAnswer;
+            break;
+          case "multiplication_factor_exponent":
+            string finalAnswer = ""
+            foreach (DivisionOption option in divisionOptions)
+              {
+                   finalAnswer = finalAnswer + "{"+ option.value.toString() + "}^{" + option.tapped.toString() + "} \\times "; 
+              }
+            // Maybe remove the trailing \\times :-P
+            return finalAnswer;
             break;
           case "addition_algebra":
             //I will add more switch statements and similarly their calculation logics
