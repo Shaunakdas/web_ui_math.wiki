@@ -250,3 +250,13 @@
   ]
 }
 ```
+## Introduction Design
+### Page 1
+* Same as Elevate
+* Instead of `cup of coffee`, use any `food sign`
+* Instead of `$2`, use `Count the mangoes!`
+* Instead of `2x A MONTH`, use `If there are 50 mangoes in a box, count total number of mangoes? Use b for the number of boxes.`
+* Instead of `$56`, use `50b`
+* Instead of `$48`, use `50+b`
+* Instead of `$98`, use `50-b`
+* Instead of `$24`, use `50`
