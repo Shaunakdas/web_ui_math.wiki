@@ -165,3 +165,13 @@ If user does 2 mistakes in same section, then after the second incorrect attempt
             }
         }
 ```
+## Introduction Design
+### Page 1
+* Same as Elevate
+* Instead of `percentage`, use `value`
+### Page 2
+* Same as Elevate
+* Instead of `percentage`, use `value`
+* Instead of `percentages`, use `values`
+### Page 3
+* Same as Elevate
