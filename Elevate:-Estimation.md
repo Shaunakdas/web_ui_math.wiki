@@ -521,3 +521,11 @@ Show the correct answer just like the Estimation animation and show hint just li
   ]
 }
 ```
+
+## Introduction Design
+### Page 1
+* Same as Elevate
+* Instead of `6.55`, use `+ 6.55`
+* Instead of `Estimate the sum of the numbers`, use `Estimate each question`
+### Page 2
+* Same as Elevate
