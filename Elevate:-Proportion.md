@@ -338,3 +338,11 @@
             }
         }
 ```
+## Introduction Design
+### Page 1
+* Same as Elevate
+### Page 2
+* Same as Elevate
+### Page 3
+* Same as Elevate
+* Instead of `30 faces`, use `as many faces`
