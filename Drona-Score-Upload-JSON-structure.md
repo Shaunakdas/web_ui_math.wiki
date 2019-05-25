@@ -68,7 +68,7 @@
 ### Meaning of Fields
 1. `time_spent`: Total Time spent by user in the question
 2. `passed`: Flag to show if the user has passed the question or not.
-3. `correct_count`: N.A.
+3. `correct_count`: Total number of options correctly answered.(Only in Tipping)
 4. `tap_count`: N.A.
 5. `user_input`: This field gives the information regarding the user-inputted text.(Only in Percentages)
 6. `marks`: This object contains information regarding all the marks data corresponding to this question.
