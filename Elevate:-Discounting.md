@@ -261,3 +261,7 @@ If an option is tapped in incorrect order, Show the correct answer just like the
   ]
 }
 ```
+## Introduction Design
+* Same as Elevate
+### Page 1
+* Instead of dollar signs, use new ruppee signs
