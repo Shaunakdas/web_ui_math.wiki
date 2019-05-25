@@ -196,3 +196,8 @@
   ]
 }
 ```
+
+## Introduction Design
+* Same as Elevate
+### Page 1
+* Instead of `She swam <b>quickly</b> to shore`, use ` Given two numbers, one with <b>more digits</b> is the greater number.`
