@@ -351,3 +351,8 @@ Show the correct answer just like the Conversion animation for incorrect attempt
 }
 ```
  
+## Introduction Design
+* Same as Elevate
+### Page 1
+* Instead of `1 foot`, use `10 cm`
+* Instead of `5 yards`, use `1 meter`
