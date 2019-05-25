@@ -172,6 +172,7 @@
 #### **2X2 and 2X2 (Block X Faces)**
 ```
 {
+  "id": 240,
   "title":"Proportion",
   "time":{
     "total" : 120,
@@ -180,6 +181,7 @@
   "minimum_correct_count": 3,
   "sections": [
     {
+      "id": 803,
       "question":"Match percentage with fraction",
       "blocks": [
         {
@@ -187,21 +189,25 @@
           "type":"math",
           "faces":[
               {
+                "id": 2287,
                 "value":"20 \\percent",
                 "key":1,
                 "hint": "\\frac{20\\div2}{100\\div2}=\\frac{1}{5}"
               },
               {
+                "id": 2288,
                 "value":"40 \\percent",
                 "key":2,
                 "hint": "\\frac{40\\div2}{100\\div2}=\\frac{2}{5}"
               },
               {
+                "id": 2289,
                 "value":"60 \\percent",
                 "key":3,
                 "hint": "\\frac{60\\div2}{100\\div2}=\\frac{3}{5}"
               },
               {
+                "id": 2290,
                 "value":"80 \\percent",
                 "key":4,
                 "hint": "\\frac{80\\div2}{100\\div2}=\\frac{4}{5}"
@@ -338,6 +344,7 @@
             }
         }
 ```
+## Score Upload Structure
 ## Introduction Design
 ### Page 1
 * Same as Elevate
