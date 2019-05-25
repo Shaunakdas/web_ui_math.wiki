@@ -167,3 +167,11 @@ Show the correct answer and show hint just like the Percentages animation for in
   ]
 }
 ```
+## Introduction Design
+### Page 1
+* Same as Elevate
+### Page 2
+* Same as Elevate
+### Page 3
+* Same as Elevate
+* Instead of `Use your two previous answers from the set to help solve the final prompt, use `Use tip from the set to help solve the final answer`
