@@ -305,3 +305,10 @@ first show correct answer like the last example without any continue button and 
   ]
 }
 ```
+## Introduction Design
+* Same as Elevate
+### Page 1
+* Instead of `thrifty`, use `Predecessor of 20`
+* Instead of `frugal`, use `19`
+* Instead of `wistful`, use `21`
+* Instead of `Tap the matching word to keep the rocket flying.`, use `Tap the correct answer to keep the rocket flying.`
