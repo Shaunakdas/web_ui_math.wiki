@@ -255,3 +255,7 @@
   ]
 }
 ```
+## Introduction Design
+### Page 1
+* Same as Elevate
+* Instead of `a category`, use `a question in given order`
