@@ -346,7 +346,7 @@
 ```
 ## Scoring JSON Upload Structure
 * User will take `question_input` object in Game Start Page API response.
-1. At game level, send `game_attempt_data` object. On each block level, send `section_attempt_data` based on keys.
+1. At game level, send `game_attempt_data` object. On each section level, `section_attempt_data` based on id. On each face level, send `section_attempt_data` based on keys.
 ```
 {
   "game_id": 803,
@@ -362,42 +362,55 @@
     }
   },
   "sections": [
-    {
-      "key": 1,
-      "section_attempt_data":{
+    "id": 803,
+    "section_attempt_data":{
         "displayed": true,
-        "time_spent": 15,
+        "time_spent": 37,
         "passed": true,
         "marks":{
-          "normal": 1000,
-          "speedy": 100
+          "normal": 2000,
+          "speedy": 300
         }
-      }
-    },
-    {
-      "key": 2,
-      "section_attempt_data":{
-        "displayed": true,
-        "time_spent": 11,
-        "passed": true,
-        "marks":{
-          "normal": 1000,
-          "speedy": 200
+      },
+    "faces": [
+      {
+        "key": 1,
+        "section_attempt_data":{
+          "displayed": true,
+          "time_spent": 15,
+          "passed": true,
+          "marks":{
+            "normal": 1000,
+            "speedy": 100
+          }
         }
-      }
-    },
-    {
-      "key": 3,
-      "section_attempt_data":{
-        "displayed": true,
-        "time_spent": 11,
-        "passed": false,
-        "marks":{
-          "normal": 0,
-          "speedy": 0
+      },
+      {
+        "key": 2,
+        "section_attempt_data":{
+          "displayed": true,
+          "time_spent": 11,
+          "passed": true,
+          "marks":{
+            "normal": 1000,
+            "speedy": 200
+          }
         }
-      }
-    },
+      },
+      {
+        "key": 3,
+        "section_attempt_data":{
+          "displayed": true,
+          "time_spent": 11,
+          "passed": false,
+          "marks":{
+            "normal": 0,
+            "speedy": 0
+          }
+        }
+      },
+    ]
+    
     ...
   ]
 }
