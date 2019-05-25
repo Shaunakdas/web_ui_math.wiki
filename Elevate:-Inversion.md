@@ -237,3 +237,20 @@ If incorrect bubbles are tapped, expand the bubble just like Inversion animation
   ]
 }
 ```
+## Introduction Design
+### Page 1
+* Same as Elevate
+* Instead of `gloomy`, use `II`
+* Instead of `typical`, use `X`
+* Instead of `unusual`, use `10`
+### Page 2
+* Same as Elevate
+* Instead of `gloomy`, use `II`
+* Instead of `typical`, use `X`
+* Instead of `unusual`, use `10`
+### Page 3
+* Same as Elevate
+* Instead of `gloomy`, use `II`
+* Instead of `typical`, use `X`
+* Instead of `unusual`, use `10`
+* Instead of `30 balloons`, use `as many balloons`
