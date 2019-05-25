@@ -626,3 +626,16 @@ If an wrong answer is submitted, Show the correct answer just like the Division 
   ]
 }
 ```
+## Introduction Design
+### Page 1
+* Same as Elevate
+* Instead of `36`, use `Expand`
+* Instead of `DIVIDED BY 3`, use `78`
+* Instead of `wistful`, use `21`
+* Instead of `Divide each item by the amount beneath it`, use `Express each item at the top`
+### Page 2
+* Same as Elevate
+### Page 3
+* Same as Elevate
+### Page 4
+* Same as Elevate
