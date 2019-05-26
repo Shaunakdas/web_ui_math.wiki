@@ -47,6 +47,7 @@ rails generate model RegionPercentileScore percentile_count:integer score:decima
 //Index name is way too long. Add to migration file
 t.references :acad_entity, polymorphic: true, index: {:name => "index_region_percentile_scores_on_acad_entity"} 
 
+rails g model AttemptData attempt_item:references{polymorphic} displayed:boolean time_spent:integer passed:boolean tap_count:integer user_input:string correct_count:integer star_count:integer normal_marks:integer speedy_marks:integer complete_set_marks:integer actual_answer_marks:integer consistency_marks:integer remaining_time_marks:integer remaining_lives_marks:integer
 
 ```
 * Adding self references
