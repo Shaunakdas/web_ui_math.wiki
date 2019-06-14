@@ -305,3 +305,5 @@
 3. Makeup bag/Purse
 4. Tiffin Box
 5. Bag/Polyethene -> vegetables/Fruits
+6. School Bag
+7. Trolley Bag
