@@ -299,3 +299,9 @@
 #### Buttons
 3. Single Step back
 4. Reset to beginning
+#### Box alternatives
+1. Pencil Box
+2. Pencil Pouch
+3. Makeup bag/Purse
+4. Tiffin Box
+5. Bag/Polyethene -> vegetables/Fruits
