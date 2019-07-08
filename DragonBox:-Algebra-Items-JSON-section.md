@@ -81,6 +81,18 @@
         "positive" : false
       },
       {
+        "id": 14,
+        "display" : "germ",
+        "type" : "constant",
+        "positive" : true
+      },
+      {
+        "id": 15,
+        "display" : "germ",
+        "type" : "constant",
+        "positive" : false
+      },
+      {
         "id": 100,
         "display" : "block",
         "type" : "variable",
