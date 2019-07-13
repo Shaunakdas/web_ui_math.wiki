@@ -105,6 +105,18 @@
         "positive" : false
       },
       {
+        "id": 18,
+        "display" : "snail",
+        "type" : "constant",
+        "positive" : true
+      },
+      {
+        "id": 19,
+        "display" : "snail",
+        "type" : "constant",
+        "positive" : false
+      },
+      {
         "id": 100,
         "display" : "block",
         "type" : "variable",
