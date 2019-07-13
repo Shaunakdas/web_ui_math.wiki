@@ -106,13 +106,13 @@
       },
       {
         "id": 18,
-        "display" : "snail",
+        "display" : "caterpillar",
         "type" : "constant",
         "positive" : true
       },
       {
         "id": 19,
-        "display" : "snail",
+        "display" : "caterpillar",
         "type" : "constant",
         "positive" : false
       },
