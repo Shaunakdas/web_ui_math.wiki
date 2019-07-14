@@ -92,9 +92,9 @@ rails g model ScoreStructure game_holder:references limiter_time_question:intege
 
 ```
 //Steps in which question should be solved
-rails g migration AddStepsToQuestion steps:int
+rails g migration AddStepsToQuestion steps:int setup:string
 // Left, right and bottom
-rails g migration AddPositionToGameQuestion position:int
+rails g migration AddPositionToQuestion position:int
 // Reference Id to match with options list
 rails g migration AddReferenceIdToOption reference_id:int positive:bool
 // OptionType
