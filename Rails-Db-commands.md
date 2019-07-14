@@ -97,8 +97,8 @@ rails g migration AddStepsToQuestion steps:int
 rails g migration AddPositionToGameQuestion position:int
 // Reference Id to match with options list
 rails g migration AddReferenceIdToOption reference_id:int positive:bool
-// Fraction might have child options. Position indicates numerator, denominator, etc. OptionType to differentiate between fraction, DragonItem
-rails g migration AddParentOptionToGameOption parent_option:references position:int option_type:references
 // OptionType
 rails g model OptionType title:string slug:string
+// Fraction might have child options. Position indicates numerator, denominator, etc. OptionType to differentiate between fraction, DragonItem
+rails g migration AddParentOptionToGameOption parent_option:references position:int option_type:references
 ```
