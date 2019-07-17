@@ -107,5 +107,5 @@ rails g migration AddParentOptionToGameOption parent_option:references position:
 // Hint
 rails g model Hint value_type:string acad_entity:references{polymorphic}:index
 // HintContent
-rails g model HintContent display:string location:integer
+rails g model HintContent display:string location:integer hint:references
 ```
