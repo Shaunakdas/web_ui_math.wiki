@@ -102,3 +102,10 @@ rails g model OptionType title:string slug:string
 // Fraction might have child options. Position indicates numerator, denominator, etc. OptionType to differentiate between fraction, DragonItem
 rails g migration AddParentOptionToGameOption parent_option:references position:int option_type:references
 ```
+
+```
+// Hint
+rails g model Hint value_type:string acad_entity:references{polymorphic}:index
+// HintContent
+rails g model HintContent display:string location:integer
+```
