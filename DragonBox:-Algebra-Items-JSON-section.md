@@ -296,6 +296,12 @@
         "type" : "constant",
         "positive" : false
       },
+      {
+        "id": 300,
+        "display" : "0",
+        "type" : "zero",
+        "positive" : true
+      },
     ]
 }
 ```
