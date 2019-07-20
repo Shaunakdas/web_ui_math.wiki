@@ -129,3 +129,23 @@
   }
 }
 ```
+9. Drop Deck Card in upper of fraction 
+![Drop Deck Card in upper of fraction](https://i.ibb.co/0s3gjMz/Whats-App-Image-2019-07-20-at-5-45-26-PM.jpg)
+![Drop both places](https://i.ibb.co/2KXGRDg/Whats-App-Image-2019-07-20-at-5-45-55-PM.jpg)
+```
+{
+  "hint":{
+    "type":"drop_deck_card_upper_fraction",
+    "content":[
+      {
+        "text":"You can place a card next to another card",
+        "section":"left"
+      },
+      {
+        "text":"You have to repeat it for all the groups",
+        "section":"right"
+      }
+    ]
+  }
+}
+```
