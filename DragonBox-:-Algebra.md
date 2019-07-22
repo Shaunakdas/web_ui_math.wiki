@@ -308,3 +308,88 @@
 6. School Bag
 7. Trolley Bag
 8. Sweet Box
+### Attempt Score Structure
+* In `section_attempt_data`, `tap_count` is the number of steps user took to finish the game.
+```
+{
+  "game_id": 340,
+  "game_attempt_data":{
+    "displayed": true,
+    "time_spent": 46,
+    "passed": true,
+    "correct_count": 3,
+    "star_count": 2,
+    "marks":{
+      "alone_box": 3600,
+      "minimum_steps": 1800,
+      "minimum_cards": 3000
+    }
+  },
+  "sections": [
+    {
+      "id": 960,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 15,
+        "passed": true,
+    	"tap_count": 4,
+        "marks":{
+	      "alone_box": 1200,
+	      "minimum_steps": 1800,
+	      "minimum_cards": 0
+        }
+      }
+    },
+    {
+      "id": 961,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 11,
+        "passed": true,
+    	"tap_count": 8,
+        "marks":{
+	      "alone_box": 1200,
+	      "minimum_steps": 0,
+	      "minimum_cards": 1500
+        }
+      }
+    },
+    {
+      "id": 962,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 11,
+        "passed": false,
+    	"tap_count": 3,
+        "marks":{
+	      "alone_box": 0,
+	      "minimum_steps": 0,
+	      "minimum_cards": 0
+        }
+      }
+    },
+    {
+      "id": 963,
+      "section_attempt_data":{
+        "displayed": true,
+        "time_spent": 11,
+        "passed": true,
+    	"tap_count": 3,
+        "marks":{
+	      "alone_box": 1200,
+	      "minimum_steps": 1800,
+	      "minimum_cards": 1500
+        }
+      }
+    }
+  ]
+}
+```
+* It has 3 new types of marks:
+![Dragonbox Marks](https://i.ibb.co/zGJycpw/Screen-Shot-2019-07-23-at-5-12-03-AM.png)
+these corresponds to 
+```
+"alone_box": 1200,
+"minimum_steps": 1800,
+"minimum_cards": 1500
+```
