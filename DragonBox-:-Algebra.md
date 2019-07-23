@@ -308,7 +308,79 @@
 6. School Bag
 7. Trolley Bag
 8. Sweet Box
-### Attempt Score Structure
+## Score Algorithm
+```
+{
+            "limiter": {
+                "time": {
+                    "per_question": null,
+                    "per_game": null
+                },
+                "options": null,
+                "questions": 3,
+                "lives": null
+            },
+            "marks": {
+                "normal": {
+                    "attempt": null,
+                    "time": null
+                },
+                "speedy": {
+                    "time_limit": null,
+                    "max_marks": null
+                },
+                "complete_set": null,
+                "remaining_lives": null,
+                "actual_answer": null,
+                "consistency_bonus": null,
+                "remaining_time": null,
+                "alone_box": 1200,
+                "minimum_steps": 1800,
+                "minimum_cards": 1500
+            },
+            "end_screen": {
+                "star_thresholds": {
+                    "two_star": 8100,
+                    "three_star": 10000
+                },
+                "display": {
+                    "reports": {
+                        "accuracy": false,
+                        "content": true
+                    },
+                    "remaining_lives": false,
+                    "speedy_answers": false,
+                    "perfect_sets": false,
+                    "longest_streaks": false,
+                    "accurate_answer": false,
+                    "errors": false,
+                    "remaining_time": false
+                }
+            }
+        }
+    }
+```
+* You can see, only following fields are relevant:-
+1. `limiter.questions` (=3) : That means user has to correctly answer 3 section to clear game
+2. `marks` : ![Dragonbox Marks](https://i.ibb.co/zGJycpw/Screen-Shot-2019-07-23-at-5-12-03-AM.png)
+```
+"marks":{
+	      "alone_box": 1200,
+	      "minimum_steps": 1800,
+	      "minimum_cards": 0
+        }
+```
+3. `star_thresholds` : They have same meaning as other games
+```
+"star_thresholds": {
+                    "two_star": 8100,
+                    "three_star": 10000
+                }
+```
+4. `end_screen.display.reports.content` : (=true)
+You will show following items in content report for each section with corresponding games.
+![Dragonbox Marks](https://i.ibb.co/zGJycpw/Screen-Shot-2019-07-23-at-5-12-03-AM.png)
+## Attempt Score Structure
 * In `section_attempt_data`, `tap_count` is the number of steps user took to finish the game.
 ```
 {
