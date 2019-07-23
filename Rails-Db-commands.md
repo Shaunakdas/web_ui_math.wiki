@@ -109,3 +109,7 @@ rails g model Hint value_type:string acad_entity:references{polymorphic}:index
 // HintContent
 rails g model HintContent display:string location:integer hint:references
 ```
+```
+rails g migration AddDragonBoxToScoreStructure marks_alone_box:integer marks_minimum_steps:integer marks_minimum_cards:integer 
+rails g migration AddDragonBoxToAttemptScore alone_box_marks:integer minimum_steps_marks:integer minimum_cards_marks:integer 
+```
