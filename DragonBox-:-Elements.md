@@ -37,4 +37,5 @@ Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
 * 3-> Making *Parallel lines* by selecting *right angles* on traversal
 * 9-> Finding Right Angle Triangle by selecting right angle
 * 12-> Finding Right angle by dragging a right angle to its adjacent angle
-* 13-> Finding square by tapping 4 equal sides and 4 right angles.
+* 13-> Finding square by tapping 4 equal sides and 4 right angles
+* 
