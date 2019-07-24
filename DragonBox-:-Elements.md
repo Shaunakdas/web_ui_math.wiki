@@ -15,4 +15,14 @@ Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
 
 ## Waterfall Level : Angles in triangles
 * 1-> Equilateral triangle from 3 angles.
-* 2-> 
+* 6-> Opposite angles in Intersecting Lines are equal.
+* 13-> Double Tap Isosceles triangle reveals his 3 sides.(if all its sides are same)
+
+## Level : Rhombus
+* 1-> Rhombus from 4 equal sides
+* 10-> Double Tap Rhombus  reveals all 4 equal sides
+
+## Level : Parallel lines
+* 2-> Trapezium by selecting quadrilateral and 1 set of parallel lines
+* 5-> Parallelogram by selecting quadrilateral and 2 sets of parallel lines
+* 10-> 
