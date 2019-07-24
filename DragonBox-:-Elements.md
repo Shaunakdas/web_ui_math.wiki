@@ -18,11 +18,17 @@ Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
 * 6-> Opposite angles in Intersecting Lines are equal.
 * 13-> Double Tap Isosceles triangle reveals his 3 sides.(if all its sides are same)
 
-## Level : Rhombus
+## Rocky wall Level : Rhombus
 * 1-> Rhombus from 4 equal sides
 * 10-> Double Tap Rhombus  reveals all 4 equal sides
 
-## Level : Parallel lines
+## Mushroom Level : Parallel lines
 * 2-> Trapezium by selecting quadrilateral and 1 set of parallel lines
 * 5-> Parallelogram by selecting quadrilateral and 2 sets of parallel lines
-* 10-> 
+* 10-> Making *Parallel lines* by selecting *traversal lines* and selecting *equal angles*
+
+## Level :
+* 1-> 2 lines parallel to same line are parallel themselves
+* 8-> Double Tap Parallelogram reveals 2 sets of parallelogram 
+* 10-> Find *Equal angles* by selecting *traversal lines* and selecting *parallel lines*
+* 
