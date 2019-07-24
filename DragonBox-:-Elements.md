@@ -33,3 +33,5 @@ Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
 * 10-> Find *Equal angles* by selecting *traversal lines* and selecting *parallel lines*
 
 # Highest Level : 
+* 1-> Rectangle: Quadrilateral by selecting 4 angles
+* 3-> Making *Parallel lines* by selecting *right angles* on traversal
