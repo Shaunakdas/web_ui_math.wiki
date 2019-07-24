@@ -27,8 +27,9 @@ Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
 * 5-> Parallelogram by selecting quadrilateral and 2 sets of parallel lines
 * 10-> Making *Parallel lines* by selecting *traversal lines* and selecting *equal angles*
 
-## Level :
+## Night Light Level :
 * 1-> 2 lines parallel to same line are parallel themselves
 * 8-> Double Tap Parallelogram reveals 2 sets of parallelogram 
 * 10-> Find *Equal angles* by selecting *traversal lines* and selecting *parallel lines*
-* 
+
+# Highest Level : 
