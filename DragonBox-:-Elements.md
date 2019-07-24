@@ -34,8 +34,8 @@ Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
 
 # Highest Level : 
 * 1-> Rectangle: Quadrilateral by selecting 4 angles
-* 3-> Making *Parallel lines* by selecting *right angles* on traversal
+* 3-> Finding Right angle by dragging a right angle to its adjacent angle
 * 9-> Finding Right Angle Triangle by selecting right angle
-* 12-> Finding Right angle by dragging a right angle to its adjacent angle
+* 12-> Double Tap Rectangle to show all right angles
 * 13-> Finding square by tapping 4 equal sides and 4 right angles
 * 
