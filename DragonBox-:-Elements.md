@@ -11,7 +11,7 @@
 ## Forest Level : Isosceles and Equiateral triangle
 * 1-> Isosceles from 2 sides
 * 5-> Equilateral from 3 sides
-* 8-> Reveal the Radii
+* 9-> Reveal the Radii
 * 14-> Double Tap Isosceles triangle reveals his 2 sides.
 * 17-> [No-Hint] Double Tap Equilateral triangle reveals his 3 sides
 
