@@ -1,5 +1,7 @@
-Actual Game : 
+# Videos
 Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
+Game Instructions : https://photos.app.goo.gl/rBi1mKE49dbLigkP8
+# Game Levels
 ## Ground Level : Triangle and Quadrilateral
 * 1-> selecting triangle hint
 * 6-> selecting quadrilateral hint
@@ -32,10 +34,15 @@ Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
 * 8-> Double Tap Parallelogram reveals 2 sets of parallelogram 
 * 10-> Find *Equal angles* by selecting *traversal lines* and selecting *parallel lines*
 
-# Highest Level : 
+## Highest Level : 
 * 1-> Rectangle: Quadrilateral by selecting 4 angles
 * 3-> Finding Right angle by dragging a right angle to its adjacent angle
 * 9-> Finding Right Angle Triangle by selecting right angle
 * 12-> Double Tap Rectangle to show all right angles
 * 13-> Finding square by tapping 4 equal sides and 4 right angles
-* 
+
+# Academic Sections
+## UI Interactions
+* Zoom in/out figures, dragging figures : https://photos.app.goo.gl/ft8UjDn66PY5VAUZ8
+## Triangle
+* Selecting Triangles, iscosceles and equilateral. Double Tap: https://photos.app.goo.gl/n7RobwWSCiSkNgoQA
