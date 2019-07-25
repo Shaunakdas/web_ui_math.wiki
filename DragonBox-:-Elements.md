@@ -1,6 +1,6 @@
 # Videos
-Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
-Game Instructions : https://photos.app.goo.gl/rBi1mKE49dbLigkP8
+* Game Info : https://photos.app.goo.gl/pjKBDj5BjHtTB7bp9
+* Game Instructions : https://photos.app.goo.gl/rBi1mKE49dbLigkP8
 # Game Levels
 ## Ground Level : Triangle and Quadrilateral
 * 1-> selecting triangle hint
