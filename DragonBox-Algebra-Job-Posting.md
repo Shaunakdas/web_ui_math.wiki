@@ -272,6 +272,18 @@
 1. Single Step back
 2. Reset to beginning
 
+## Card Restrictions:-
+* Max Fraction in One side : 2 
+* Max number of single card in one side : 6
+* Max number of card that will be at bottom bar : 5
+* If number of fractions in one side = 2, then  max number of single cards will be 3
+* If number of fractions in one side = 1, then  max number of single cards will be 5
+* For fractions, we can have upper limit as 5 items in upper and 5 items in lower part in fractions. [Fraction Stretch Video Link](https://photos.app.goo.gl/gs6V5nEe6HwQ9uEv5)
+```
+1. When you get fractions in JSON, you can position the fraction initially based on random quadrant positioning.
+2. But when user interacts with that fraction and keep adding more items to that fraction, that fraction can come out of its quadrant and take the width of whole right section as you can see in the video.
+3. If user still keeps on adding then fraction total width is capped to section width and each cell of fraction starts decreasing in size to accommodate that 
+```
 ## Milestones
 ### Milestone #1 Design Phase
 1. Draw UI: Background, All item designs based on JSON List
