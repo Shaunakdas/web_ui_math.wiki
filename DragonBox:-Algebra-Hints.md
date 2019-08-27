@@ -1,6 +1,6 @@
 ## Hints
 0. GAME HINT
-
+* Like Elevate, dragonBox game Start Page will have "?" button, where user presses, it will be shown this non-interactable hint
 [VIDEO LINK](https://photos.app.goo.gl/LQ18nffDFjJ4bUw17)
 ![SAMPLE](https://i.ibb.co/QJFwqWW/Screen-Shot-2019-08-27-at-7-47-12-AM.png)
 1. Tap Zero
