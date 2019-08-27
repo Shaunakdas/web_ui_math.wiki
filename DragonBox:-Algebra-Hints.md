@@ -1,5 +1,9 @@
 ## Hints
+0. GAME HINT
+[GAME HINT](https://photos.app.goo.gl/LQ18nffDFjJ4bUw17)
+[![SAMPLE](https://i.ibb.co/QJFwqWW/Screen-Shot-2019-08-27-at-7-47-12-AM.png)]
 1. Tap Zero
+[Video Link](https://photos.app.goo.gl/iAveNY1k345xH5WNA)
 ![Tap Zero](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.20.12-AM.png)
 ```
 {
@@ -15,6 +19,7 @@
 }
 ```
 2. Drop on  Negative
+[Video Link](https://photos.app.goo.gl/inFnFQeNyKmFjx1r9)
 ![Drop on  Negative](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.20.42-AM.png)
 ```
 {
@@ -45,6 +50,7 @@
 }
 ```
 4. Add Card from Deck
+[Video Link](https://photos.app.goo.gl/b2xSHXCPB5zA663G9)
 ![Add Card from Deck](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.22.28-AM.png)
 ![Add both sides](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.22.46-AM.png)
 ```
@@ -65,6 +71,7 @@
 }
 ```
 5. Tap Deck Card
+[Video Link](https://photos.app.goo.gl/6BurrV99TopporQV9)
 ![Tap Deck Card](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.24.59-AM.png)
 ```
 {
@@ -80,6 +87,7 @@
 }
 ```
 6. Division hint
+[Video Link](https://photos.app.goo.gl/T9ZbVYKwgfkdtc598)
 ![Division hint](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.27.30-AM.png)
 ```
 {
@@ -95,6 +103,7 @@
 }
 ```
 7. Product hint
+[Video Link](https://photos.app.goo.gl/imPoEh36Edtt4bRUA)
 ![Product hint](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.09.06-AM.png)
 ```
 {
@@ -110,6 +119,7 @@
 }
 ```
 8. Drop Deck Card in lower of fraction 
+[Video Link](https://photos.app.goo.gl/dKnjMSpUDjXid8UAA)
 ![Drop Deck Card in lower of fraction](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.10.24-AM.png)
 ![Drop both places](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-10.10.35-AM.png)
 ```
@@ -130,6 +140,7 @@
 }
 ```
 9. Drop Deck Card in upper of fraction 
+[Video Link](https://photos.app.goo.gl/hSpkfFAUNYpJmntE7)
 ![Drop Deck Card in upper of fraction](https://i.ibb.co/0s3gjMz/Whats-App-Image-2019-07-20-at-5-45-26-PM.jpg)
 ![Drop both places](https://i.ibb.co/2KXGRDg/Whats-App-Image-2019-07-20-at-5-45-55-PM.jpg)
 ```
