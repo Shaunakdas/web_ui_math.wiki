@@ -1,7 +1,7 @@
 ## Hints
 0. GAME HINT
 [GAME HINT](https://photos.app.goo.gl/LQ18nffDFjJ4bUw17)
-[![SAMPLE](https://i.ibb.co/QJFwqWW/Screen-Shot-2019-08-27-at-7-47-12-AM.png)]
+![SAMPLE](https://i.ibb.co/QJFwqWW/Screen-Shot-2019-08-27-at-7-47-12-AM.png)
 1. Tap Zero
 [Video Link](https://photos.app.goo.gl/iAveNY1k345xH5WNA)
 ![Tap Zero](https://s2.gifyu.com/images/Screen-Shot-2019-04-14-at-8.20.12-AM.png)
