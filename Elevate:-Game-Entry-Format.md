@@ -104,4 +104,81 @@
   ]
 }
 ```
-2. 
+2. Question
+```
+{
+  "section_type": "question",
+  "fields": [
+    {
+      "field_type": "display",
+      "size": "large",
+      "display": "Display",
+      "input_type": "text",
+      "math": true
+    },
+    {
+      "field_type": "solution",
+      "size": "large",
+      "display": "Solution",
+      "input_type": "text",
+      "math": true
+    },
+    {
+      "field_type": "hint",
+      "size": "large",
+      "display": "Hint",
+      "input_type": "text",
+      "math": true
+    },
+    {
+      "field_type": "title",
+      "size": "large",
+      "display": "small",
+      "input_type": "text",
+      "math": true
+    },
+    {
+      "field_type": "mode",
+      "size": "small",
+      "display": "Mode",
+      "input_type": "text",
+      "math": false
+    },
+    {
+      "field_type": "correct",
+      "size": "large",
+      "display": "Display",
+      "input_type": "boolean",
+      "math": false
+    },
+    {
+      "field_type": "tip",
+      "size": "large",
+      "display": "Tip",
+      "input_type": "test",
+      "math": true
+    },
+    {
+      "field_type": "steps",
+      "size": "small",
+      "display": "Steps to solve",
+      "input_type": "text",
+      "math": false
+    },
+    {
+      "field_type": "setup",
+      "size": "small",
+      "display": "Setup for algebra",
+      "input_type": "text",
+      "math": false
+    },
+    {
+      "field_type": "position",
+      "size": "small",
+      "display": "Position",
+      "input_type": "number",
+      "math": false
+    }
+  ]
+}
+```
