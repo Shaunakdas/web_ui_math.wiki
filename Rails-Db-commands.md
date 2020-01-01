@@ -117,3 +117,7 @@ rails g migration AddDragonBoxToAttemptScore alone_box_marks:integer minimum_ste
 rails g migration AddDifficultyIndexToGameQuestion difficulty_index:integer
 rails g migration AddDifficultyIndexToGameSession end_difficulty_index:integer next_difficulty_index:integer
 ```
+```
+rails g migration AddStatusToGameOption delete_status:integer
+rails g migration AddStatusToGameOption delete_status:integer
+```
