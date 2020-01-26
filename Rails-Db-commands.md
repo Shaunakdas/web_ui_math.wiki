@@ -121,3 +121,18 @@ rails g migration AddDifficultyIndexToGameSession end_difficulty_index:integer n
 rails g migration AddStatusToGameOption delete_status:integer
 rails g migration AddStatusToGameOption delete_status:integer
 ```
+
+```
+rails g model Weapon name:model
+rails g model Character name:string 
+rails g model CharacterDiscussion name:string slug:string description:string
+
+rails g model CharacterDialog character_discussion:reference character:reference left_weapon:references left_weapon_colour:string right_weapon:references right_weapon_colour:string count:integer position:integer animation:integer repeat_mode:integer
+
+rails g model GamesLevel game_holder:references practice_mode:integer nature_effect:integer sequence:integer intro_discussion:references success_discussion:references fail_discussion:references standard_sequence:integer
+
+rails g model VictoryCard acad_entity:references name:string description:references max_count:references sequence:integer 
+
+rails g model GameLevelVictoryCard game_level:references victory_card:references current_count:integer
+
+```
