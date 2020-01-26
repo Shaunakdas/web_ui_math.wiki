@@ -123,16 +123,30 @@ rails g migration AddStatusToGameOption delete_status:integer
 ```
 
 ```
-rails g model Weapon name:model
-rails g model Character name:string 
+rails g model Weapon name:string slug:string
+rails g model Character name:string slug:string 
 rails g model CharacterDiscussion name:string slug:string description:string
 
 rails g model CharacterDialog character_discussion:reference character:reference left_weapon:references left_weapon_colour:string right_weapon:references right_weapon_colour:string count:integer position:integer animation:integer repeat_mode:integer
 
-rails g model GamesLevel game_holder:references practice_mode:integer nature_effect:integer sequence:integer intro_discussion:references success_discussion:references fail_discussion:references standard_sequence:integer
+rails g model GameLevel game_holder:references practice_mode:integer nature_effect:integer sequence:integer intro_discussion:references success_discussion:references fail_discussion:references standard_sequence:integer
 
 rails g model VictoryCard acad_entity:references name:string description:references max_count:references sequence:integer 
 
 rails g model GameLevelVictoryCard game_level:references victory_card:references current_count:integer
 
+rails g model UserVictoryCard user:references victory_card:references current_count:integer
+
+rails g migration AddGameLevelToGameSession game_level:references
+
+```
+
+```
+1. Add practice_game_levels in topic.rb and chapter.rb
+2. v2 folder -> in controller
+3. LevelMapSerializer -> Copy of Homepage serilaizer. Add reference to v2/standards_controller above.
+4. ChapterLevelSerializer -> Copy of Chapter Serializer.  Add practice_game_levels above.
+
+1. Add Method level_details in gameholder_controller with API "/api/v1/game/:id/level_details"
+2. GameLevelDetailsSerializer copy of GameHolderDetailSerializer with all attribute as object.game_holder.attribute. 
 ```
