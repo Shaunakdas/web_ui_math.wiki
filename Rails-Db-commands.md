@@ -146,7 +146,21 @@ rails g migration AddGameLevelToGameSession game_level:references
 2. v2 folder -> in controller
 3. LevelMapSerializer -> Copy of Homepage serilaizer. Add reference to v2/standards_controller above.
 4. ChapterLevelSerializer -> Copy of Chapter Serializer.  Add practice_game_levels above.
+Test: Hit API v2 homepage API and compare with v1 homepage
 
 1. Add Method level_details in gameholder_controller with API "/api/v1/game/:id/level_details"
-2. GameLevelDetailsSerializer copy of GameHolderDetailSerializer with all attribute as object.game_holder.attribute. 
+2. GameLevelDetailsSerializer copy of GameHolderDetailSerializer with all attribute as object.game_holder.attribute.
+Test: Hit "/api/v1/game/:id/level_details" and compare with "/api/v1/game/:id/details"
+
+1. Add Default Values for 
+- Weapon
+- Character
+- CharacterDiscussion
+- CharacterDialog
+- GameHolder
+- Game
+- GameLevel
+- VictoryCard
+
+ 
 ```
