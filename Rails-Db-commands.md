@@ -161,6 +161,7 @@ Test: Hit "/api/v1/game/:id/level_details" and compare with "/api/v1/game/:id/de
 - Game
 - GameLevel
 - VictoryCard
+2. Putting Sample Values as default in all level details serialiser fields
 
  
 ```
