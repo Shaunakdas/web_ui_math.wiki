@@ -152,7 +152,7 @@ Test: Hit API v2 homepage API and compare with v1 homepage
 2. GameLevelDetailsSerializer copy of GameHolderDetailSerializer with all attribute as object.game_holder.attribute.
 Test: Hit "/api/v1/game/:id/level_details" and compare with "/api/v1/game/:id/details"
 
-1. Add Default Values for 
+1. Add Default Values in seed file for 
 - Weapon
 - Character
 - CharacterDiscussion
@@ -161,7 +161,23 @@ Test: Hit "/api/v1/game/:id/level_details" and compare with "/api/v1/game/:id/de
 - Game
 - GameLevel
 - VictoryCard
+- Question
+- Option
 2. Putting Sample Values as default in all level details serialiser fields
+Test: Hit "/api/v1/game/:id/level_details" and see all sample values
 
- 
+
+1. Add Sheet in BaseWorkingRule file to create Game Level wrt Game Holder
+2. Add db seed file to parse above sheet and create GameLevels
+4. Add db seed file to parse above sheet and create Game
+
+
+1. Add Sheet in BaseWorkingRule file to create Victory Cards
+2. Add Sheet in BaseWorkingRule file to map Victory Cards to Game Levels
+3. Add db seed file to parse above sheet and create Victory Cards
+4. Add db seed file to parse above sheet and map victory cards to game levels
+5. Add Sheet in BaseWorkingRule file to create Dialogs 
+6. Add db seed file to parse above sheet and map dialogs to game levels
+7. Add Sheet in BaseWorkingRule file to tag question to game level
+5. 
 ```
