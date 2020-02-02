@@ -123,16 +123,19 @@ rails g migration AddStatusToGameOption delete_status:integer
 ```
 
 ```
-rails g model Weapon name:string slug:string
-rails g model Character name:string slug:string 
-rails g model CharacterDiscussion name:string slug:string description:string
+rails g model Weapon name:string slug:string:uniq
+rails g model Character name:string slug:string:uniq 
+rails g model CharacterDiscussion name:string slug:string:uniq description:string
 
-rails g model CharacterDialog character_discussion:reference character:reference left_weapon:references left_weapon_colour:string right_weapon:references right_weapon_colour:string count:integer position:integer animation:integer repeat_mode:integer
+rails g model CharacterDialog character_discussion:references character:references left_weapon:references left_weapon_colour:string right_weapon:references right_weapon_colour:string count:integer position:integer animation:integer repeat_mode:integer sequence:integer
 
-rails g model GameLevel game_holder:references practice_mode:integer nature_effect:integer sequence:integer intro_discussion:references success_discussion:references fail_discussion:references standard_sequence:integer
+# Sheet
+rails g model GameLevel name:string slug:string:uniq game_holder:references practice_mode:integer nature_effect:integer sequence:integer intro_discussion:references success_discussion:references fail_discussion:references standard_sequence:integer
 
-rails g model VictoryCard acad_entity:references name:string description:references max_count:references sequence:integer 
+# Sheet
+rails g model VictoryCard name:string slug:string:uniq acad_entity:references{polymorphic}:index title:string description:string max_count:integer sequence:integer 
 
+# Sheet
 rails g model GameLevelVictoryCard game_level:references victory_card:references current_count:integer
 
 rails g model UserVictoryCard user:references victory_card:references current_count:integer
