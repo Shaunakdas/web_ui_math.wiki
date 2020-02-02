@@ -142,6 +142,7 @@ rails g model UserVictoryCard user:references victory_card:references current_co
 
 rails g migration AddGameLevelToGameSession game_level:references
 
+
 ```
 
 ```
