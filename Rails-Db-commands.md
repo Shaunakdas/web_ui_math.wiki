@@ -170,16 +170,18 @@ Test: Hit "/api/v1/game/:id/level_details" and compare with "/api/v1/game/:id/de
 2. Putting Sample Values as default in all level details serialiser fields
 Test: Hit "/api/v1/game/:id/level_details" and see all sample values
 
-
+Sheet #1 : Game Levels
 1. Add Sheet in BaseWorkingRule file to create Game Level wrt Game Holder
 2. Add db seed file to parse above sheet and create GameLevels
 4. Add db seed file to parse above sheet and create Game
 
-
+Sheet #2 : Victory Card -> Acad Entities
 1. Add Sheet in BaseWorkingRule file to create Victory Cards
 2. Add Sheet in BaseWorkingRule file to map Victory Cards to Game Levels
 3. Add db seed file to parse above sheet and create Victory Cards
 4. Add db seed file to parse above sheet and map victory cards to game levels
+
+Sheet #3 : Character Discussion -> Character dialogs -> Game Level
 5. Add Sheet in BaseWorkingRule file to create Dialogs 
 6. Add db seed file to parse above sheet and map dialogs to game levels
 7. Add Sheet in BaseWorkingRule file to tag question to game level
