@@ -187,3 +187,9 @@ Sheet #3 : Character Discussion -> Character dialogs -> Game Level
 7. Add Sheet in BaseWorkingRule file to tag question to game level
 5. 
 ```
+
+`=LOWER(C116)&"-ques-"&CHAR(RANDBETWEEN(97,122))&CHAR(RANDBETWEEN(97,122))&CHAR(RANDBETWEEN(97,122))&CHAR(RANDBETWEEN(97,122))&CHAR(RANDBETWEEN(97,122))&CHAR(RANDBETWEEN(97,122))`
+```
+rails g migration AddCodeToQuestion code:string:uniq
+
+```
