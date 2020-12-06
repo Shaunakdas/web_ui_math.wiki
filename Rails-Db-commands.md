@@ -193,3 +193,8 @@ Sheet #3 : Character Discussion -> Character dialogs -> Game Level
 rails g migration AddCodeToQuestion code:string:uniq
 
 ```
+
+Daily Quiz
+```
+rails g model quiz_holder title:string question_type:string sequence:integer standard:references day_serial:integer
+```
