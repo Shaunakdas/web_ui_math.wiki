@@ -200,6 +200,6 @@ rails g model quiz_holder title:string question_type:string sequence:integer sta
 ```
 
 ```
-rails g model external_quiz_source title quiz_type grade accuracy plays subject image_url s3_image_url source_url 
-rails g model external_question question time image_url s3_image_url audio_url s3_audio_url options answer answer_url s3_answer_url
+rails g model external_quiz_source title:string quiz_type:string grade:string accuracy:integer plays:integer subject:string image_url:string s3_image_url:string source_url:string 
+rails g model external_question question:string time:integer image_url:string s3_image_url:string audio_url:string s3_audio_url:string options:string correct_option:integer answer_url:string s3_answer_url:string
 ```
