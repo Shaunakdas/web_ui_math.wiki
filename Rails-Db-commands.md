@@ -198,3 +198,8 @@ Daily Quiz
 ```
 rails g model quiz_holder title:string question_type:string sequence:integer standard:references day_serial:integer
 ```
+
+```
+rails g model external_quiz_source title quiz_type grade accuracy plays subject image_url s3_image_url source_url 
+rails g model external_question question time image_url s3_image_url audio_url s3_audio_url options answer answer_url s3_answer_url
+```
